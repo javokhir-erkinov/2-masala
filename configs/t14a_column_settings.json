@@ -1,0 +1,42 @@
+{
+  "name": "t14a_column_settings",
+  "description": "Series 14a: the aquitard column function with the settings of the 20-year base run (M rule, time steps) against the exact solution",
+  "base_salt_config": "t5_reduced_models.json",
+  "R": 0.45,
+  "Phi": [
+    0.0,
+    0.1,
+    1.0
+  ],
+  "Pe_prime": [
+    0.062,
+    0.5,
+    2.013,
+    7.77,
+    26.8
+  ],
+  "signs": [
+    1.0,
+    -1.0
+  ],
+  "output_days": [
+    365.0,
+    730.0,
+    1825.0,
+    3650.0,
+    7300.0
+  ],
+  "denominators": {
+    "own": "the exact value itself",
+    "entered": "exact salt that entered the aquitard from above by that time, integral of J+; fluxes are first multiplied by t"
+  },
+  "limit": 0.01,
+  "T6_point": {
+    "Pe_prime": 100.0,
+    "sign": 1.0,
+    "R": 2.0,
+    "Phi": 0.1,
+    "T_index_source": "t6_error_map.json",
+    "T_near": 0.0084
+  }
+}

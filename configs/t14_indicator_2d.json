@@ -1,0 +1,20 @@
+{
+  "name": "t14_indicator_2d",
+  "description": "Series 14: one indicator, fixed before the analysis, for the 2D runs of t18_2d_check (read from the cache, no new model runs)",
+  "indicator": {
+    "name": "eps_Delta",
+    "formula": "(dm2_Mk - dm2_M0) / dm2_M0, dm2 = m2(t) - m2(0)",
+    "meaning": "relative error of the salt mass delivered to the lower layer since t = 0",
+    "undefined": "dm2_M0 < 0.01 n2 b2 (c1(0) - c2(0)) A",
+    "undefined_fraction": 0.01
+  },
+  "source_result": "t18_2d_check.json",
+  "models": ["M1", "M2"],
+  "exclude_suffix": "_fine",
+  "bound": {
+    "formula": "E_2D = Pe' + sup over Phi >= 0 of eps_st(T; R_v, Phi) (F4), R_v = n' b' / (n2 b2) of the variant",
+    "T_min": 1.0,
+    "Phi": {"min": 1e-3, "max": 100.0, "points": 300, "with_zero": true}
+  },
+  "column_identity_check": "c2(0) = 0 in T6 and in the section-4 map, so eps_Delta = eps there (asserted)"
+}

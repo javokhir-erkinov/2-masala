@@ -1,0 +1,14 @@
+{
+  "name": "t16b_water",
+  "description": "T16b (parts 1, 2, 4; part 3 only if the times are in water_1a_convergence.json): grid order from successive grid differences, p = log2(|s_2dx - s_dx| / |s_dx - s_dx/2|); Hantush with the central uniform region widened from 2 x 2 km to 6 x 6 km on 50, 25, 12.5 m grids; time error of implicit Euler against the growth ratio of the steps (Theis).",
+  "stored_json": "water_1a_convergence.json",
+  "radii_m": [200.0, 500.0, 1000.0],
+  "times_day": [1.0, 10.0, 100.0],
+  "item1_grids_m": [50.0, 25.0, 12.5],
+  "item2": {"config_pattern": "benchmark_hantush_S1e-4_dx{spacing}.json", "central_width_m": 6000.0, "spacings_m": [50.0, 25.0, 12.5]},
+  "item3_times_day": [0.002, 0.005, 0.01, 0.02],
+  "item4": {"config": "benchmark_theis_S1e-4_dx25.json", "growth_ratios": [1.2, 1.1, 1.05, 1.025], "first_step_day": 0.001,
+            "reference": "Richardson from the two smallest ratios with an error proportional to (g - 1): s_ref = (s(g_a)(g_b - 1) - s(g_b)(g_a - 1)) / (g_b - g_a)",
+            "target_relative_error": 5e-4},
+  "parallel_processes": 7
+}

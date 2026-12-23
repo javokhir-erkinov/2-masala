@@ -1,0 +1,21 @@
+{
+ "name": "t14d_excess",
+ "description": "Series 14d, added after the selection rule was applied: where the error of M1 and M2 is larger than the estimate of Df inside the domain, and a targeted search for violations between the grid nodes",
+ "status": "post hoc; written after one point with an error above the estimate was seen at f = 0.7; not part of the selection rule, the formula, the domain and the selected f are not changed",
+ "confirm_config": "t14d_confirm.json",
+ "grid": {"estimate_below": 0.1, "note": "all nodes of the product grid and all random and edge points with a finite estimate below this value"},
+ "search": {
+  "seed": 1451,
+  "population": 3000,
+  "iterations": 40,
+  "kept": 150,
+  "first_width": 0.5,
+  "last_width": 0.005,
+  "level_fraction": 0.999999,
+  "bisection_steps": 60,
+  "method": "for every f, model and level: random points in the ranges of the random set, then repeated normal steps of falling width around the best points; |P| is set by bisection so that the estimate equals level_fraction times the level (largest allowed |P| if the estimate stays below); Phi = 0 for half of the points; the result is the largest error found, not a supremum",
+  "normal_step": "in units of the range of each transformed coordinate (log10 for T, R, Phi, R1, Phi1; linear for gamma and u_s)",
+  "zero_share": {"R1": 0.25, "Phi": 0.5}
+ },
+ "check": "the best point of every search is computed again with both inversions of M0 and M1 (saddle, talbot)"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "t15c_density_6b",
+  "description": "T15c 6b, T9 (c) window case only, with the area-fraction window (configs/t9_window_v10.json)",
+  "density_leakage": {
+    "enabled": true,
+    "epsilon": 0.0007143,
+    "viscosity": false,
+    "xi": 0.001556,
+    "c_mean": "aquifers",
+    "aquifer_columns": true,
+    "lower_head_elevation": "mid"
+  },
+  "density_note": "epsilon in m3/kg (c in g/l = kg/m3), h and H freshwater-equivalent heads; the off runs carry the option with enabled = false (bitwise check against the stored T5/T7/T8/T9 results)",
+  "cases": [
+    {
+      "label": "T9_c_window",
+      "experiment": "t9_window_v10.json",
+      "t9_case": "c_window",
+      "stored": {
+        "json": "t9_window_v10.json"
+      }
+    }
+  ],
+  "central_half_width_m": 1012.5,
+  "central_half_width_note": "used only where the experiment file has none (T5); same value as T7-T9",
+  "c2_limit_g_per_l": 1.0,
+  "c2_limit_note": "1 g/l as in T7 (approximate drinking-water limit)",
+  "ratio_r": {
+    "definition": "r = epsilon |c1 - c2| b' / |h - H| per column, from the density-off run at the same output time (T15b ratio, here with the epsilon of this file)",
+    "bin_edges": [
+      0.0,
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      1e+300
+    ]
+  },
+  "parallel_processes": 2
+}

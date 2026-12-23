@@ -1,0 +1,126 @@
+{
+  "domain": {
+    "length_x_m": 150.0,
+    "length_y_m": 150.0,
+    "dx_m": 50.0,
+    "dy_m": 50.0
+  },
+  "fields": {
+    "K1_m_per_day": 10.0,
+    "Sy": 0.15,
+    "z1_m": 0.0,
+    "zs_m": 25.0,
+    "Kprime_m_per_day": 0.001,
+    "bprime_m": 5.0,
+    "T2_m2_per_day": 600.0,
+    "S2": 0.0001
+  },
+  "forcing": {
+    "recharge_m_per_day": 0.0,
+    "evaporation": {
+      "E0_m_per_day": 0.0,
+      "delta_critical_m": 3.0,
+      "nu": 1.0
+    },
+    "wells": []
+  },
+  "time": {
+    "output_days": [
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "max_step_day": 50.0,
+    "max_picard_iterations": 100,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    }
+  },
+  "name": "salt_sign_down_c1high",
+  "initial": {
+    "h_m": 20.0,
+    "H_m": 19.5
+  },
+  "boundaries": {
+    "upper": {
+      "west": {
+        "type": "robin",
+        "chi_m_per_day": 0.2,
+        "external_head_m": 20.0
+      },
+      "east": {
+        "type": "robin",
+        "chi_m_per_day": 0.2,
+        "external_head_m": 20.0
+      },
+      "south": {
+        "type": "robin",
+        "chi_m_per_day": 0.2,
+        "external_head_m": 20.0
+      },
+      "north": {
+        "type": "robin",
+        "chi_m_per_day": 0.2,
+        "external_head_m": 20.0
+      }
+    },
+    "lower": {
+      "west": {
+        "type": "robin",
+        "chi_m_per_day": 0.2,
+        "external_head_m": 19.5
+      },
+      "east": {
+        "type": "robin",
+        "chi_m_per_day": 0.2,
+        "external_head_m": 19.5
+      },
+      "south": {
+        "type": "robin",
+        "chi_m_per_day": 0.2,
+        "external_head_m": 19.5
+      },
+      "north": {
+        "type": "robin",
+        "chi_m_per_day": 0.2,
+        "external_head_m": 19.5
+      }
+    }
+  },
+  "transport": {
+    "fields": {
+      "n1": 0.15,
+      "n2": 0.25,
+      "b2_m": 20.0,
+      "nprime": 0.45,
+      "alpha_L1_m": 10.0,
+      "alpha_T1_m": 1.0,
+      "alpha_L2_m": 10.0,
+      "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-05,
+      "Dstar2_m2_per_day": 8.64e-05,
+      "alphaprime_z_m": 0.05,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": 1.0,
+      "c2_g_per_l": 0.0,
+      "cprime_g_per_l": 0.0
+    },
+    "recharge_concentration_g_per_l": 0.0,
+    "boundary_inflow_concentration_g_per_l": {
+      "upper": 1.0,
+      "lower": 0.0
+    },
+    "injection_concentration_g_per_l": 0.0,
+    "aquitard": {
+      "M_min": 8
+    },
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal",
+    "aquitard_scheme": "upwind"
+  }
+}

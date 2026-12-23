@@ -1,0 +1,15 @@
+{
+  "name": "t14b_thin_b01",
+  "description": "Series 14b: the thin lower aquifer of series 14a with b' = 0.1 m (R1 = 0.015, T about 63 at 20 years)",
+  "base_salt_config": "t5_reduced_models.json",
+  "bprime_m": 0.1,
+  "b2_m": 3.0,
+  "Kprime_m_per_day": [1e-05],
+  "scaling": "K2 = T2/b2, specific storage S2/b2 and Q2/T2 as in the base scenario",
+  "expected_values": {"K2_m_per_day": 30.0, "T2_m2_per_day": 90.0, "S2": 1.5e-05, "Q2_m3_per_day": 150.0, "R_v": 0.06},
+  "models": ["M0", "M1", "M2"],
+  "output_days": [365.0, 730.0, 1825.0, 2920.0, 3650.0, 4380.0, 5475.0, 7300.0],
+  "balance_limit": 1e-10,
+  "conditions": {"confined": "H > top of the lower aquifer, z1 - b'", "dry_surface": "h <= zs"},
+  "stop_rule": "a condition that fails is reported and the parameters are not changed"
+}

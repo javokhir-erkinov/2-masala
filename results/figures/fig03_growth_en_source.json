@@ -1,0 +1,99 @@
+{
+  "figure": "results/figures/fig03_growth_en.png",
+  "script": "experiments/fig03_growth.py",
+  "sources": [
+    {
+      "file": "results/json/t14c_growth.npz",
+      "sha256": "fb5d0782558ab4aa5d48d81c9f289ac11d28c8b20aefdff85f2759419ec14d1a"
+    },
+    {
+      "file": "results/json/t17_growth_sign.json",
+      "sha256": "a36f9187c39a50e9355a6beb53b72ed01eb58f250dc273026cea0aafa4541445"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "u_s=0": {
+      "first": {
+        "tau": 5.0,
+        "eps_percent": -3.0673716840576515
+      },
+      "last_drawn": {
+        "tau": 38.13465768420859,
+        "eps_percent": -5.213157532720425
+      },
+      "largest_abs": {
+        "tau": 38.13465768420859,
+        "eps_percent": -5.213157532720425,
+        "sign": "negative"
+      },
+      "largest_signed_percent": -3.0673716840576515
+    },
+    "u_s=0.05": {
+      "first": {
+        "tau": 5.0,
+        "eps_percent": -2.8129767757831714
+      },
+      "last_drawn": {
+        "tau": 1000.0,
+        "eps_percent": 4.662936703425657e-13
+      },
+      "largest_abs": {
+        "tau": 13.536127598930968,
+        "eps_percent": -3.1008926557487992,
+        "sign": "negative"
+      },
+      "largest_signed_percent": 9.547918011776346e-13
+    },
+    "u_s=0.1": {
+      "first": {
+        "tau": 5.0,
+        "eps_percent": -2.5711357689811365
+      },
+      "last_drawn": {
+        "tau": 1000.0,
+        "eps_percent": 1.5543122344752192e-13
+      },
+      "largest_abs": {
+        "tau": 8.172383263873039,
+        "eps_percent": -2.7062112976815045,
+        "sign": "negative"
+      },
+      "largest_signed_percent": 3.9968028886505635e-13
+    },
+    "u_s=0.3": {
+      "first": {
+        "tau": 5.0,
+        "eps_percent": -1.712394951836016
+      },
+      "last_drawn": {
+        "tau": 1000.0,
+        "eps_percent": 1.7763568394002505e-13
+      },
+      "largest_abs": {
+        "tau": 5.942113000151076,
+        "eps_percent": -1.7551541970893814,
+        "sign": "negative"
+      },
+      "largest_signed_percent": 2.220446049250313e-13
+    },
+    "beyond_defined_range": [
+      {
+        "tau": 60.0,
+        "eps_percent": -6.524267571995079,
+        "u2_M0": 0.0010509089803679567
+      },
+      {
+        "tau": 100.0,
+        "eps_percent": -8.876029635424166,
+        "u2_M0": 1.6345338573999264e-05
+      },
+      {
+        "tau": 200.0,
+        "eps_percent": -14.499813718929477,
+        "u2_M0": 4.931351591960388e-10
+      }
+    ]
+  }
+}

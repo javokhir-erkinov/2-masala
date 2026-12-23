@@ -1,0 +1,25 @@
+{
+  "name": "t14a_base_models",
+  "description": "Series 14a: M0, M1, M2 and M2a in the base scenario (base_wide10, 20 years) with the single indicator",
+  "base_salt_config": "t5_reduced_models.json",
+  "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M2a"
+  ],
+  "report_days": [
+    365.0,
+    1825.0,
+    7300.0
+  ],
+  "central_width_m": 2025.0,
+  "indicators": {
+    "eps_Delta": "(sum dm2_Mk - sum dm2_M0) / sum dm2_M0 over the region, dm2 = n2 b2 (c2 - c2(0)) A; denominator dm2 of M0",
+    "gross_lower_kg": "time integral of the sum over columns with q_L > 0 of max(J-, 0) A; denominator the M0 value",
+    "gross_upper_kg": "time integral of the sum over all columns of max(J+, 0) A; denominator the M0 value",
+    "c2_well": "c2 of the well cell at 20 years and its smallest value over the steps; denominator the M0 value"
+  },
+  "constant_concentration_source": "t18_rule.json, self_checks (base.json grid, 2 g/l, no evaporation, 1 year)",
+  "earlier_result": "t5_reduced_models.json"
+}

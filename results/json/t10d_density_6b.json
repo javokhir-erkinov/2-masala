@@ -1,0 +1,1642 @@
+{
+  "description": "T10d repeated with the hydrostatic aquifer-column density leakage (flow.density_leakage.aquifer_columns = true, H at mid-depth of the lower horizon); delta c = 20 g/l only, 20 years. MF6 runs: off, buy_center and buy_faces as in 6a (same inputs, taken from the 6a restart cache) and buy_columns (MF6 heads converted with the 6b reading of h and H)",
+  "versions": {
+    "flopy": "3.12.0",
+    "mf6": "mf6.exe: 6.8.2"
+  },
+  "leakage_formula": {
+    "6a (aquifers, aquitard)": "q_L = delta K' [(h - H)/b' + epsilon c_mean], + downward; c_mean = (c1 + c2)/2 or the aquitard profile mean",
+    "6b (columns)": "q_L = delta K'/b' [h - H + epsilon (c1 (h - z1) + c'_m b' + c2 (z_b - z_H))], + downward; h water table, H head of the lower horizon at z_H (lower_head_elevation), c'_m aquitard profile mean",
+    "common": "delta = 1 (viscosity off); concentrations from the start of the step; the same q_L in the water and salt balances"
+  },
+  "mf6_settings_config": "t10d_density_mf6.json",
+  "mf6_columns_offsets_m": {
+    "dc20": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.012495787129623181
+    ]
+  },
+  "relative_definition": "(aquisalt - MF6) / |MF6|; relative_effect = (effect_aquisalt - effect_MF6) / |effect_MF6|, effect = density on - off",
+  "density_settings": {
+    "enabled": true,
+    "epsilon": 0.0007143,
+    "viscosity": false,
+    "xi": 0.001556,
+    "c_mean": "aquifers",
+    "aquifer_columns": true,
+    "lower_head_elevation": "mid"
+  },
+  "mf6_buy": {
+    "denseref_kg_per_m3": 1000.0,
+    "drhodc": 0.7142999999999999,
+    "crhoref_g_per_l": 0.0
+  },
+  "mf6_face_offsets_m": {
+    "dc20": [
+      -0.2886364531214731,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.007140449788355596,
+      -0.00892556223544716
+    ]
+  },
+  "model_notes": [
+    "GHB conductance of the upper horizon uses the initial saturated thickness (aquisalt: the current one)",
+    "MF6 adds the vertical resistance of half of each horizon cell (K33 of the horizon) to the aquitard",
+    "MF6 has horizontal flow and diffusion (diffc) in the aquitard layers; aquisalt has none",
+    "MF6 vertical dispersion/diffusion between a horizon cell centre and the aquitard uses half the horizon thickness; aquisalt takes c' = c1 (c2) at the aquitard faces (fully mixed horizon)",
+    "GWT storage has no elastic (S2 (H - H_r)) term; aquisalt W2 = n2 b2 + S2 (H - H_r)",
+    "MF6 BUY multiplies every conductance by the mean relative density and adds the density term to vertical connections inside the horizons and the aquitard (density of each layer from its own c); aquisalt changes only q_L with one c_mean per column",
+    "MF6 boundary packages take the cell density (no DENSITY aux)",
+    "MF6 BUY (default, no DEV_EFH_FORMULATION) solves for hydraulic heads of the cell fluid, not freshwater heads. buy_center: the aquisalt initial and boundary heads are given to MF6 as they are (read as hydraulic heads); buy_faces: they are converted (layer_head_offsets_m, face_offsets) so that h is the freshwater head at the aquitard top and H at the aquitard bottom (the 6a reading of h and H); buy_columns (6b): h is the water table = hydraulic head of the uniform upper horizon (offset 0) and H the freshwater head at z_H of the lower horizon (offset (H + eps c2 z_H)/(1 + eps c2) - H), which is how the 6b formula reads h and H"
+  ],
+  "grid_shape": [
+    93,
+    93
+  ],
+  "well_cell": [
+    46,
+    46
+  ],
+  "cases": {
+    "dc20": {
+      "delta_c_case": {
+        "label": "dc20",
+        "c1_g_per_l": 20.5,
+        "c2_g_per_l": 0.5,
+        "cprime_g_per_l": 0.5
+      },
+      "rows": [
+        {
+          "time_day": 365.0,
+          "zone_cells": {
+            "small": 3608,
+            "large": 101,
+            "domain": 8649
+          },
+          "zone_abs_h_minus_H_range_m": {
+            "small": [
+              4.6786160268652566e-05,
+              0.049857830167994166
+            ],
+            "large": [
+              0.5009196620816709,
+              1.3789682938539087
+            ],
+            "domain": [
+              4.6786160268652566e-05,
+              1.3789682938539087
+            ]
+          },
+          "values": {
+            "small": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": -1629.1294816634395,
+                "qL_down_m3_per_day": 339.4337170201893,
+                "qL_up_m3_per_day": -1968.563198683629,
+                "J_minus_kg_per_day": -814.5647408301647,
+                "lower_mass_kg": 1720082315.5440075
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": -351.3703402416433,
+                "qL_down_m3_per_day": 366.68853224495786,
+                "qL_up_m3_per_day": -718.0588724866012,
+                "J_minus_kg_per_day": -175.68517011912468,
+                "lower_mass_kg": 1720082315.5440073
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": -1630.680101591081,
+                "qL_down_m3_per_day": 339.43028055289824,
+                "qL_up_m3_per_day": -1970.1103821439795,
+                "J_minus_kg_per_day": -815.3400507953414,
+                "lower_mass_kg": 1720082315.543995
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": -390.13045371963494,
+                "qL_down_m3_per_day": 366.3836245669432,
+                "qL_up_m3_per_day": -756.5140782865781,
+                "J_minus_kg_per_day": -195.06522686119627,
+                "lower_mass_kg": 1720082315.544222
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": -432.1163777754109,
+                "qL_down_m3_per_day": 367.20388988593027,
+                "qL_up_m3_per_day": -799.3202676613412,
+                "J_minus_kg_per_day": -216.0581888890603,
+                "lower_mass_kg": 1720082315.5442173
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": -336.0280367987505,
+                "qL_down_m3_per_day": 368.0830712191987,
+                "qL_up_m3_per_day": -704.1111080179492,
+                "J_minus_kg_per_day": -168.0140184009269,
+                "lower_mass_kg": 1720082315.5442517
+              }
+            },
+            "large": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": 25.769492617802836,
+                "qL_down_m3_per_day": 25.769492617802836,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.884746315155535,
+                "lower_mass_kg": 511312.5000001167
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": 25.771614622230242,
+                "qL_down_m3_per_day": 25.771614622230242,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.885807317411624,
+                "lower_mass_kg": 511312.50000011706
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": 25.766657398580477,
+                "qL_down_m3_per_day": 25.766657398580477,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.883328751821068,
+                "lower_mass_kg": 511312.4999934119
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": 25.7359699983418,
+                "qL_down_m3_per_day": 25.7359699983418,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.867985051074262,
+                "lower_mass_kg": 511312.5000204455
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": 25.73785776938321,
+                "qL_down_m3_per_day": 25.73785776938321,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.868928936538087,
+                "lower_mass_kg": 511312.5000173424
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": 25.7361762163012,
+                "qL_down_m3_per_day": 25.7361762163012,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.86808816001221,
+                "lower_mass_kg": 511312.5000218095
+              }
+            },
+            "domain": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": -13967.013429632967,
+                "qL_down_m3_per_day": 914.6119219200182,
+                "qL_up_m3_per_day": -14881.625351552986,
+                "J_minus_kg_per_day": -6983.506714807409,
+                "lower_mass_kg": 3001556249.999998
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": -3966.5347920025924,
+                "qL_down_m3_per_day": 941.924595520542,
+                "qL_up_m3_per_day": -4908.459387523133,
+                "J_minus_kg_per_day": -1983.2673959913413,
+                "lower_mass_kg": 3001556249.999998
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": -13956.610145524683,
+                "qL_down_m3_per_day": 914.5491694688269,
+                "qL_up_m3_per_day": -14871.15931499351,
+                "J_minus_kg_per_day": -6978.305072700479,
+                "lower_mass_kg": 3001556249.9996758
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": -4258.368707618158,
+                "qL_down_m3_per_day": 940.6457887695577,
+                "qL_up_m3_per_day": -5199.014496387716,
+                "J_minus_kg_per_day": -2129.184353772069,
+                "lower_mass_kg": 3001556250.000997
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": -5216.524422076802,
+                "qL_down_m3_per_day": 941.8166503421464,
+                "qL_up_m3_per_day": -6158.341072418947,
+                "J_minus_kg_per_day": -2608.2622109990525,
+                "lower_mass_kg": 3001556250.0008745
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": -3836.7085222819296,
+                "qL_down_m3_per_day": 942.3766150445408,
+                "qL_up_m3_per_day": -4779.08513732647,
+                "J_minus_kg_per_day": -1918.3542611046423,
+                "lower_mass_kg": 3001556250.0010443
+              }
+            }
+          },
+          "c2_well_g_per_l": {
+            "aquisalt_off": 0.5000000000033406,
+            "aquisalt_columns": 0.5000000000033656,
+            "mf6_off": 0.5000000000221032,
+            "mf6_buy_center": 0.5000000000485824,
+            "mf6_buy_faces": 0.5000000000454725,
+            "mf6_buy_columns": 0.5000000000499129
+          },
+          "comparison": {
+            "small": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.09935167354519413,
+                  "density_effect_aquisalt": 1277.7591414217961,
+                  "density_effect_mf6": 1240.549647871446,
+                  "relative_effect": 0.02999436065633867
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.1868617846642571,
+                  "density_effect_aquisalt": 1277.7591414217961,
+                  "density_effect_mf6": 1198.56372381567,
+                  "relative_effect": 0.06607526661494863
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.04565780757181698,
+                  "density_effect_aquisalt": 1277.7591414217961,
+                  "density_effect_mf6": 1294.6520647923305,
+                  "relative_effect": -0.01304823421669212
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.0008322088040235578,
+                  "density_effect_aquisalt": 27.25481522476855,
+                  "density_effect_mf6": 26.953344014044944,
+                  "relative_effect": 0.011184927946844494
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.0014034645469918738,
+                  "density_effect_aquisalt": 27.25481522476855,
+                  "density_effect_mf6": 27.773609333032027,
+                  "relative_effect": -0.018679391001819118
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.0037886528430164544,
+                  "density_effect_aquisalt": 27.25481522476855,
+                  "density_effect_mf6": 28.65279066630046,
+                  "relative_effect": -0.04879020189737118
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.050832108619939635,
+                  "density_effect_aquisalt": 1250.5043261970277,
+                  "density_effect_mf6": 1213.5963038574014,
+                  "relative_effect": 0.030412108394129583
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.10166312360938291,
+                  "density_effect_aquisalt": 1250.5043261970277,
+                  "density_effect_mf6": 1170.7901144826383,
+                  "relative_effect": 0.06808582574137502
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.01980903909883566,
+                  "density_effect_aquisalt": 1250.5043261970277,
+                  "density_effect_mf6": 1265.9992741260303,
+                  "relative_effect": -0.01223930238008973
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.09935167356025977,
+                  "density_effect_aquisalt": 638.8795707110401,
+                  "density_effect_mf6": 620.2748239341452,
+                  "relative_effect": 0.0299943606591877
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.1868617846772103,
+                  "density_effect_aquisalt": 638.8795707110401,
+                  "density_effect_mf6": 599.2818619062812,
+                  "relative_effect": 0.06607526661794978
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.045657807552060024,
+                  "density_effect_aquisalt": 638.8795707110401,
+                  "density_effect_mf6": 647.3260323944146,
+                  "relative_effect": -0.013048234213803599
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": -1.2488654631772189e-13,
+                  "density_effect_aquisalt": -2.384185791015625e-07,
+                  "density_effect_mf6": 0.00022721290588378906,
+                  "relative_effect": -1.0010493179433368
+                },
+                "columns|buy_faces": {
+                  "relative_on": -1.2211436992887159e-13,
+                  "density_effect_aquisalt": -2.384185791015625e-07,
+                  "density_effect_mf6": 0.0002224445343017578,
+                  "relative_effect": -1.0010718113612005
+                },
+                "columns|buy_columns": {
+                  "relative_on": -1.420740399285935e-13,
+                  "density_effect_aquisalt": -2.384185791015625e-07,
+                  "density_effect_mf6": 0.0002567768096923828,
+                  "relative_effect": -1.000928505106778
+                }
+              }
+            },
+            "large": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.0013850118682426792,
+                  "density_effect_aquisalt": 0.0021220044274059546,
+                  "density_effect_mf6": -0.030687400238676332,
+                  "relative_effect": 1.0691490452401218
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.001311564200466853,
+                  "density_effect_aquisalt": 0.0021220044274059546,
+                  "density_effect_mf6": -0.028799629197266086,
+                  "relative_effect": 1.0736816579432695
+                },
+                "columns|buy_columns": {
+                  "relative_on": 0.0013769880044027637,
+                  "density_effect_aquisalt": 0.0021220044274059546,
+                  "density_effect_mf6": -0.030481182279277874,
+                  "relative_effect": 1.0696168674811726
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.0013850118682426792,
+                  "density_effect_aquisalt": 0.0021220044274059546,
+                  "density_effect_mf6": -0.030687400238676332,
+                  "relative_effect": 1.0691490452401218
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.001311564200466853,
+                  "density_effect_aquisalt": 0.0021220044274059546,
+                  "density_effect_mf6": -0.028799629197266086,
+                  "relative_effect": 1.0736816579432695
+                },
+                "columns|buy_columns": {
+                  "relative_on": 0.0013769880044027637,
+                  "density_effect_aquisalt": 0.0021220044274059546,
+                  "density_effect_mf6": -0.030481182279277874,
+                  "relative_effect": 1.0696168674811726
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                },
+                "columns|buy_faces": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                },
+                "columns|buy_columns": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.0013850083184448417,
+                  "density_effect_aquisalt": 0.0010610022560886279,
+                  "density_effect_mf6": -0.015343700746806022,
+                  "relative_effect": 1.069149045174743
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.0013115606556514123,
+                  "density_effect_aquisalt": 0.0010610022560886279,
+                  "density_effect_mf6": -0.01439981528298162,
+                  "relative_effect": 1.0736816573850478
+                },
+                "columns|buy_columns": {
+                  "relative_on": 0.001376984457914778,
+                  "density_effect_aquisalt": 0.0010610022560886279,
+                  "density_effect_mf6": -0.015240591808858284,
+                  "relative_effect": 1.069616867205376
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": -3.9757376353221364e-11,
+                  "density_effect_aquisalt": 3.4924596548080444e-10,
+                  "density_effect_mf6": 2.7033616788685322e-05,
+                  "relative_effect": -0.9999870810491911
+                },
+                "columns|buy_faces": {
+                  "relative_on": -3.3688468179200114e-11,
+                  "density_effect_aquisalt": 3.4924596548080444e-10,
+                  "density_effect_mf6": 2.393050817772746e-05,
+                  "relative_effect": -0.9999854058274531
+                },
+                "columns|buy_columns": {
+                  "relative_on": -4.242498201135191e-11,
+                  "density_effect_aquisalt": 3.4924596548080444e-10,
+                  "density_effect_mf6": 2.8397596906870604e-05,
+                  "relative_effect": -0.9999877015662055
+                }
+              }
+            },
+            "domain": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.06853185706852456,
+                  "density_effect_aquisalt": 10000.478637630375,
+                  "density_effect_mf6": 9698.241437906525,
+                  "relative_effect": 0.031164124100120465
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.23962115940340287,
+                  "density_effect_aquisalt": 10000.478637630375,
+                  "density_effect_mf6": 8740.08572344788,
+                  "relative_effect": 0.1442083011612935
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.03383792877845384,
+                  "density_effect_aquisalt": 10000.478637630375,
+                  "density_effect_mf6": 10119.901623242753,
+                  "relative_effect": -0.011800804993805
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.00135949872550541,
+                  "density_effect_aquisalt": 27.312673600523794,
+                  "density_effect_mf6": 26.096619300730822,
+                  "relative_effect": 0.046598154564753046
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.00011461379277625267,
+                  "density_effect_aquisalt": 27.312673600523794,
+                  "density_effect_mf6": 27.267480873319528,
+                  "relative_effect": 0.001657385492052789
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.0004796591052691583,
+                  "density_effect_aquisalt": 27.312673600523794,
+                  "density_effect_mf6": 27.82744557571391,
+                  "relative_effect": -0.01849871465167383
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.0558865740933134,
+                  "density_effect_aquisalt": 9973.165964029853,
+                  "density_effect_mf6": 9672.144818605795,
+                  "relative_effect": 0.031122481214817987
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.20295752869122438,
+                  "density_effect_aquisalt": 9973.165964029853,
+                  "density_effect_mf6": 8712.818242574564,
+                  "relative_effect": 0.1446544259693942
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.027070923927720092,
+                  "density_effect_aquisalt": 9973.165964029853,
+                  "density_effect_mf6": 10092.07417766704,
+                  "relative_effect": -0.011782336469575461
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.06853185705700897,
+                  "density_effect_aquisalt": 5000.239318816068,
+                  "density_effect_mf6": 4849.1207189284105,
+                  "relative_effect": 0.03116412410558678
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.23962115939574843,
+                  "density_effect_aquisalt": 5000.239318816068,
+                  "density_effect_mf6": 4370.042861701427,
+                  "relative_effect": 0.1442083011673897
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.03383792879283945,
+                  "density_effect_aquisalt": 5000.239318816068,
+                  "density_effect_mf6": 5059.950811595837,
+                  "relative_effect": -0.011800804988643184
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": -3.3281863247947297e-13,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0013213157653808594,
+                  "relative_effect": -1.0
+                },
+                "columns|buy_faces": {
+                  "relative_on": -2.919907620512154e-13,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0011987686157226562,
+                  "relative_effect": -1.0
+                },
+                "columns|buy_columns": {
+                  "relative_on": -3.485461000763495e-13,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0013685226440429688,
+                  "relative_effect": -1.0
+                }
+              }
+            },
+            "c2_well": {
+              "columns|buy_center": {
+                "relative_on": -9.04334385066601e-11,
+                "density_effect_aquisalt": 2.5091040356528538e-14,
+                "density_effect_mf6": 2.647915220421737e-11
+              },
+              "columns|buy_faces": {
+                "relative_on": -8.421374707923317e-11,
+                "density_effect_aquisalt": 2.5091040356528538e-14,
+                "density_effect_mf6": 2.3369306489939845e-11
+              },
+              "columns|buy_columns": {
+                "relative_on": -9.309442105157541e-11,
+                "density_effect_aquisalt": 2.5091040356528538e-14,
+                "density_effect_mf6": 2.780964347692816e-11
+              }
+            }
+          }
+        },
+        {
+          "time_day": 1825.0,
+          "zone_cells": {
+            "small": 3300,
+            "large": 97,
+            "domain": 8649
+          },
+          "zone_abs_h_minus_H_range_m": {
+            "small": [
+              3.619383288366862e-05,
+              0.049967433879530176
+            ],
+            "large": [
+              0.5126800038302157,
+              1.3777456104955164
+            ],
+            "domain": [
+              3.619383288366862e-05,
+              1.3777456104955164
+            ]
+          },
+          "values": {
+            "small": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": -762.9238791575804,
+                "qL_down_m3_per_day": 339.65871308181636,
+                "qL_up_m3_per_day": -1102.582592239397,
+                "J_minus_kg_per_day": -381.4588021101839,
+                "lower_mass_kg": 1470189751.6427016
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": -117.66656961941446,
+                "qL_down_m3_per_day": 365.98044273724304,
+                "qL_up_m3_per_day": -483.64701235665746,
+                "J_minus_kg_per_day": -58.82997492630665,
+                "lower_mass_kg": 1470189751.675384
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": -764.3177287245328,
+                "qL_down_m3_per_day": 339.6348915032208,
+                "qL_up_m3_per_day": -1103.9526202277539,
+                "J_minus_kg_per_day": -382.15884074565247,
+                "lower_mass_kg": 1470189751.0532763
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": -108.1594521402332,
+                "qL_down_m3_per_day": 369.6897993726427,
+                "qL_up_m3_per_day": -477.84925151287587,
+                "J_minus_kg_per_day": -54.07970497936314,
+                "lower_mass_kg": 1470189751.0535207
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": -56.84705336932812,
+                "qL_down_m3_per_day": 372.24070763759096,
+                "qL_up_m3_per_day": -429.0877610069191,
+                "J_minus_kg_per_day": -28.423507081260333,
+                "lower_mass_kg": 1470189751.0532236
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": -80.14443013907162,
+                "qL_down_m3_per_day": 371.03540538906145,
+                "qL_up_m3_per_day": -451.179835528133,
+                "J_minus_kg_per_day": -40.07219402692364,
+                "lower_mass_kg": 1470189751.0535703
+              }
+            },
+            "large": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": 24.910721483925865,
+                "qL_down_m3_per_day": 24.910721483925865,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.462110815894366,
+                "lower_mass_kg": 491062.92730056326
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": 24.957910585801546,
+                "qL_down_m3_per_day": 24.957910585801546,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.485871116730522,
+                "lower_mass_kg": 491062.9325636503
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": 24.908060950872237,
+                "qL_down_m3_per_day": 24.908060950872237,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.484153607322911,
+                "lower_mass_kg": 491064.532421857
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": 24.821968109681315,
+                "qL_down_m3_per_day": 24.821968109681315,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.441195500959175,
+                "lower_mass_kg": 491064.5174839104
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": 24.823238235116325,
+                "qL_down_m3_per_day": 24.823238235116325,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.441573002208342,
+                "lower_mass_kg": 491064.5018473149
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": 24.82217992195925,
+                "qL_down_m3_per_day": 24.82217992195925,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 12.441303127460017,
+                "lower_mass_kg": 491064.5176453885
+              }
+            },
+            "domain": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": -15095.015890992217,
+                "qL_down_m3_per_day": 911.4755163530967,
+                "qL_up_m3_per_day": -16006.491407345315,
+                "J_minus_kg_per_day": -7547.4953239255665,
+                "lower_mass_kg": 3001556251.531172
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": -5170.942881684181,
+                "qL_down_m3_per_day": 935.874939124516,
+                "qL_up_m3_per_day": -6106.8178208086965,
+                "J_minus_kg_per_day": -2585.457422419758,
+                "lower_mass_kg": 3001556251.7721834
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": -15079.672573184087,
+                "qL_down_m3_per_day": 911.3921129694273,
+                "qL_up_m3_per_day": -15991.064686153512,
+                "J_minus_kg_per_day": -7539.802278227143,
+                "lower_mass_kg": 3001556252.741503
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": -5240.709556999503,
+                "qL_down_m3_per_day": 934.977569628004,
+                "qL_up_m3_per_day": -6175.687126627507,
+                "J_minus_kg_per_day": -2620.320830380373,
+                "lower_mass_kg": 3001556252.7052183
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": -5563.140347107939,
+                "qL_down_m3_per_day": 937.6800405031331,
+                "qL_up_m3_per_day": -6500.820387611071,
+                "J_minus_kg_per_day": -2781.5365608725815,
+                "lower_mass_kg": 3001556252.6741877
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": -4819.876704116248,
+                "qL_down_m3_per_day": 936.3561889974083,
+                "qL_up_m3_per_day": -5756.232893113656,
+                "J_minus_kg_per_day": -2409.9044008718383,
+                "lower_mass_kg": 3001556252.705846
+              }
+            }
+          },
+          "c2_well_g_per_l": {
+            "aquisalt_off": 0.5000047932362192,
+            "aquisalt_columns": 0.5000049325334929,
+            "mf6_off": 0.5000213250972454,
+            "mf6_buy_center": 0.5000214833729882,
+            "mf6_buy_faces": 0.5000212985575992,
+            "mf6_buy_columns": 0.5000214844394572
+          },
+          "comparison": {
+            "small": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.08789909056542641,
+                  "density_effect_aquisalt": 645.2573095381659,
+                  "density_effect_mf6": 656.1582765842996,
+                  "relative_effect": -0.016613319430915086
+                },
+                "columns|buy_faces": {
+                  "relative_on": -1.0698798380093621,
+                  "density_effect_aquisalt": 645.2573095381659,
+                  "density_effect_mf6": 707.4706753552047,
+                  "relative_effect": -0.08793773082651493
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.4681814995157129,
+                  "density_effect_aquisalt": 645.2573095381659,
+                  "density_effect_mf6": 684.1732985854612,
+                  "relative_effect": -0.056880309605409456
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.010033700258147201,
+                  "density_effect_aquisalt": 26.32172965542668,
+                  "density_effect_mf6": 30.054907869421925,
+                  "relative_effect": -0.12421193337922047
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.01681778691019156,
+                  "density_effect_aquisalt": 26.32172965542668,
+                  "density_effect_mf6": 32.60581613437017,
+                  "relative_effect": -0.19272900432997792
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.013623936094502534,
+                  "density_effect_aquisalt": 26.32172965542668,
+                  "density_effect_mf6": 31.400513885840667,
+                  "relative_effect": -0.16174207367683072
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.012133033222142372,
+                  "density_effect_aquisalt": 618.9355798827395,
+                  "density_effect_mf6": 626.103368714878,
+                  "relative_effect": -0.011448251503343469
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.12715173050311865,
+                  "density_effect_aquisalt": 618.9355798827395,
+                  "density_effect_mf6": 674.8648592208348,
+                  "relative_effect": -0.08287478385327166
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.07196061142785704,
+                  "density_effect_aquisalt": 618.9355798827395,
+                  "density_effect_mf6": 652.7727846996208,
+                  "relative_effect": -0.0518361145102761
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.08783831104027308,
+                  "density_effect_aquisalt": 322.62882718387726,
+                  "density_effect_mf6": 328.0791357662893,
+                  "relative_effect": -0.01661278633181549
+                },
+                "columns|buy_faces": {
+                  "relative_on": -1.0697648167805918,
+                  "density_effect_aquisalt": 322.62882718387726,
+                  "density_effect_mf6": 353.73533366439216,
+                  "relative_effect": -0.08793723306710242
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.4680996724756339,
+                  "density_effect_aquisalt": 322.62882718387726,
+                  "density_effect_mf6": 342.08664671872884,
+                  "relative_effect": -0.05687979849985266
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": 4.2298170336701086e-10,
+                  "density_effect_aquisalt": 0.03268241882324219,
+                  "density_effect_mf6": 0.00024437904357910156,
+                  "relative_effect": 132.73658536585367
+                },
+                "columns|buy_faces": {
+                  "relative_on": 4.231837654134055e-10,
+                  "density_effect_aquisalt": 0.03268241882324219,
+                  "density_effect_mf6": -5.269050598144531e-05,
+                  "relative_effect": 621.2714932126697
+                },
+                "columns|buy_columns": {
+                  "relative_on": 4.229479723030863e-10,
+                  "density_effect_aquisalt": 0.03268241882324219,
+                  "density_effect_mf6": 0.00029397010803222656,
+                  "relative_effect": 110.17599351175994
+                }
+              }
+            },
+            "large": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.005476700135925547,
+                  "density_effect_aquisalt": 0.047189101875680706,
+                  "density_effect_mf6": -0.08609284119092209,
+                  "relative_effect": 1.5481187660078812
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.005425253120066603,
+                  "density_effect_aquisalt": 0.047189101875680706,
+                  "density_effect_mf6": -0.08482271575591227,
+                  "relative_effect": 1.5563262323676728
+                },
+                "columns|buy_columns": {
+                  "relative_on": 0.005468120216235306,
+                  "density_effect_aquisalt": 0.047189101875680706,
+                  "density_effect_mf6": -0.08588102891298632,
+                  "relative_effect": 1.549470616188031
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.005476700135925547,
+                  "density_effect_aquisalt": 0.047189101875680706,
+                  "density_effect_mf6": -0.08609284119092209,
+                  "relative_effect": 1.5481187660078812
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.005425253120066603,
+                  "density_effect_aquisalt": 0.047189101875680706,
+                  "density_effect_mf6": -0.08482271575591227,
+                  "relative_effect": 1.5563262323676728
+                },
+                "columns|buy_columns": {
+                  "relative_on": 0.005468120216235306,
+                  "density_effect_aquisalt": 0.047189101875680706,
+                  "density_effect_mf6": -0.08588102891298632,
+                  "relative_effect": 1.549470616188031
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                },
+                "columns|buy_faces": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                },
+                "columns|buy_columns": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.0035909423469715797,
+                  "density_effect_aquisalt": 0.023760300836155324,
+                  "density_effect_mf6": -0.04295810636373609,
+                  "relative_effect": 1.553104008704933
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.003560491467945163,
+                  "density_effect_aquisalt": 0.023760300836155324,
+                  "density_effect_mf6": -0.04258060511456918,
+                  "relative_effect": 1.5580075898927424
+                },
+                "columns|buy_columns": {
+                  "relative_on": 0.0035822605408701515,
+                  "density_effect_aquisalt": 0.023760300836155324,
+                  "density_effect_mf6": -0.04285047986289392,
+                  "relative_effect": 1.5544932264978062
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": -3.2275194065872017e-06,
+                  "density_effect_aquisalt": 0.005263087048660964,
+                  "density_effect_mf6": -0.01493794663110748,
+                  "relative_effect": 1.3523300208946298
+                },
+                "columns|buy_faces": {
+                  "relative_on": -3.1956772657611287e-06,
+                  "density_effect_aquisalt": 0.005263087048660964,
+                  "density_effect_mf6": -0.03057454212103039,
+                  "relative_effect": 1.172139521430177
+                },
+                "columns|buy_columns": {
+                  "relative_on": -3.2278482383278857e-06,
+                  "density_effect_aquisalt": 0.005263087048660964,
+                  "density_effect_mf6": -0.014776468509808183,
+                  "relative_effect": 1.3561803041888854
+                }
+              }
+            },
+            "domain": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.013312448353895352,
+                  "density_effect_aquisalt": 9924.073009308036,
+                  "density_effect_mf6": 9838.963016184585,
+                  "relative_effect": 0.008650301153022903
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.07049929373571288,
+                  "density_effect_aquisalt": 9924.073009308036,
+                  "density_effect_mf6": 9516.532226076148,
+                  "relative_effect": 0.0428245051401382
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.0728371697284532,
+                  "density_effect_aquisalt": 9924.073009308036,
+                  "density_effect_mf6": 10259.795869067839,
+                  "relative_effect": -0.0327221773263511
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.0009597764969581985,
+                  "density_effect_aquisalt": 24.399422771419268,
+                  "density_effect_mf6": 23.585456658576618,
+                  "relative_effect": 0.03451135691903845
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.0019250717735748565,
+                  "density_effect_aquisalt": 24.399422771419268,
+                  "density_effect_mf6": 26.287927533705783,
+                  "relative_effect": -0.07183924103051174
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.0005139602627153471,
+                  "density_effect_aquisalt": 24.399422771419268,
+                  "density_effect_mf6": 24.964076027980923,
+                  "relative_effect": -0.022618632307030515
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.011151683109377182,
+                  "density_effect_aquisalt": 9899.673586536617,
+                  "density_effect_mf6": 9815.377559526005,
+                  "relative_effect": 0.008588159395743413
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.06060812994514421,
+                  "density_effect_aquisalt": 9899.673586536617,
+                  "density_effect_mf6": 9490.24429854244,
+                  "relative_effect": 0.043142123122906224
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.060905271590809835,
+                  "density_effect_aquisalt": 9899.673586536617,
+                  "density_effect_mf6": 10234.831793039855,
+                  "relative_effect": -0.03274682117698902
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.013305015002897214,
+                  "density_effect_aquisalt": 4962.037901505808,
+                  "density_effect_mf6": 4919.48144784677,
+                  "relative_effect": 0.008650597448164973
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.07049310126317822,
+                  "density_effect_aquisalt": 4962.037901505808,
+                  "density_effect_mf6": 4758.265717354561,
+                  "relative_effect": 0.04282488542160214
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.07284646705670543,
+                  "density_effect_aquisalt": 4962.037901505808,
+                  "density_effect_mf6": 5129.897877355304,
+                  "relative_effect": -0.0327218942487089
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": -3.1085037836944343e-10,
+                  "density_effect_aquisalt": 0.2410116195678711,
+                  "density_effect_mf6": -0.036284446716308594,
+                  "relative_effect": 7.642284542802323
+                },
+                "columns|buy_faces": {
+                  "relative_on": -3.005121896815138e-10,
+                  "density_effect_aquisalt": 0.2410116195678711,
+                  "density_effect_mf6": -0.06731510162353516,
+                  "relative_effect": 4.580349932705249
+                },
+                "columns|buy_columns": {
+                  "relative_on": -3.110594424839123e-10,
+                  "density_effect_aquisalt": 0.2410116195678711,
+                  "density_effect_mf6": -0.03565692901611328,
+                  "relative_effect": 7.759180507635936
+                }
+              }
+            },
+            "c2_well": {
+              "columns|buy_center": {
+                "relative_on": -3.3100256780407516e-05,
+                "density_effect_aquisalt": 1.3929727371575495e-07,
+                "density_effect_mf6": 1.582757428453263e-07
+              },
+              "columns|buy_faces": {
+                "relative_on": -3.273065398130872e-05,
+                "density_effect_aquisalt": 1.3929727371575495e-07,
+                "density_effect_mf6": -2.653964614740545e-08
+              },
+              "columns|buy_columns": {
+                "relative_on": -3.310238955599011e-05,
+                "density_effect_aquisalt": 1.3929727371575495e-07,
+                "density_effect_mf6": 1.5934221175850638e-07
+              }
+            }
+          }
+        },
+        {
+          "time_day": 7300.0,
+          "zone_cells": {
+            "small": 3300,
+            "large": 97,
+            "domain": 8649
+          },
+          "zone_abs_h_minus_H_range_m": {
+            "small": [
+              3.613249212364167e-05,
+              0.049967410178670235
+            ],
+            "large": [
+              0.5126799748312365,
+              1.3777455804957128
+            ],
+            "domain": [
+              3.613249212364167e-05,
+              1.3777455804957128
+            ]
+          },
+          "values": {
+            "small": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": -762.937747219062,
+                "qL_down_m3_per_day": 339.65742743238184,
+                "qL_up_m3_per_day": -1102.5951746514438,
+                "J_minus_kg_per_day": -268.9606969219163,
+                "lower_mass_kg": 1470301760.178522
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": -149.42334612812272,
+                "qL_down_m3_per_day": 367.7812059871199,
+                "qL_up_m3_per_day": -517.2045521152427,
+                "J_minus_kg_per_day": 44.01977937641231,
+                "lower_mass_kg": 1470307933.2750244
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": -764.331661332531,
+                "qL_down_m3_per_day": 339.63359721256523,
+                "qL_up_m3_per_day": -1103.965258545096,
+                "J_minus_kg_per_day": -380.61822495369654,
+                "lower_mass_kg": 1470191177.3017025
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": -75.36173646240489,
+                "qL_down_m3_per_day": 381.4557200627579,
+                "qL_up_m3_per_day": -456.8174565251628,
+                "J_minus_kg_per_day": -36.393848674527746,
+                "lower_mass_kg": 1470190936.4661126
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": -12.728000618964614,
+                "qL_down_m3_per_day": 385.0873766284087,
+                "qL_up_m3_per_day": -397.81537724737325,
+                "J_minus_kg_per_day": -5.129184981868896,
+                "lower_mass_kg": 1470190887.8133945
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": -47.478608428409544,
+                "qL_down_m3_per_day": 383.12576227317595,
+                "qL_up_m3_per_day": -430.6043707015855,
+                "J_minus_kg_per_day": -22.4630723216303,
+                "lower_mass_kg": 1470190926.9116507
+              }
+            },
+            "large": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": 24.91072032952191,
+                "qL_down_m3_per_day": 24.91072032952191,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 47.05837621127565,
+                "lower_mass_kg": 503431.3706399952
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": 25.016572255930846,
+                "qL_down_m3_per_day": 25.016572255930846,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 48.056592869932174,
+                "lower_mass_kg": 503489.21262752917
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": 24.908059756467328,
+                "qL_down_m3_per_day": 24.908059756467328,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 66.41745793426173,
+                "lower_mass_kg": 513623.6937218533
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": 24.78235804858951,
+                "qL_down_m3_per_day": 24.78235804858951,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 66.20384065326803,
+                "lower_mass_kg": 513034.56474287633
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": 24.783303320055783,
+                "qL_down_m3_per_day": 24.783303320055783,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 65.47540269102946,
+                "lower_mass_kg": 512754.88677967706
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": 24.78257110625716,
+                "qL_down_m3_per_day": 24.78257110625716,
+                "qL_up_m3_per_day": 0.0,
+                "J_minus_kg_per_day": 66.20555629652767,
+                "lower_mass_kg": 513035.57035114995
+              }
+            },
+            "domain": {
+              "aquisalt_off": {
+                "qL_net_m3_per_day": -15095.05545581022,
+                "qL_down_m3_per_day": 911.4741140781434,
+                "qL_up_m3_per_day": -16006.529569888362,
+                "J_minus_kg_per_day": -7323.584895019607,
+                "lower_mass_kg": 3001754062.407075
+              },
+              "aquisalt_columns": {
+                "qL_net_m3_per_day": -4766.5642040164885,
+                "qL_down_m3_per_day": 930.9519764244321,
+                "qL_up_m3_per_day": -5697.51618044092,
+                "J_minus_kg_per_day": -2115.601069991975,
+                "lower_mass_kg": 3001796589.4901085
+              },
+              "mf6_off": {
+                "qL_net_m3_per_day": -15079.711662026351,
+                "qL_down_m3_per_day": 911.3906993347271,
+                "qL_up_m3_per_day": -15991.102361361078,
+                "J_minus_kg_per_day": -7428.974973612851,
+                "lower_mass_kg": 3001630398.590189
+              },
+              "mf6_buy_center": {
+                "qL_net_m3_per_day": -4570.118024772126,
+                "qL_down_m3_per_day": 929.7483258643497,
+                "qL_up_m3_per_day": -5499.8663506364755,
+                "J_minus_kg_per_day": -2180.117760055182,
+                "lower_mass_kg": 3001624255.856015
+              },
+              "mf6_buy_faces": {
+                "qL_net_m3_per_day": -5073.280906944105,
+                "qL_down_m3_per_day": 933.7758340337427,
+                "qL_up_m3_per_day": -6007.056740977847,
+                "J_minus_kg_per_day": -2434.6410414134434,
+                "lower_mass_kg": 3001621932.0008936
+              },
+              "mf6_buy_columns": {
+                "qL_net_m3_per_day": -4147.895244920897,
+                "qL_down_m3_per_day": 931.4513128871015,
+                "qL_up_m3_per_day": -5079.3465578079995,
+                "J_minus_kg_per_day": -1969.1332991264444,
+                "lower_mass_kg": 3001624138.945299
+              }
+            }
+          },
+          "c2_well_g_per_l": {
+            "aquisalt_off": 0.5308586321231711,
+            "aquisalt_columns": 0.5317087668565632,
+            "mf6_off": 0.5497494746184907,
+            "mf6_buy_center": 0.5495522774181473,
+            "mf6_buy_faces": 0.5488894610241405,
+            "mf6_buy_columns": 0.5495538816015334
+          },
+          "comparison": {
+            "small": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.9827481841884621,
+                  "density_effect_aquisalt": 613.5144010909393,
+                  "density_effect_mf6": 688.9699248701261,
+                  "relative_effect": -0.10951932886389856
+                },
+                "columns|buy_faces": {
+                  "relative_on": -10.739734354308812,
+                  "density_effect_aquisalt": 613.5144010909393,
+                  "density_effect_mf6": 751.6036607135663,
+                  "relative_effect": -0.18372616691558724
+                },
+                "columns|buy_columns": {
+                  "relative_on": -2.1471719806916876,
+                  "density_effect_aquisalt": 613.5144010909393,
+                  "density_effect_mf6": 716.8530529041215,
+                  "relative_effect": -0.14415597645087194
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.03584823442518634,
+                  "density_effect_aquisalt": 28.123778554738067,
+                  "density_effect_mf6": 41.82212285019267,
+                  "relative_effect": -0.327538234836195
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.044940893136542516,
+                  "density_effect_aquisalt": 28.123778554738067,
+                  "density_effect_mf6": 45.453779415843485,
+                  "relative_effect": -0.3812664443710665
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.040050964453586094,
+                  "density_effect_aquisalt": 28.123778554738067,
+                  "density_effect_mf6": 43.492165060610716,
+                  "relative_effect": -0.3533598864175939
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.13219086689335738,
+                  "density_effect_aquisalt": 585.3906225362011,
+                  "density_effect_mf6": 647.1478020199332,
+                  "relative_effect": -0.09542979098587726
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.3001120160159866,
+                  "density_effect_aquisalt": 585.3906225362011,
+                  "density_effect_mf6": 706.1498812977228,
+                  "relative_effect": -0.17101080373984776
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.2011131035956722,
+                  "density_effect_aquisalt": 585.3906225362011,
+                  "density_effect_mf6": 673.3608878435106,
+                  "relative_effect": -0.13064356260584262
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 2.2095390012219838,
+                  "density_effect_aquisalt": 312.9804762983286,
+                  "density_effect_mf6": 344.2243762791688,
+                  "relative_effect": -0.09076608785980085
+                },
+                "columns|buy_faces": {
+                  "relative_on": 9.582217161599237,
+                  "density_effect_aquisalt": 312.9804762983286,
+                  "density_effect_mf6": 375.48903997182765,
+                  "relative_effect": -0.1664724053681806
+                },
+                "columns|buy_columns": {
+                  "relative_on": 2.959650877054092,
+                  "density_effect_aquisalt": 312.9804762983286,
+                  "density_effect_mf6": 358.15515263206623,
+                  "relative_effect": -0.12613158292363227
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": 7.9579329466569e-05,
+                  "density_effect_aquisalt": 6173.096502304077,
+                  "density_effect_mf6": -240.83558988571167,
+                  "relative_effect": 26.631994445810584
+                },
+                "columns|buy_faces": {
+                  "relative_on": 7.961242488990563e-05,
+                  "density_effect_aquisalt": 6173.096502304077,
+                  "density_effect_mf6": -289.48830795288086,
+                  "relative_effect": 22.324165200167094
+                },
+                "columns|buy_columns": {
+                  "relative_on": 7.958582877364455e-05,
+                  "density_effect_aquisalt": 6173.096502304077,
+                  "density_effect_mf6": -250.39005184173584,
+                  "relative_effect": 25.653920780390706
+                }
+              }
+            },
+            "large": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.009450844301503634,
+                  "density_effect_aquisalt": 0.10585192640893482,
+                  "density_effect_mf6": -0.1257017078778162,
+                  "relative_effect": 1.842088211815104
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.009412342368674139,
+                  "density_effect_aquisalt": 0.10585192640893482,
+                  "density_effect_mf6": -0.12475643641154477,
+                  "relative_effect": 1.8484686598433444
+                },
+                "columns|buy_columns": {
+                  "relative_on": 0.009442165975047144,
+                  "density_effect_aquisalt": 0.10585192640893482,
+                  "density_effect_mf6": -0.12548865021016908,
+                  "relative_effect": 1.8435179295629798
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.009450844301503634,
+                  "density_effect_aquisalt": 0.10585192640893482,
+                  "density_effect_mf6": -0.1257017078778162,
+                  "relative_effect": 1.842088211815104
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.009412342368674139,
+                  "density_effect_aquisalt": 0.10585192640893482,
+                  "density_effect_mf6": -0.12475643641154477,
+                  "relative_effect": 1.8484686598433444
+                },
+                "columns|buy_columns": {
+                  "relative_on": 0.009442165975047144,
+                  "density_effect_aquisalt": 0.10585192640893482,
+                  "density_effect_mf6": -0.12548865021016908,
+                  "relative_effect": 1.8435179295629798
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                },
+                "columns|buy_faces": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                },
+                "columns|buy_columns": {
+                  "relative_on": null,
+                  "density_effect_aquisalt": 0.0,
+                  "density_effect_mf6": 0.0,
+                  "relative_effect": null
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.2741117071799376,
+                  "density_effect_aquisalt": 0.9982166586565242,
+                  "density_effect_mf6": -0.21361728099370225,
+                  "relative_effect": 5.672920907957597
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.2660359326584756,
+                  "density_effect_aquisalt": 0.9982166586565242,
+                  "density_effect_mf6": -0.9420552432322751,
+                  "relative_effect": 2.0596158408200718
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.27413051776663905,
+                  "density_effect_aquisalt": 0.9982166586565242,
+                  "density_effect_mf6": -0.21190163773405857,
+                  "relative_effect": 5.710754807423004
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": -0.018605670594789504,
+                  "density_effect_aquisalt": 57.84198753396049,
+                  "density_effect_mf6": -589.1289789769799,
+                  "relative_effect": 1.0981822140788302
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.01807037707693114,
+                  "density_effect_aquisalt": 57.84198753396049,
+                  "density_effect_mf6": -868.8069421762484,
+                  "relative_effect": 1.0665763413320268
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.018607594239687362,
+                  "density_effect_aquisalt": 57.84198753396049,
+                  "density_effect_mf6": -588.123370703368,
+                  "relative_effect": 1.0983500918604614
+                }
+              }
+            },
+            "domain": {
+              "qL_net_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.042984924717378116,
+                  "density_effect_aquisalt": 10328.49125179373,
+                  "density_effect_mf6": 10509.593637254226,
+                  "relative_effect": -0.01723210161223807
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.06045726790089516,
+                  "density_effect_aquisalt": 10328.49125179373,
+                  "density_effect_mf6": 10006.430755082247,
+                  "relative_effect": 0.03218535205951526
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.14915250327335342,
+                  "density_effect_aquisalt": 10328.49125179373,
+                  "density_effect_mf6": 10931.816417105454,
+                  "relative_effect": -0.05518983692112473
+                }
+              },
+              "qL_down_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.001294598254816394,
+                  "density_effect_aquisalt": 19.477862346288703,
+                  "density_effect_mf6": 18.35762652962262,
+                  "relative_effect": 0.061022911369202494
+                },
+                "columns|buy_faces": {
+                  "relative_on": -0.003024127961324565,
+                  "density_effect_aquisalt": 19.477862346288703,
+                  "density_effect_mf6": 22.38513469901568,
+                  "relative_effect": -0.12987513328900432
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.0005360843403845038,
+                  "density_effect_aquisalt": 19.477862346288703,
+                  "density_effect_mf6": 20.060613552374434,
+                  "relative_effect": -0.029049520572453053
+                }
+              },
+              "qL_up_m3_per_day": {
+                "columns|buy_center": {
+                  "relative_on": -0.03593720596166328,
+                  "density_effect_aquisalt": 10309.013389447442,
+                  "density_effect_mf6": 10491.236010724602,
+                  "relative_effect": -0.017369032694611413
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.0515294883807838,
+                  "density_effect_aquisalt": 10309.013389447442,
+                  "density_effect_mf6": 9984.045620383231,
+                  "relative_effect": 0.032548706348132395
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.12170258823601368,
+                  "density_effect_aquisalt": 10309.013389447442,
+                  "density_effect_mf6": 10911.755803553078,
+                  "relative_effect": -0.05523789433680065
+                }
+              },
+              "J_minus_kg_per_day": {
+                "columns|buy_center": {
+                  "relative_on": 0.02959321337833332,
+                  "density_effect_aquisalt": 5207.983825027632,
+                  "density_effect_mf6": 5248.857213557669,
+                  "relative_effect": -0.007787102385727347
+                },
+                "columns|buy_faces": {
+                  "relative_on": 0.13104189323788296,
+                  "density_effect_aquisalt": 5207.983825027632,
+                  "density_effect_mf6": 4994.333932199407,
+                  "relative_effect": 0.04277845569171567
+                },
+                "columns|buy_columns": {
+                  "relative_on": -0.07438184653649758,
+                  "density_effect_aquisalt": 5207.983825027632,
+                  "density_effect_mf6": 5459.841674486406,
+                  "relative_effect": -0.04612914887911401
+                }
+              },
+              "lower_mass_kg": {
+                "columns|buy_center": {
+                  "relative_on": 5.7413459981565154e-05,
+                  "density_effect_aquisalt": 42527.08303356171,
+                  "density_effect_mf6": -6142.734173774719,
+                  "relative_effect": 7.923152106292229
+                },
+                "columns|buy_faces": {
+                  "relative_on": 5.8187704238444765e-05,
+                  "density_effect_aquisalt": 42527.08303356171,
+                  "density_effect_mf6": -8466.589295387268,
+                  "relative_effect": 6.022929724101668
+                },
+                "columns|buy_columns": {
+                  "relative_on": 5.7452411370177924e-05,
+                  "density_effect_aquisalt": 42527.08303356171,
+                  "density_effect_mf6": -6259.644889831543,
+                  "relative_effect": 7.793849137136305
+                }
+              }
+            },
+            "c2_well": {
+              "columns|buy_center": {
+                "relative_on": -0.032469177719387676,
+                "density_effect_aquisalt": 0.0008501347333921272,
+                "density_effect_mf6": -0.00019719720034339083
+              },
+              "columns|buy_faces": {
+                "relative_on": -0.03130082719300319,
+                "density_effect_aquisalt": 0.0008501347333921272,
+                "density_effect_mf6": -0.000860013594350173
+              },
+              "columns|buy_columns": {
+                "relative_on": -0.032472002004544476,
+                "density_effect_aquisalt": 0.0008501347333921272,
+                "density_effect_mf6": -0.00019559301695726283
+              }
+            }
+          }
+        }
+      ],
+      "aquisalt_checks": {
+        "off": {
+          "max_water_cell_consistency_residual": 1.994592144779074e-12,
+          "max_abs_salt_relative_residual": 2.036868856016001e-11,
+          "wall_time_s": 2349.9824999
+        },
+        "columns": {
+          "max_water_cell_consistency_residual": 2.1850217125031327e-12,
+          "max_abs_salt_relative_residual": 9.656333286986225e-12,
+          "wall_time_s": 2023.5094362
+        }
+      },
+      "mf6_checks": {
+        "off": {
+          "gwf_max_abs_percent_discrepancy": 0.0,
+          "gwt_max_abs_percent_discrepancy": 0.0,
+          "wall_time_s": 1515.6220229
+        },
+        "buy_center": {
+          "gwf_max_abs_percent_discrepancy": 0.0,
+          "gwt_max_abs_percent_discrepancy": 0.0,
+          "wall_time_s": 4314.4612044000005
+        },
+        "buy_faces": {
+          "gwf_max_abs_percent_discrepancy": 0.0,
+          "gwt_max_abs_percent_discrepancy": 0.0,
+          "wall_time_s": 3908.4417374999994
+        },
+        "buy_columns": {
+          "gwf_max_abs_percent_discrepancy": 0.0,
+          "gwt_max_abs_percent_discrepancy": 0.0,
+          "wall_time_s": 3527.7521662
+        }
+      }
+    }
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t10d_density_6b",
+      "description": "T10d repeated with the hydrostatic aquifer-column density leakage (flow.density_leakage.aquifer_columns = true, H at mid-depth of the lower horizon); delta c = 20 g/l only, 20 years. MF6 runs: off, buy_center and buy_faces as in 6a (same inputs, taken from the 6a restart cache) and buy_columns (MF6 heads converted with the 6b reading of h and H)",
+      "t10_config": "t10_mf6.json",
+      "Na": 10,
+      "density_leakage": {
+        "enabled": true,
+        "epsilon": 0.0007143,
+        "viscosity": false,
+        "xi": 0.001556,
+        "c_mean": "aquifers",
+        "aquifer_columns": true,
+        "lower_head_elevation": "mid"
+      },
+      "density_note": "epsilon in m3/kg (c in g/l = kg/m3): rho = rho_0 (1 + epsilon c); MF6 BUY drhodc = epsilon rho_0 = 0.7143 kg/m3 per g/l, denseref = rho_0, crhoref = 0. 6b reading: h is the water table, H the freshwater head of the lower horizon at mid-depth; c_mean is not used with aquifer_columns = true",
+      "rho0_kg_per_m3": 1000.0,
+      "c_mean_variants": [
+        "columns"
+      ],
+      "delta_c_cases": [
+        {
+          "label": "dc20",
+          "c1_g_per_l": 20.5,
+          "c2_g_per_l": 0.5,
+          "cprime_g_per_l": 0.5
+        }
+      ],
+      "delta_c_note": "c1 initial and the upper boundary inflow concentration are set to the case value, c2 and c' initial and the lower inflow stay 0.5 g/l; recharge concentration as in T10 (1 g/l)",
+      "head_zones_m": {
+        "small_max": 0.05,
+        "large_min": 0.5
+      },
+      "head_zones_note": "the T10 run itself has both head-difference ranges: |h - H| of the density-off aquisalt run at each output time; small: |h - H| <= 0.05 m (a few cm, far from the well), large: |h - H| >= 0.5 m (around the well, up to 1.38 m)",
+      "parallel_processes": 6,
+      "workspace": "results/mf6/t10d",
+      "mf6_variants": [
+        "off",
+        "buy_center",
+        "buy_faces",
+        "buy_columns"
+      ],
+      "mf6_settings_config": "t10d_density_mf6.json"
+    },
+    "git_commit": "f9406a4e7c9f09157b500be2ecf624281679ee4c-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-17T18:34:23.502837+00:00",
+    "wall_time_s": 3532.9126560999994
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "name": "t3_convergence_3a",
+  "description": "T3 repeated on grids that put the well at a cell centre (domain 2025 m as configs/base.json, well at 1012.5 m, refinement ratio 3: 5, 15, 45, 135 cells). Base scenario with salt c1 = 5, c2 = 0.5, c' = 0.5, cR = 1 g/l; t = 1000 days",
+  "domain": {
+    "length_x_m": 2025.0,
+    "length_y_m": 2025.0,
+    "dx_m": 45.0,
+    "dy_m": 45.0
+  },
+  "fields": {
+    "K1_m_per_day": 10.0,
+    "Sy": 0.15,
+    "z1_m": 0.0,
+    "zs_m": 22.0,
+    "Kprime_m_per_day": 0.001,
+    "bprime_m": 5.0,
+    "T2_m2_per_day": 600.0,
+    "S2": 0.0001
+  },
+  "initial": {
+    "h_m": 20.0,
+    "H_m": 20.0
+  },
+  "boundaries": {
+    "upper": {
+      "west": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "east": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "south": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "north": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      }
+    },
+    "lower": {
+      "west": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "east": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "south": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "north": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      }
+    }
+  },
+  "forcing": {
+    "recharge_m_per_day": 0.0005,
+    "evaporation": {
+      "E0_m_per_day": 0.003,
+      "delta_critical_m": 3.0,
+      "nu": 1.0
+    },
+    "wells": [
+      {
+        "layer": "lower",
+        "x_m": 1012.5,
+        "y_m": 1012.5,
+        "rate_m3_per_day": 1000.0
+      }
+    ]
+  },
+  "time": {
+    "output_days": [
+      1000.0
+    ],
+    "max_step_day": 2.5,
+    "max_picard_iterations": 100
+  },
+  "transport": {
+    "fields": {
+      "n1": 0.15,
+      "n2": 0.25,
+      "b2_m": 20.0,
+      "nprime": 0.45,
+      "alpha_L1_m": 10.0,
+      "alpha_T1_m": 1.0,
+      "alpha_L2_m": 10.0,
+      "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-05,
+      "Dstar2_m2_per_day": 8.64e-05,
+      "alphaprime_z_m": 0.05,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": 5.0,
+      "c2_g_per_l": 0.5,
+      "cprime_g_per_l": 0.5
+    },
+    "recharge_concentration_g_per_l": 1.0,
+    "boundary_inflow_concentration_g_per_l": {
+      "upper": 5.0,
+      "lower": 0.5
+    },
+    "injection_concentration_g_per_l": 0.0,
+    "aquitard": {
+      "M_min": 80
+    },
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal",
+    "aquitard_scheme": "exponential"
+  },
+  "convergence": {
+    "dx_m": [
+      405.0,
+      135.0,
+      45.0,
+      15.0
+    ],
+    "M": [
+      5,
+      10,
+      20,
+      40,
+      80
+    ],
+    "tau_day": [
+      20.0,
+      10.0,
+      5.0,
+      2.5
+    ],
+    "fine": {
+      "dx_m": 15.0,
+      "M": 80,
+      "tau_day": 2.5
+    },
+    "notes": [
+      "boundary inflow concentrations equal the initial layer values (assumed)",
+      "transport fields as in configs/salt_front.json (assumed)",
+      "uniform time step tau = max_step_day, no geometric schedule, so that tau halves exactly",
+      "dx refinement ratio 3 keeps the well at a cell centre on every grid (ratio 2 cannot, cell-centred grids are not nested at centres)",
+      "M_rule = peclet_only in the M family so that the given M is used; the automatic rule would give M >= 55 (t_min = 1000 days)",
+      "indicators J+ and mean c' added (T3 supplement)"
+    ],
+    "comparison": {
+      "aquitard_scheme": "upwind",
+      "M": [
+        10,
+        20,
+        40,
+        80
+      ],
+      "note": "M family repeated with the upwind aquitard scheme (comparison row only)"
+    },
+    "parallel_processes": 8,
+    "dx_ratio": 3.0,
+    "M_rule": "peclet_only"
+  }
+}

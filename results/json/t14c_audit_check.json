@@ -1,0 +1,380 @@
+{
+  "description": "Series 14c: follow-up of table (iii), written after its result was seen; the earlier check (F3) gives the values of Phi1 after R1 = 0.045, this file repeats them with R1 = 0.03",
+  "quoted": {
+    "0.045,0": 0.118,
+    "0.03,1e-05": 0.108,
+    "0.03,0.0001": 0.069,
+    "0.03,0.0003": "no violation"
+  },
+  "rows": [
+    {
+      "R1": 0.045,
+      "Phi1": 0.0,
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "u_s": 1.0,
+      "nodes": 3003,
+      "undefined": 1487,
+      "grid_nodes": 51975,
+      "M1": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.0,
+        "at": {
+          "P": 0.0,
+          "R1": 0.045,
+          "Phi1": 0.0,
+          "R": 0.001,
+          "Phi": 0.0,
+          "T": 70.71067811865474,
+          "u2_M0": 0.020831759674659684
+        }
+      },
+      "M2": {
+        "violations": 60,
+        "share_of_nodes": 0.01998001998001998,
+        "share_of_defined": 0.0395778364116095,
+        "max_abs_eps": 0.1182454070108947,
+        "at": {
+          "P": 0.0,
+          "R1": 0.045,
+          "Phi1": 0.0,
+          "R": 5.623413251903491,
+          "Phi": 1.0,
+          "T": 643.0540834175725,
+          "u2_M0": 0.012444804224330178
+        }
+      }
+    },
+    {
+      "R1": 0.045,
+      "Phi1": 1e-05,
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "u_s": 1.0,
+      "nodes": 3003,
+      "undefined": 1485,
+      "grid_nodes": 51975,
+      "M1": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.0,
+        "at": {
+          "P": 0.0,
+          "R1": 0.045,
+          "Phi1": 1e-05,
+          "R": 0.001,
+          "Phi": 0.0,
+          "T": 70.71067811865474,
+          "u2_M0": 0.020838429245422067
+        }
+      },
+      "M2": {
+        "violations": 62,
+        "share_of_nodes": 0.020646020646020648,
+        "share_of_defined": 0.04084321475625823,
+        "max_abs_eps": 0.10758653223529491,
+        "at": {
+          "P": 0.0,
+          "R1": 0.045,
+          "Phi1": 1e-05,
+          "R": 4.216965034285822,
+          "Phi": 1.0,
+          "T": 515.6692688606229,
+          "u2_M0": 0.011853819682692168
+        }
+      }
+    },
+    {
+      "R1": 0.045,
+      "Phi1": 0.0001,
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "u_s": 1.0,
+      "nodes": 3003,
+      "undefined": 1463,
+      "grid_nodes": 51975,
+      "M1": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.0,
+        "at": {
+          "P": 0.0,
+          "R1": 0.045,
+          "Phi1": 0.0001,
+          "R": 0.001,
+          "Phi": 0.0,
+          "T": 70.71067811865474,
+          "u2_M0": 0.020898380736901374
+        }
+      },
+      "M2": {
+        "violations": 46,
+        "share_of_nodes": 0.015318015318015318,
+        "share_of_defined": 0.02987012987012987,
+        "max_abs_eps": 0.06936258197042533,
+        "at": {
+          "P": 0.0,
+          "R1": 0.045,
+          "Phi1": 0.0001,
+          "R": 1.7782794100389228,
+          "Phi": 1.0,
+          "T": 265.9147948472494,
+          "u2_M0": 0.013554681978316406
+        }
+      }
+    },
+    {
+      "R1": 0.045,
+      "Phi1": 0.0003,
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "u_s": 1.0,
+      "nodes": 3003,
+      "undefined": 1411,
+      "grid_nodes": 51975,
+      "M1": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.0,
+        "at": {
+          "P": 0.0,
+          "R1": 0.045,
+          "Phi1": 0.0003,
+          "R": 0.001,
+          "Phi": 0.0,
+          "T": 70.71067811865474,
+          "u2_M0": 0.021031126807380607
+        }
+      },
+      "M2": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.0484260590332668,
+        "at": {
+          "P": 0.0,
+          "R1": 0.045,
+          "Phi1": 0.0003,
+          "R": 10.0,
+          "Phi": 10.0,
+          "T": 170.9975946676698,
+          "u2_M0": 0.017469169946269618
+        }
+      }
+    },
+    {
+      "R1": 0.03,
+      "Phi1": 0.0,
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "u_s": 1.0,
+      "nodes": 13167,
+      "undefined": 4956,
+      "grid_nodes": 51975,
+      "M1": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.004925967468477843,
+        "at": {
+          "P": -0.005,
+          "R1": 0.03,
+          "Phi1": 0.0,
+          "R": 10.0,
+          "Phi": 0.0,
+          "T": 56.70335454880833,
+          "u2_M0": 0.9554895521962691
+        }
+      },
+      "M2": {
+        "violations": 31,
+        "share_of_nodes": 0.002354370775423407,
+        "share_of_defined": 0.0037754232127633664,
+        "max_abs_eps": 0.08553897359908291,
+        "at": {
+          "P": 0.0,
+          "R1": 0.03,
+          "Phi1": 0.0,
+          "R": 5.623413251903491,
+          "Phi": 1.0,
+          "T": 1000.0,
+          "u2_M0": 0.010158573678754222
+        }
+      }
+    },
+    {
+      "R1": 0.03,
+      "Phi1": 1e-05,
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "u_s": 1.0,
+      "nodes": 13167,
+      "undefined": 4947,
+      "grid_nodes": 51975,
+      "M1": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.004926013682014396,
+        "at": {
+          "P": -0.005,
+          "R1": 0.03,
+          "Phi1": 1e-05,
+          "R": 10.0,
+          "Phi": 0.0,
+          "T": 56.70335454880833,
+          "u2_M0": 0.9555087055882672
+        }
+      },
+      "M2": {
+        "violations": 32,
+        "share_of_nodes": 0.002430318219791904,
+        "share_of_defined": 0.0038929440389294406,
+        "max_abs_eps": 0.07292837541941677,
+        "at": {
+          "P": 0.0,
+          "R1": 0.03,
+          "Phi1": 1e-05,
+          "R": 4.216965034285822,
+          "Phi": 1.0,
+          "T": 801.9065303497488,
+          "u2_M0": 0.0102493464749238
+        }
+      }
+    },
+    {
+      "R1": 0.03,
+      "Phi1": 0.0001,
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "u_s": 1.0,
+      "nodes": 13167,
+      "undefined": 4905,
+      "grid_nodes": 51975,
+      "M1": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.004926428453804865,
+        "at": {
+          "P": -0.005,
+          "R1": 0.03,
+          "Phi1": 0.0001,
+          "R": 10.0,
+          "Phi": 0.0,
+          "T": 56.70335454880833,
+          "u2_M0": 0.9556806390796921
+        }
+      },
+      "M2": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.0428052835216739,
+        "at": {
+          "P": -0.001,
+          "R1": 0.03,
+          "Phi1": 0.0001,
+          "R": 2.371373705661655,
+          "Phi": 1.0,
+          "T": 413.51855420001385,
+          "u2_M0": 0.025859074285399353
+        }
+      }
+    },
+    {
+      "R1": 0.03,
+      "Phi1": 0.0003,
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "u_s": 1.0,
+      "nodes": 13167,
+      "undefined": 4802,
+      "grid_nodes": 51975,
+      "M1": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.004927342801269496,
+        "at": {
+          "P": -0.005,
+          "R1": 0.03,
+          "Phi1": 0.0003,
+          "R": 10.0,
+          "Phi": 0.0,
+          "T": 56.70335454880833,
+          "u2_M0": 0.956059847806662
+        }
+      },
+      "M2": {
+        "violations": 0,
+        "share_of_nodes": 0.0,
+        "share_of_defined": 0.0,
+        "max_abs_eps": 0.03443454036529725,
+        "at": {
+          "P": -0.005,
+          "R1": 0.03,
+          "Phi1": 0.0003,
+          "R": 10.0,
+          "Phi": 0.0,
+          "T": 36.463323686085545,
+          "u2_M0": 0.9586523825787802
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "configuration": {
+      "name": "t14c_audit_check",
+      "description": "Series 14c: follow-up of table (iii), written after its result was seen; the earlier check (F3) gives the values of Phi1 after R1 = 0.045, this file repeats them with R1 = 0.03",
+      "criterion_config": "t14c_criterion.json",
+      "gamma": 0.0,
+      "sigma": 1.0,
+      "R1_Phi1": [
+        [
+          0.045,
+          0.0
+        ],
+        [
+          0.045,
+          1e-05
+        ],
+        [
+          0.045,
+          0.0001
+        ],
+        [
+          0.045,
+          0.0003
+        ],
+        [
+          0.03,
+          0.0
+        ],
+        [
+          0.03,
+          1e-05
+        ],
+        [
+          0.03,
+          0.0001
+        ],
+        [
+          0.03,
+          0.0003
+        ]
+      ]
+    },
+    "git_commit": "a73279c4aebf6a5d304030e9ae61a5337b511309-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-19T21:18:22.797369+00:00",
+    "wall_time_s": 97.77535970000099
+  }
+}

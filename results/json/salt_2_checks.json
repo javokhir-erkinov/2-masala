@@ -1,0 +1,2175 @@
+{
+  "t13_full_vs_condensed": {
+    "config": "salt_t13.json",
+    "grid_shape": [
+      5,
+      5
+    ],
+    "sublayers": 8,
+    "unknowns_full": 250,
+    "unknowns_condensed": 50,
+    "qL_min_m_per_day": -2.5118661329649683e-06,
+    "qL_max_m_per_day": 7.17284496417264e-05,
+    "max_abs_difference_g_per_l": 1.7763568394002505e-15,
+    "max_relative_difference": 3.5517209615137255e-16,
+    "relative_difference_definition": "max|c_condensed - c_full| / max|c_full| over c1, c2, c'",
+    "J_top_max_relative_difference": 1.153337648182068e-15,
+    "J_bottom_max_relative_difference": 2.1625080903413775e-16
+  },
+  "constant_concentration": {
+    "consistent": {
+      "config": "salt_constant.json",
+      "steps": 100,
+      "reference_concentration_g_per_l": 2.0,
+      "max_abs_deviation_g_per_l": 2.708944180085382e-14,
+      "max_relative_deviation": 1.354472090042691e-14,
+      "final_abs_deviation_g_per_l": 2.708944180085382e-14,
+      "max_salt_relative_balance_residual": 1.1746816080235656e-12,
+      "max_water_cell_consistency_residual": 2.455517271032906e-14,
+      "aquitard_sublayers": 8,
+      "H_range_m": [
+        19.600501890521276,
+        19.898940805859628
+      ]
+    },
+    "without_S2_term_in_W2": {
+      "config": "salt_constant_inconsistent_W2.json",
+      "steps": 100,
+      "reference_concentration_g_per_l": 2.0,
+      "max_abs_deviation_g_per_l": 1.583614035083336e-05,
+      "max_relative_deviation": 7.91807017541668e-06,
+      "final_abs_deviation_g_per_l": 1.0660414328178547e-05,
+      "max_salt_relative_balance_residual": 9.250715652926154e-13,
+      "max_water_cell_consistency_residual": 2.455517271032906e-14,
+      "aquitard_sublayers": 8,
+      "H_range_m": [
+        19.600501890521276,
+        19.898940805859628
+      ]
+    }
+  },
+  "salt_balance": {
+    "salt_t13.json": {
+      "steps": 1,
+      "max_abs_residual_kg": 1.5302248357329518e-10,
+      "max_relative_residual": 1.5302147585971546e-12,
+      "max_relative_residual_to_total_mass": 4.438783651466868e-17,
+      "min_wells_extracted_salt_kg_per_step": 100.00065854389004,
+      "reference_at_max": 100.00065854389004,
+      "reference_definition_at_max": "salt mass extracted by wells (kg)",
+      "total_wells_extracted_salt_kg": 100.00065854389004,
+      "total_recharge_salt_kg": 25.0,
+      "total_boundary_inflow_salt_kg": 596.7559098708741,
+      "aquitard_sublayers_final": 8,
+      "aquitard_sublayers_minimum": 8,
+      "aquitard_max_peclet_prime": 8.445313432275078
+    },
+    "salt_constant.json": {
+      "steps": 100,
+      "max_abs_residual_kg": 5.40353539690841e-10,
+      "max_relative_residual": 1.1746816080235656e-12,
+      "max_relative_residual_to_total_mass": 1.6457293596912215e-16,
+      "min_wells_extracted_salt_kg_per_step": 460.0,
+      "reference_at_max": 460.0000000000007,
+      "reference_definition_at_max": "salt mass extracted by wells (kg)",
+      "total_wells_extracted_salt_kg": 46000.00000000005,
+      "total_recharge_salt_kg": 16000.0,
+      "total_boundary_inflow_salt_kg": 33371.18622164955,
+      "aquitard_sublayers_final": 8,
+      "aquitard_sublayers_minimum": 8,
+      "aquitard_max_peclet_prime": 11.599667512651394
+    },
+    "salt_front.json": {
+      "steps": 5,
+      "max_abs_residual_kg": 2.3865140974521637e-09,
+      "max_relative_residual": 1.2127830160257803e-08,
+      "max_relative_residual_to_total_mass": 1.6234794881626544e-16,
+      "min_wells_extracted_salt_kg_per_step": 0.05519438280875842,
+      "reference_at_max": 0.05519438280875842,
+      "reference_definition_at_max": "salt mass extracted by wells (kg)",
+      "total_wells_extracted_salt_kg": 20.19552793815428,
+      "total_recharge_salt_kg": 0.0,
+      "total_boundary_inflow_salt_kg": -790857.5004302722,
+      "aquitard_sublayers_final": 8,
+      "aquitard_sublayers_minimum": 8,
+      "aquitard_max_peclet_prime": 23.647904041349715
+    },
+    "salt_evaporation.json": {
+      "steps": 100,
+      "max_abs_residual_kg": 2.6193447411060333e-10,
+      "max_relative_residual": 2.839398093339873e-16,
+      "max_relative_residual_to_total_mass": 2.839398093339873e-16,
+      "min_wells_extracted_salt_kg_per_step": 0.0,
+      "reference_at_max": 922500.0000000002,
+      "reference_definition_at_max": "total salt mass in the system (kg)",
+      "total_wells_extracted_salt_kg": 0.0,
+      "total_recharge_salt_kg": 0.0,
+      "total_boundary_inflow_salt_kg": 0.0,
+      "aquitard_sublayers_final": 8,
+      "aquitard_sublayers_minimum": 8,
+      "aquitard_max_peclet_prime": 0.16533142132544879
+    },
+    "salt_front_refine.json": {
+      "steps": 5,
+      "max_abs_residual_kg": 1.7462298274040222e-09,
+      "max_relative_residual": 3.15101509895594e-08,
+      "max_relative_residual_to_total_mass": 1.174868194147477e-16,
+      "min_wells_extracted_salt_kg_per_step": 0.05541800888172892,
+      "reference_at_max": 0.05541800888172892,
+      "reference_definition_at_max": "salt mass extracted by wells (kg)",
+      "total_wells_extracted_salt_kg": 20.29917465895837,
+      "total_recharge_salt_kg": 0.0,
+      "total_boundary_inflow_salt_kg": -793387.0775759259,
+      "aquitard_sublayers_final": 6,
+      "aquitard_sublayers_minimum": 2,
+      "aquitard_max_peclet_prime": 23.647904041349715
+    }
+  },
+  "front_upwind_diagonal": {
+    "config": "salt_front.json",
+    "times_day": [
+      100.0,
+      200.0,
+      300.0,
+      400.0,
+      500.0
+    ],
+    "steps": [
+      {
+        "time_day": 100.0,
+        "min_concentration_g_per_l": 5.178709633642351e-19,
+        "max_concentration_g_per_l": 9.797725924422783,
+        "cells_qL_positive_c1_gt_c2": 227,
+        "of_which_J_top_positive": 227,
+        "cells_qL_negative": 0,
+        "max_J_top_where_qL_positive_c1_gt_c2": 0.0027743585427576255,
+        "lower_bound_g_per_l": 0.0,
+        "upper_bound_g_per_l": 10.0,
+        "max_principle_violation_g_per_l": 0.0,
+        "matrix": {
+          "min_diagonal": 76.67767990297668,
+          "positive_off_diagonal_count": 0,
+          "max_off_diagonal": -2.442671567433788e-14,
+          "min_row_dominance_margin": 0.0950283951627522,
+          "min_column_dominance_margin": 0.26888461835303773,
+          "definition": "margin = (a_ii - sum_{j!=i} |a_ij|) / a_ii (row) or over column i"
+        },
+        "block_2x2": {
+          "min_dJtop_dc1": 0.0001202297405745927,
+          "max_dJtop_dc2": -9.770686269735151e-18,
+          "min_dJbottom_dc1": 1.0935524646221065e-17,
+          "min_minus_dJbottom_dc2": 0.00011934712584803967,
+          "min_a": 8.717744896075109e-14,
+          "min_b": 7.844335638413043e-14,
+          "min_g": 0.0,
+          "max_a_plus_b": 0.11999963690292068
+        },
+        "column": {
+          "min_diagonal": 0.0029379398330828016,
+          "max_off_diagonal": -6.227860917812423e-05
+        },
+        "salt_relative_balance_residual": 1.2127830160257803e-08
+      },
+      {
+        "time_day": 200.0,
+        "min_concentration_g_per_l": 1.1117308828486072e-17,
+        "max_concentration_g_per_l": 9.601139294995136,
+        "cells_qL_positive_c1_gt_c2": 226,
+        "of_which_J_top_positive": 226,
+        "cells_qL_negative": 0,
+        "max_J_top_where_qL_positive_c1_gt_c2": 0.0026654773873397877,
+        "lower_bound_g_per_l": 0.0,
+        "upper_bound_g_per_l": 9.797725924422783,
+        "max_principle_violation_g_per_l": 0.0,
+        "matrix": {
+          "min_diagonal": 77.13934412631399,
+          "positive_off_diagonal_count": 0,
+          "max_off_diagonal": -2.4438066265573936e-14,
+          "min_row_dominance_margin": 0.09503990727696454,
+          "min_column_dominance_margin": 0.2688942916276846,
+          "definition": "margin = (a_ii - sum_{j!=i} |a_ij|) / a_ii (row) or over column i"
+        },
+        "block_2x2": {
+          "min_dJtop_dc1": 0.00012029082624693218,
+          "max_dJtop_dc2": -9.775226506229575e-18,
+          "min_dJbottom_dc1": 1.1017267671224631e-17,
+          "min_minus_dJbottom_dc2": 0.00011935304207770869,
+          "min_a": 8.7784314655193e-14,
+          "min_b": 7.847424608829923e-14,
+          "min_g": 9.929889995033559e-17,
+          "max_a_plus_b": 0.12201169125066698
+        },
+        "column": {
+          "min_diagonal": 0.002938003829636299,
+          "max_off_diagonal": -6.228302273353788e-05
+        },
+        "salt_relative_balance_residual": 5.769701194985252e-09
+      },
+      {
+        "time_day": 300.0,
+        "min_concentration_g_per_l": 9.520127278529606e-17,
+        "max_concentration_g_per_l": 9.409983738142003,
+        "cells_qL_positive_c1_gt_c2": 225,
+        "of_which_J_top_positive": 225,
+        "cells_qL_negative": 0,
+        "max_J_top_where_qL_positive_c1_gt_c2": 0.00252062142133988,
+        "lower_bound_g_per_l": 0.0,
+        "upper_bound_g_per_l": 9.601139294995136,
+        "max_principle_violation_g_per_l": 0.0,
+        "matrix": {
+          "min_diagonal": 77.27887037359885,
+          "positive_off_diagonal_count": 0,
+          "max_off_diagonal": -2.4440525308484765e-14,
+          "min_row_dominance_margin": 0.09504361929933301,
+          "min_column_dominance_margin": 0.26889714368547446,
+          "definition": "margin = (a_ii - sum_{j!=i} |a_ij|) / a_ii (row) or over column i"
+        },
+        "block_2x2": {
+          "min_dJtop_dc1": 0.00012030405706178251,
+          "max_dJtop_dc2": -9.776210123393906e-18,
+          "min_dJbottom_dc1": 1.10350433508518e-17,
+          "min_minus_dJbottom_dc2": 0.00011935432347059441,
+          "min_a": 8.791623926431575e-14,
+          "min_b": 7.848093787068952e-14,
+          "min_g": 8.511794725866537e-16,
+          "max_a_plus_b": 0.12256198757382096
+        },
+        "column": {
+          "min_diagonal": 0.002938017690965778,
+          "max_off_diagonal": -6.228397868729505e-05
+        },
+        "salt_relative_balance_residual": 1.001938155570658e-09
+      },
+      {
+        "time_day": 400.0,
+        "min_concentration_g_per_l": 5.016778802620929e-16,
+        "max_concentration_g_per_l": 9.224627893016205,
+        "cells_qL_positive_c1_gt_c2": 225,
+        "of_which_J_top_positive": 225,
+        "cells_qL_negative": 0,
+        "max_J_top_where_qL_positive_c1_gt_c2": 0.0023778398562780976,
+        "lower_bound_g_per_l": 0.0,
+        "upper_bound_g_per_l": 9.409983738142003,
+        "max_principle_violation_g_per_l": 0.0,
+        "matrix": {
+          "min_diagonal": 77.3172356346533,
+          "positive_off_diagonal_count": 0,
+          "max_off_diagonal": -2.4441151047165797e-14,
+          "min_row_dominance_margin": 0.09504461257968845,
+          "min_column_dominance_margin": 0.26889790564229976,
+          "definition": "margin = (a_ii - sum_{j!=i} |a_ij|) / a_ii (row) or over column i"
+        },
+        "block_2x2": {
+          "min_dJtop_dc1": 0.00012030742365827866,
+          "max_dJtop_dc2": -9.776460418866319e-18,
+          "min_dJbottom_dc1": 1.1039570415081739e-17,
+          "min_minus_dJbottom_dc2": 0.00011935464952086225,
+          "min_a": 8.794983502418085e-14,
+          "min_b": 7.848264067341142e-14,
+          "min_g": 4.368702155439392e-15,
+          "max_a_plus_b": 0.12270912268901404
+        },
+        "column": {
+          "min_diagonal": 0.0029380212179994027,
+          "max_off_diagonal": -6.228422193099332e-05
+        },
+        "salt_relative_balance_residual": 1.0656527835869912e-10
+      },
+      {
+        "time_day": 500.0,
+        "min_concentration_g_per_l": 1.970073216443973e-15,
+        "max_concentration_g_per_l": 9.045649547617009,
+        "cells_qL_positive_c1_gt_c2": 223,
+        "of_which_J_top_positive": 223,
+        "cells_qL_negative": 0,
+        "max_J_top_where_qL_positive_c1_gt_c2": 0.0022459484288928208,
+        "lower_bound_g_per_l": 0.0,
+        "upper_bound_g_per_l": 9.224627893016205,
+        "max_principle_violation_g_per_l": 0.0,
+        "matrix": {
+          "min_diagonal": 77.32750521116205,
+          "positive_off_diagonal_count": 0,
+          "max_off_diagonal": -2.444131520619533e-14,
+          "min_row_dominance_margin": 0.09504487646543743,
+          "min_column_dominance_margin": 0.26889810793950214,
+          "definition": "margin = (a_ii - sum_{j!=i} |a_ij|) / a_ii (row) or over column i"
+        },
+        "block_2x2": {
+          "min_dJtop_dc1": 0.00012030830685429217,
+          "max_dJtop_dc2": -9.776526082478132e-18,
+          "min_dJbottom_dc1": 1.1040758319546911e-17,
+          "min_minus_dJbottom_dc2": 0.00011935473505707656,
+          "min_a": 8.795865040719483e-14,
+          "min_b": 7.848308739299377e-14,
+          "min_g": 1.6969240945026934e-14,
+          "max_a_plus_b": 0.12274820417659055
+        },
+        "column": {
+          "min_diagonal": 0.00293802214328477,
+          "max_off_diagonal": -6.228428574377725e-05
+        },
+        "salt_relative_balance_residual": 7.716328247180587e-11
+      }
+    ],
+    "min_concentration_g_per_l": 5.178709633642351e-19,
+    "max_concentration_g_per_l": 9.797725924422783,
+    "max_principle_max_violation_g_per_l": 0.0,
+    "min_matrix_diagonal": 76.67767990297668,
+    "positive_off_diagonal_count": 0,
+    "max_off_diagonal": -2.442671567433788e-14,
+    "min_row_dominance_margin": 0.0950283951627522,
+    "min_column_dominance_margin": 0.26888461835303773,
+    "aquitard_sublayers": 8,
+    "aquitard_max_peclet_prime": 23.647904041349715,
+    "final_masses_kg": {
+      "upper_kg": 13622439.743803777,
+      "lower_kg": 238743.53593896556,
+      "aquitard_kg": 347939.0242990469
+    }
+  },
+  "front_full_tensor": {
+    "config": "salt_front_full_tensor.json",
+    "steps": [
+      {
+        "time_day": 100.0,
+        "min_concentration_g_per_l": 7.627792212958564e-19,
+        "max_concentration_g_per_l": 9.797725680683126,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 1444,
+        "max_off_diagonal": 4.52937801208078,
+        "min_row_dominance_margin": 0.09494042724664585,
+        "tvd_iterations": 0,
+        "salt_relative_balance_residual": 8.366385844447403e-09
+      },
+      {
+        "time_day": 200.0,
+        "min_concentration_g_per_l": 2.3846025911689302e-17,
+        "max_concentration_g_per_l": 9.60113885739617,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 1446,
+        "max_off_diagonal": 4.528708370373228,
+        "min_row_dominance_margin": 0.09495248472756676,
+        "tvd_iterations": 0,
+        "salt_relative_balance_residual": 2.3779563038045142e-09
+      },
+      {
+        "time_day": 300.0,
+        "min_concentration_g_per_l": 1.9994765599770952e-16,
+        "max_concentration_g_per_l": 9.40998305729539,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 1446,
+        "max_off_diagonal": 4.528510493501709,
+        "min_row_dominance_margin": 0.09495634951908583,
+        "tvd_iterations": 0,
+        "salt_relative_balance_residual": 2.56427705116282e-10
+      },
+      {
+        "time_day": 400.0,
+        "min_concentration_g_per_l": 8.356945367282508e-16,
+        "max_concentration_g_per_l": 9.225057929703151,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 1448,
+        "max_off_diagonal": 4.528457643345976,
+        "min_row_dominance_margin": 0.09495738352553795,
+        "tvd_iterations": 0,
+        "salt_relative_balance_residual": 3.5635201540401393e-10
+      },
+      {
+        "time_day": 500.0,
+        "min_concentration_g_per_l": 2.8208035088603896e-15,
+        "max_concentration_g_per_l": 9.048974246662109,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 1448,
+        "max_off_diagonal": 4.528443613508065,
+        "min_row_dominance_margin": 0.09495765821195956,
+        "tvd_iterations": 0,
+        "salt_relative_balance_residual": 1.2969580186204806e-10
+      }
+    ],
+    "min_concentration_g_per_l": 7.627792212958564e-19,
+    "max_concentration_g_per_l": 9.797725680683126,
+    "max_principle_max_violation_g_per_l": 0.0,
+    "positive_off_diagonal_count": 7232,
+    "max_off_diagonal": 4.52937801208078,
+    "max_salt_relative_balance_residual": 8.366385844447403e-09
+  },
+  "front_tvd_van_leer": {
+    "config": "salt_front_tvd.json",
+    "steps": [
+      {
+        "time_day": 100.0,
+        "min_concentration_g_per_l": 1.640549144732717e-20,
+        "max_concentration_g_per_l": 9.797726305299692,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 0,
+        "max_off_diagonal": -2.442671567433788e-14,
+        "min_row_dominance_margin": 0.0950283951627522,
+        "tvd_iterations": 24,
+        "salt_relative_balance_residual": 2.39162098227007e-05
+      },
+      {
+        "time_day": 200.0,
+        "min_concentration_g_per_l": 2.215813814974998e-19,
+        "max_concentration_g_per_l": 9.601140036944987,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 0,
+        "max_off_diagonal": -2.4438066265573936e-14,
+        "min_row_dominance_margin": 0.09503990727696454,
+        "tvd_iterations": 24,
+        "salt_relative_balance_residual": 1.6918831050209783e-06
+      },
+      {
+        "time_day": 300.0,
+        "min_concentration_g_per_l": 1.5370145842115956e-18,
+        "max_concentration_g_per_l": 9.4099825923737,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 0,
+        "max_off_diagonal": -2.4440525308484765e-14,
+        "min_row_dominance_margin": 0.09504361929933301,
+        "tvd_iterations": 23,
+        "salt_relative_balance_residual": 1.5133530873830523e-07
+      },
+      {
+        "time_day": 400.0,
+        "min_concentration_g_per_l": 7.505564951894963e-18,
+        "max_concentration_g_per_l": 9.224624779440646,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 0,
+        "max_off_diagonal": -2.4441151047165797e-14,
+        "min_row_dominance_margin": 0.09504461257968845,
+        "tvd_iterations": 24,
+        "salt_relative_balance_residual": 4.88620128459915e-08
+      },
+      {
+        "time_day": 500.0,
+        "min_concentration_g_per_l": 2.917759814649918e-17,
+        "max_concentration_g_per_l": 9.045652475708662,
+        "max_principle_violation_g_per_l": 0.0,
+        "positive_off_diagonal_count": 0,
+        "max_off_diagonal": -2.444131520619533e-14,
+        "min_row_dominance_margin": 0.09504487646543743,
+        "tvd_iterations": 22,
+        "salt_relative_balance_residual": 1.846628187440505e-08
+      }
+    ],
+    "min_concentration_g_per_l": 1.640549144732717e-20,
+    "max_concentration_g_per_l": 9.797726305299692,
+    "max_principle_max_violation_g_per_l": 0.0,
+    "positive_off_diagonal_count": 0,
+    "max_off_diagonal": -2.442671567433788e-14,
+    "max_salt_relative_balance_residual": 2.39162098227007e-05
+  },
+  "front_variant_differences": [
+    {
+      "variant": "full_tensor",
+      "max_abs_c1_difference_final_g_per_l": 0.014781498462998241
+    },
+    {
+      "variant": "tvd_van_leer",
+      "max_abs_c1_difference_final_g_per_l": 0.0012356910466984061
+    }
+  ],
+  "evaporation": {
+    "config": "salt_evaporation.json",
+    "initial_mean_c1_g_per_l": 1.0,
+    "initial_total_mass_kg": 922500.0,
+    "outputs": [
+      {
+        "time_day": 10.0,
+        "mean_c1_g_per_l": 1.0064688162627453,
+        "min_c1_g_per_l": 1.006468816262744,
+        "mean_h_m": 19.871506623435497,
+        "total_mass_kg": 922500.0000000002,
+        "relative_mass_change": 2.5239094163021096e-16
+      },
+      {
+        "time_day": 50.0,
+        "mean_c1_g_per_l": 1.0290595929751356,
+        "min_c1_g_per_l": 1.0290595929751294,
+        "mean_h_m": 19.43496312397409,
+        "total_mass_kg": 922500.0000000007,
+        "relative_mass_change": 7.571728248906329e-16
+      },
+      {
+        "time_day": 100.0,
+        "mean_c1_g_per_l": 1.0509094572783457,
+        "min_c1_g_per_l": 1.0509094572783384,
+        "mean_h_m": 19.029561883733827,
+        "total_mass_kg": 922499.9999999998,
+        "relative_mass_change": -2.5239094163021096e-16
+      }
+    ],
+    "max_abs_relative_mass_change": 7.571728248906329e-16,
+    "max_salt_relative_balance_residual": 2.839398093339873e-16
+  },
+  "aquitard_column": {
+    "config": "salt_column.json",
+    "settings": {
+      "bprime_m": 5.0,
+      "nprime": 0.45,
+      "alphaprime_z_m": 0.01,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "c1_g_per_l": 1.0,
+      "c2_g_per_l": 0.0,
+      "peclet_values": [
+        0.1,
+        1.0,
+        10.0,
+        50.0
+      ],
+      "M_min": 8,
+      "sublayer_counts": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    "cases": [
+      {
+        "peclet_prime": 0.1,
+        "computed_peclet_prime": 0.10000000000000003,
+        "qL_m_per_day": 7.777555511102223e-07,
+        "exact_J_g_per_m2_day": 8.172913502957673e-06,
+        "rule_M": 8,
+        "rows": [
+          {
+            "M": 1,
+            "grid_peclet": 0.1,
+            "profile_max_abs_error_g_per_l": 0.0003022745329908094,
+            "J_top_relative_error": 0.023578015759556606,
+            "J_bottom_relative_error": 0.02357801575955619,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": true
+          },
+          {
+            "M": 4,
+            "grid_peclet": 0.025,
+            "profile_max_abs_error_g_per_l": 0.000613998365491697,
+            "J_top_relative_error": 0.010353244740035438,
+            "J_bottom_relative_error": 0.01035324474003461,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false
+          },
+          {
+            "M": 8,
+            "grid_peclet": 0.0125,
+            "profile_max_abs_error_g_per_l": 0.00017901211456905486,
+            "J_top_relative_error": 0.00555915782000516,
+            "J_bottom_relative_error": 0.005559157820006818,
+            "is_rule_M": true,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.8971447391056832,
+            "order_profile": 1.7781775904720865
+          },
+          {
+            "M": 16,
+            "grid_peclet": 0.00625,
+            "profile_max_abs_error_g_per_l": 5.18794458077565e-05,
+            "J_top_relative_error": 0.0028754298149143084,
+            "J_bottom_relative_error": 0.0028754298149136865,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9510887155596294,
+            "order_profile": 1.7868222510982539
+          },
+          {
+            "M": 32,
+            "grid_peclet": 0.003125,
+            "profile_max_abs_error_g_per_l": 2.08717729182073e-05,
+            "J_top_relative_error": 0.001461693026495386,
+            "J_bottom_relative_error": 0.0014616930265814066,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9761372646493123,
+            "order_profile": 1.3136099153130774
+          },
+          {
+            "M": 64,
+            "grid_peclet": 0.0015625,
+            "profile_max_abs_error_g_per_l": 9.863277077304389e-06,
+            "J_top_relative_error": 0.0007368422230292614,
+            "J_bottom_relative_error": 0.0007368422226391641,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9882127202136083,
+            "order_profile": 1.0814141857435422
+          },
+          {
+            "M": 128,
+            "grid_peclet": 0.00078125,
+            "profile_max_abs_error_g_per_l": 4.876403328801793e-06,
+            "J_top_relative_error": 0.0003699201382813353,
+            "J_bottom_relative_error": 0.00036992013999531784,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.994141891829744,
+            "order_profile": 1.0162496055506554
+          },
+          {
+            "M": 256,
+            "grid_peclet": 0.000390625,
+            "profile_max_abs_error_g_per_l": 2.4356886563214886e-06,
+            "J_top_relative_error": 0.00018533483179560489,
+            "J_bottom_relative_error": 0.0001853348387549667,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9970797955520356,
+            "order_profile": 1.0014877251544791
+          },
+          {
+            "M": 512,
+            "grid_peclet": 0.0001953125,
+            "profile_max_abs_error_g_per_l": 1.218599794627906e-06,
+            "J_top_relative_error": 9.276111134745827e-05,
+            "J_bottom_relative_error": 9.276111063255615e-05,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9985420369337484,
+            "order_profile": 0.9991053291553319
+          }
+        ]
+      },
+      {
+        "peclet_prime": 1.0,
+        "computed_peclet_prime": 1.0,
+        "qL_m_per_day": 7.791583166332665e-06,
+        "exact_J_g_per_m2_day": 1.2326103078773427e-05,
+        "rule_M": 8,
+        "rows": [
+          {
+            "M": 1,
+            "grid_peclet": 1.0,
+            "profile_max_abs_error_g_per_l": 0.022459331201854504,
+            "J_top_relative_error": 0.1378170058914039,
+            "J_bottom_relative_error": 0.1378170058914039,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": true
+          },
+          {
+            "M": 4,
+            "grid_peclet": 0.25,
+            "profile_max_abs_error_g_per_l": 0.011204931406739282,
+            "J_top_relative_error": 0.06157250922858687,
+            "J_bottom_relative_error": 0.06157250922858659,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false
+          },
+          {
+            "M": 8,
+            "grid_peclet": 0.125,
+            "profile_max_abs_error_g_per_l": 0.006325734946507899,
+            "J_top_relative_error": 0.033545066939414114,
+            "J_bottom_relative_error": 0.03354506693941714,
+            "is_rule_M": true,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.8761857404604315,
+            "order_profile": 0.8248288049982797
+          },
+          {
+            "M": 16,
+            "grid_peclet": 0.0625,
+            "profile_max_abs_error_g_per_l": 0.0034522861099532953,
+            "J_top_relative_error": 0.0174769633132406,
+            "J_bottom_relative_error": 0.017476963313243762,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9406460895652579,
+            "order_profile": 0.8736810734629853
+          },
+          {
+            "M": 32,
+            "grid_peclet": 0.03125,
+            "profile_max_abs_error_g_per_l": 0.0018020674880285803,
+            "J_top_relative_error": 0.008915717690513657,
+            "J_bottom_relative_error": 0.008915717690512696,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9710316924540551,
+            "order_profile": 0.9378989919773302
+          },
+          {
+            "M": 64,
+            "grid_peclet": 0.015625,
+            "profile_max_abs_error_g_per_l": 0.0009222368646486512,
+            "J_top_relative_error": 0.0045022569498080435,
+            "J_bottom_relative_error": 0.004502256950095562,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9857025397973447,
+            "order_profile": 0.9664438005932747
+          },
+          {
+            "M": 128,
+            "grid_peclet": 0.0078125,
+            "profile_max_abs_error_g_per_l": 0.0004664426145094547,
+            "J_top_relative_error": 0.0022622356403798594,
+            "J_bottom_relative_error": 0.0022622356390629354,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9928991836287782,
+            "order_profile": 0.9834377357235854
+          },
+          {
+            "M": 256,
+            "grid_peclet": 0.00390625,
+            "profile_max_abs_error_g_per_l": 0.00023459163719030673,
+            "J_top_relative_error": 0.0011338953417628886,
+            "J_bottom_relative_error": 0.001133895336693515,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9964617259845202,
+            "order_profile": 0.9915480155890648
+          },
+          {
+            "M": 512,
+            "grid_peclet": 0.001953125,
+            "profile_max_abs_error_g_per_l": 0.00011763891712512908,
+            "J_top_relative_error": 0.000567642125907328,
+            "J_bottom_relative_error": 0.000567642125934678,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 0.9982339221630354,
+            "order_profile": 0.9957861752702342
+          }
+        ]
+      },
+      {
+        "peclet_prime": 10.0,
+        "computed_peclet_prime": 10.0,
+        "qL_m_per_day": 7.93469387755102e-05,
+        "exact_J_g_per_m2_day": 7.935054128451114e-05,
+        "rule_M": 8,
+        "rows": [
+          {
+            "M": 3,
+            "grid_peclet": 3.3333333333333335,
+            "profile_max_abs_error_g_per_l": 0.1814453411981043,
+            "J_top_relative_error": 0.007499669712127304,
+            "J_bottom_relative_error": 0.007499669712127816,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": true
+          },
+          {
+            "M": 4,
+            "grid_peclet": 2.5,
+            "profile_max_abs_error_g_per_l": 0.15540067625182885,
+            "J_top_relative_error": 0.004582847721981761,
+            "J_bottom_relative_error": 0.004582847721982102,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false
+          },
+          {
+            "M": 8,
+            "grid_peclet": 1.25,
+            "profile_max_abs_error_g_per_l": 0.11924409275693049,
+            "J_top_relative_error": 0.0012534520749937792,
+            "J_bottom_relative_error": 0.00125345207499395,
+            "is_rule_M": true,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 1.8703375122779846,
+            "order_profile": 0.3820749836752568
+          },
+          {
+            "M": 16,
+            "grid_peclet": 0.625,
+            "profile_max_abs_error_g_per_l": 0.07867247153636303,
+            "J_top_relative_error": 0.0003537669580640675,
+            "J_bottom_relative_error": 0.00035376695805843135,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 1.8250356253257285,
+            "order_profile": 0.5999869857717939
+          },
+          {
+            "M": 32,
+            "grid_peclet": 0.3125,
+            "profile_max_abs_error_g_per_l": 0.04748796630750762,
+            "J_top_relative_error": 0.00011785601904644112,
+            "J_bottom_relative_error": 0.0001178560190443916,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 1.585773865574167,
+            "order_profile": 0.7282969338401959
+          },
+          {
+            "M": 64,
+            "grid_peclet": 0.15625,
+            "profile_max_abs_error_g_per_l": 0.025965451858543376,
+            "J_top_relative_error": 4.631116899768439e-05,
+            "J_bottom_relative_error": 4.631116907078385e-05,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 1.3475933611439377,
+            "order_profile": 0.8709686416323821
+          },
+          {
+            "M": 128,
+            "grid_peclet": 0.078125,
+            "profile_max_abs_error_g_per_l": 0.013645754575370428,
+            "J_top_relative_error": 2.0327652555928442e-05,
+            "J_bottom_relative_error": 2.032765255353734e-05,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 1.18791655245812,
+            "order_profile": 0.9281411576855534
+          },
+          {
+            "M": 256,
+            "grid_peclet": 0.0390625,
+            "profile_max_abs_error_g_per_l": 0.006996320975554138,
+            "J_top_relative_error": 9.500640377722284e-06,
+            "J_bottom_relative_error": 9.50064160657884e-06,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 1.0973469571713559,
+            "order_profile": 0.9637837906569374
+          },
+          {
+            "M": 512,
+            "grid_peclet": 0.01953125,
+            "profile_max_abs_error_g_per_l": 0.003543653540831082,
+            "J_top_relative_error": 4.590152178875264e-06,
+            "J_bottom_relative_error": 4.5901571508340135e-06,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 1.0494827750239033,
+            "order_profile": 0.9813589183427917
+          }
+        ]
+      },
+      {
+        "peclet_prime": 50.0,
+        "computed_peclet_prime": 50.0,
+        "qL_m_per_day": 0.000432,
+        "exact_J_g_per_m2_day": 0.000432,
+        "rule_M": 13,
+        "rows": [
+          {
+            "M": 4,
+            "grid_peclet": 12.5,
+            "profile_max_abs_error_g_per_l": 0.1359939143044585,
+            "J_top_relative_error": 7.732608804006956e-06,
+            "J_bottom_relative_error": 7.732608804006956e-06,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false
+          },
+          {
+            "M": 8,
+            "grid_peclet": 6.25,
+            "profile_max_abs_error_g_per_l": 0.19848726651332205,
+            "J_top_relative_error": 5.581951665012164e-08,
+            "J_bottom_relative_error": 5.581951702658073e-08,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 7.114041786170991,
+            "order_profile": -0.5455043649505779
+          },
+          {
+            "M": 13,
+            "grid_peclet": 3.8461538461538463,
+            "profile_max_abs_error_g_per_l": 0.19594870562746014,
+            "J_top_relative_error": 6.975144404322462e-10,
+            "J_bottom_relative_error": 6.97515318836784e-10,
+            "is_rule_M": true,
+            "is_ceil_peclet_over_4": true
+          },
+          {
+            "M": 16,
+            "grid_peclet": 3.125,
+            "profile_max_abs_error_g_per_l": 0.18063251523341683,
+            "J_top_relative_error": 8.939510433504352e-11,
+            "J_bottom_relative_error": 8.939598273958141e-11,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": 9.286358091286404,
+            "order_profile": 0.13598884527848012
+          },
+          {
+            "M": 32,
+            "grid_peclet": 1.5625,
+            "profile_max_abs_error_g_per_l": 0.12311721006106391,
+            "J_top_relative_error": 6.751166305523164e-14,
+            "J_bottom_relative_error": 7.253111755747935e-14,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": null,
+            "order_profile": 0.5530251678567978
+          },
+          {
+            "M": 64,
+            "grid_peclet": 0.78125,
+            "profile_max_abs_error_g_per_l": 0.09392034547166228,
+            "J_top_relative_error": -2.509727251123853e-16,
+            "J_bottom_relative_error": 1.70661453076422e-14,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": null,
+            "order_profile": 0.390522824169132
+          },
+          {
+            "M": 128,
+            "grid_peclet": 0.390625,
+            "profile_max_abs_error_g_per_l": 0.056269070603794824,
+            "J_top_relative_error": -1.756809075786697e-15,
+            "J_bottom_relative_error": 6.449999035388302e-14,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": null,
+            "order_profile": 0.739095580592194
+          },
+          {
+            "M": 256,
+            "grid_peclet": 0.1953125,
+            "profile_max_abs_error_g_per_l": 0.031794256536888055,
+            "J_top_relative_error": 2.509727251123853e-16,
+            "J_bottom_relative_error": -1.6438713494861236e-14,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": null,
+            "order_profile": 0.8235759607285319
+          },
+          {
+            "M": 512,
+            "grid_peclet": 0.09765625,
+            "profile_max_abs_error_g_per_l": 0.016862846790494768,
+            "J_top_relative_error": 2.509727251123853e-16,
+            "J_bottom_relative_error": -1.5623052138245984e-13,
+            "is_rule_M": false,
+            "is_ceil_peclet_over_4": false,
+            "order_J_top": null,
+            "order_profile": 0.9149180608508134
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "configurations": {
+      "salt_column.json": {
+        "name": "salt_aquitard_column_steady",
+        "column": {
+          "bprime_m": 5.0,
+          "nprime": 0.45,
+          "alphaprime_z_m": 0.01,
+          "Dprime_star_m2_per_day": 8.64e-05,
+          "c1_g_per_l": 1.0,
+          "c2_g_per_l": 0.0,
+          "peclet_values": [
+            0.1,
+            1.0,
+            10.0,
+            50.0
+          ],
+          "M_min": 8,
+          "sublayer_counts": [
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512
+          ]
+        }
+      },
+      "salt_constant.json": {
+        "name": "salt_constant_concentration",
+        "domain": {
+          "length_x_m": 400.0,
+          "length_y_m": 400.0,
+          "dx_m": 50.0,
+          "dy_m": 50.0
+        },
+        "fields": {
+          "K1_m_per_day": [
+            [
+              10.0,
+              12.0,
+              8.0,
+              15.0,
+              9.0,
+              11.0,
+              7.0,
+              10.0
+            ],
+            [
+              6.0,
+              10.0,
+              20.0,
+              11.0,
+              7.0,
+              9.0,
+              13.0,
+              8.0
+            ],
+            [
+              14.0,
+              9.0,
+              10.0,
+              5.0,
+              12.0,
+              10.0,
+              6.0,
+              15.0
+            ],
+            [
+              8.0,
+              16.0,
+              7.0,
+              10.0,
+              13.0,
+              4.0,
+              11.0,
+              9.0
+            ],
+            [
+              11.0,
+              6.0,
+              12.0,
+              9.0,
+              10.0,
+              18.0,
+              8.0,
+              12.0
+            ],
+            [
+              9.0,
+              13.0,
+              5.0,
+              14.0,
+              8.0,
+              10.0,
+              16.0,
+              7.0
+            ],
+            [
+              12.0,
+              7.0,
+              11.0,
+              6.0,
+              15.0,
+              9.0,
+              10.0,
+              13.0
+            ],
+            [
+              10.0,
+              11.0,
+              9.0,
+              12.0,
+              7.0,
+              14.0,
+              8.0,
+              10.0
+            ]
+          ],
+          "Sy": 0.15,
+          "z1_m": 0.0,
+          "zs_m": 22.0,
+          "Kprime_m_per_day": 0.001,
+          "bprime_m": 5.0,
+          "T2_m2_per_day": 600.0,
+          "S2": 0.0001
+        },
+        "initial": {
+          "h_m": 20.0,
+          "H_m": 20.0
+        },
+        "boundaries": {
+          "upper": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.3
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 19.8
+            },
+            "south": {
+              "type": "no_flow"
+            },
+            "north": {
+              "type": "no_flow"
+            }
+          },
+          "lower": {
+            "west": {
+              "type": "robin",
+              "chi_m_per_day": 0.5,
+              "external_head_m": 20.2
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 19.9
+            },
+            "south": {
+              "type": "no_flow"
+            },
+            "north": {
+              "type": "no_flow"
+            }
+          }
+        },
+        "forcing": {
+          "recharge_m_per_day": 0.0005,
+          "evaporation": {
+            "E0_m_per_day": 0.0,
+            "delta_critical_m": 3.0,
+            "nu": 1.0
+          },
+          "wells": [
+            {
+              "layer": "lower",
+              "x_m": 175.0,
+              "y_m": 175.0,
+              "rate_m3_per_day": 300.0
+            },
+            {
+              "layer": "upper",
+              "x_m": 325.0,
+              "y_m": 125.0,
+              "rate_m3_per_day": 30.0
+            },
+            {
+              "layer": "lower",
+              "x_m": 275.0,
+              "y_m": 275.0,
+              "rate_m3_per_day": -100.0
+            }
+          ]
+        },
+        "time": {
+          "output_days": [
+            100.0
+          ],
+          "max_step_day": 1.0,
+          "max_picard_iterations": 100
+        },
+        "transport": {
+          "fields": {
+            "n1": 0.15,
+            "n2": 0.25,
+            "b2_m": 20.0,
+            "nprime": 0.45,
+            "alpha_L1_m": 10.0,
+            "alpha_T1_m": 1.0,
+            "alpha_L2_m": 10.0,
+            "alpha_T2_m": 1.0,
+            "Dstar1_m2_per_day": 8.64e-05,
+            "Dstar2_m2_per_day": 8.64e-05,
+            "alphaprime_z_m": 0.05,
+            "Dprime_star_m2_per_day": 8.64e-05,
+            "H_reference_m": 20.0
+          },
+          "initial": {
+            "c1_g_per_l": 2.0,
+            "c2_g_per_l": 2.0,
+            "cprime_g_per_l": 2.0
+          },
+          "recharge_concentration_g_per_l": 2.0,
+          "boundary_inflow_concentration_g_per_l": {
+            "upper": 2.0,
+            "lower": 2.0
+          },
+          "injection_concentration_g_per_l": 2.0,
+          "aquitard": {
+            "M_min": 8
+          },
+          "advection": "upwind",
+          "dispersion_tensor": "diagonal"
+        }
+      },
+      "salt_constant_inconsistent_W2.json": {
+        "name": "salt_constant_concentration_inconsistent_W2",
+        "domain": {
+          "length_x_m": 400.0,
+          "length_y_m": 400.0,
+          "dx_m": 50.0,
+          "dy_m": 50.0
+        },
+        "fields": {
+          "K1_m_per_day": [
+            [
+              10.0,
+              12.0,
+              8.0,
+              15.0,
+              9.0,
+              11.0,
+              7.0,
+              10.0
+            ],
+            [
+              6.0,
+              10.0,
+              20.0,
+              11.0,
+              7.0,
+              9.0,
+              13.0,
+              8.0
+            ],
+            [
+              14.0,
+              9.0,
+              10.0,
+              5.0,
+              12.0,
+              10.0,
+              6.0,
+              15.0
+            ],
+            [
+              8.0,
+              16.0,
+              7.0,
+              10.0,
+              13.0,
+              4.0,
+              11.0,
+              9.0
+            ],
+            [
+              11.0,
+              6.0,
+              12.0,
+              9.0,
+              10.0,
+              18.0,
+              8.0,
+              12.0
+            ],
+            [
+              9.0,
+              13.0,
+              5.0,
+              14.0,
+              8.0,
+              10.0,
+              16.0,
+              7.0
+            ],
+            [
+              12.0,
+              7.0,
+              11.0,
+              6.0,
+              15.0,
+              9.0,
+              10.0,
+              13.0
+            ],
+            [
+              10.0,
+              11.0,
+              9.0,
+              12.0,
+              7.0,
+              14.0,
+              8.0,
+              10.0
+            ]
+          ],
+          "Sy": 0.15,
+          "z1_m": 0.0,
+          "zs_m": 22.0,
+          "Kprime_m_per_day": 0.001,
+          "bprime_m": 5.0,
+          "T2_m2_per_day": 600.0,
+          "S2": 0.0001
+        },
+        "initial": {
+          "h_m": 20.0,
+          "H_m": 20.0
+        },
+        "boundaries": {
+          "upper": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.3
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 19.8
+            },
+            "south": {
+              "type": "no_flow"
+            },
+            "north": {
+              "type": "no_flow"
+            }
+          },
+          "lower": {
+            "west": {
+              "type": "robin",
+              "chi_m_per_day": 0.5,
+              "external_head_m": 20.2
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 19.9
+            },
+            "south": {
+              "type": "no_flow"
+            },
+            "north": {
+              "type": "no_flow"
+            }
+          }
+        },
+        "forcing": {
+          "recharge_m_per_day": 0.0005,
+          "evaporation": {
+            "E0_m_per_day": 0.0,
+            "delta_critical_m": 3.0,
+            "nu": 1.0
+          },
+          "wells": [
+            {
+              "layer": "lower",
+              "x_m": 175.0,
+              "y_m": 175.0,
+              "rate_m3_per_day": 300.0
+            },
+            {
+              "layer": "upper",
+              "x_m": 325.0,
+              "y_m": 125.0,
+              "rate_m3_per_day": 30.0
+            },
+            {
+              "layer": "lower",
+              "x_m": 275.0,
+              "y_m": 275.0,
+              "rate_m3_per_day": -100.0
+            }
+          ]
+        },
+        "time": {
+          "output_days": [
+            100.0
+          ],
+          "max_step_day": 1.0,
+          "max_picard_iterations": 100
+        },
+        "transport": {
+          "fields": {
+            "n1": 0.15,
+            "n2": 0.25,
+            "b2_m": 20.0,
+            "nprime": 0.45,
+            "alpha_L1_m": 10.0,
+            "alpha_T1_m": 1.0,
+            "alpha_L2_m": 10.0,
+            "alpha_T2_m": 1.0,
+            "Dstar1_m2_per_day": 8.64e-05,
+            "Dstar2_m2_per_day": 8.64e-05,
+            "alphaprime_z_m": 0.05,
+            "Dprime_star_m2_per_day": 8.64e-05,
+            "H_reference_m": 20.0
+          },
+          "initial": {
+            "c1_g_per_l": 2.0,
+            "c2_g_per_l": 2.0,
+            "cprime_g_per_l": 2.0
+          },
+          "recharge_concentration_g_per_l": 2.0,
+          "boundary_inflow_concentration_g_per_l": {
+            "upper": 2.0,
+            "lower": 2.0
+          },
+          "injection_concentration_g_per_l": 2.0,
+          "aquitard": {
+            "M_min": 8
+          },
+          "advection": "upwind",
+          "dispersion_tensor": "diagonal",
+          "lower_storage_consistent": false
+        }
+      },
+      "salt_evaporation.json": {
+        "name": "salt_closed_domain_evaporation",
+        "domain": {
+          "length_x_m": 300.0,
+          "length_y_m": 300.0,
+          "dx_m": 50.0,
+          "dy_m": 50.0
+        },
+        "fields": {
+          "K1_m_per_day": 10.0,
+          "Sy": 0.15,
+          "z1_m": 0.0,
+          "zs_m": 21.0,
+          "Kprime_m_per_day": 0.001,
+          "bprime_m": 5.0,
+          "T2_m2_per_day": 600.0,
+          "S2": 0.0001
+        },
+        "initial": {
+          "h_m": 20.0,
+          "H_m": 20.0
+        },
+        "boundaries": {
+          "upper": {
+            "west": {
+              "type": "no_flow"
+            },
+            "east": {
+              "type": "no_flow"
+            },
+            "south": {
+              "type": "no_flow"
+            },
+            "north": {
+              "type": "no_flow"
+            }
+          },
+          "lower": {
+            "west": {
+              "type": "no_flow"
+            },
+            "east": {
+              "type": "no_flow"
+            },
+            "south": {
+              "type": "no_flow"
+            },
+            "north": {
+              "type": "no_flow"
+            }
+          }
+        },
+        "forcing": {
+          "recharge_m_per_day": 0.0,
+          "evaporation": {
+            "E0_m_per_day": 0.003,
+            "delta_critical_m": 3.0,
+            "nu": 1.0
+          },
+          "wells": []
+        },
+        "time": {
+          "output_days": [
+            10.0,
+            50.0,
+            100.0
+          ],
+          "max_step_day": 1.0,
+          "max_picard_iterations": 100
+        },
+        "transport": {
+          "fields": {
+            "n1": 0.15,
+            "n2": 0.25,
+            "b2_m": 20.0,
+            "nprime": 0.45,
+            "alpha_L1_m": 10.0,
+            "alpha_T1_m": 1.0,
+            "alpha_L2_m": 10.0,
+            "alpha_T2_m": 1.0,
+            "Dstar1_m2_per_day": 8.64e-05,
+            "Dstar2_m2_per_day": 8.64e-05,
+            "alphaprime_z_m": 0.05,
+            "Dprime_star_m2_per_day": 8.64e-05,
+            "H_reference_m": 20.0
+          },
+          "initial": {
+            "c1_g_per_l": 1.0,
+            "c2_g_per_l": 1.0,
+            "cprime_g_per_l": 1.0
+          },
+          "recharge_concentration_g_per_l": 0.0,
+          "boundary_inflow_concentration_g_per_l": {
+            "upper": 0.0,
+            "lower": 0.0
+          },
+          "injection_concentration_g_per_l": 0.0,
+          "aquitard": {
+            "M_min": 8
+          },
+          "advection": "upwind",
+          "dispersion_tensor": "diagonal"
+        }
+      },
+      "salt_front.json": {
+        "name": "salt_sharp_front_large_step",
+        "domain": {
+          "length_x_m": 1000.0,
+          "length_y_m": 1000.0,
+          "dx_m": 50.0,
+          "dy_m": 50.0
+        },
+        "fields": {
+          "K1_m_per_day": 10.0,
+          "Sy": 0.15,
+          "z1_m": 0.0,
+          "zs_m": 22.0,
+          "Kprime_m_per_day": 0.001,
+          "bprime_m": 5.0,
+          "T2_m2_per_day": 600.0,
+          "S2": 0.0001
+        },
+        "initial": {
+          "h_m": 20.0,
+          "H_m": 20.0
+        },
+        "boundaries": {
+          "upper": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            }
+          },
+          "lower": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            }
+          }
+        },
+        "forcing": {
+          "recharge_m_per_day": 0.0005,
+          "evaporation": {
+            "E0_m_per_day": 0.0,
+            "delta_critical_m": 3.0,
+            "nu": 1.0
+          },
+          "wells": [
+            {
+              "layer": "lower",
+              "x_m": 525.0,
+              "y_m": 525.0,
+              "rate_m3_per_day": 1000.0
+            }
+          ]
+        },
+        "time": {
+          "output_days": [
+            100.0,
+            200.0,
+            300.0,
+            400.0,
+            500.0
+          ],
+          "max_step_day": 100.0,
+          "max_picard_iterations": 100
+        },
+        "transport": {
+          "fields": {
+            "n1": 0.15,
+            "n2": 0.25,
+            "b2_m": 20.0,
+            "nprime": 0.45,
+            "alpha_L1_m": 10.0,
+            "alpha_T1_m": 1.0,
+            "alpha_L2_m": 10.0,
+            "alpha_T2_m": 1.0,
+            "Dstar1_m2_per_day": 8.64e-05,
+            "Dstar2_m2_per_day": 8.64e-05,
+            "alphaprime_z_m": 0.05,
+            "Dprime_star_m2_per_day": 8.64e-05,
+            "H_reference_m": 20.0
+          },
+          "initial": {
+            "c1_g_per_l": {
+              "type": "split_x",
+              "x_m": 500.0,
+              "west": 10.0,
+              "east": 0.0
+            },
+            "c2_g_per_l": 0.0,
+            "cprime_g_per_l": 0.0
+          },
+          "recharge_concentration_g_per_l": 0.0,
+          "boundary_inflow_concentration_g_per_l": {
+            "upper": 1.0,
+            "lower": 0.5
+          },
+          "injection_concentration_g_per_l": 0.0,
+          "aquitard": {
+            "M_min": 8
+          },
+          "advection": "upwind",
+          "dispersion_tensor": "diagonal"
+        }
+      },
+      "salt_front_full_tensor.json": {
+        "name": "salt_sharp_front_large_step_full_tensor",
+        "domain": {
+          "length_x_m": 1000.0,
+          "length_y_m": 1000.0,
+          "dx_m": 50.0,
+          "dy_m": 50.0
+        },
+        "fields": {
+          "K1_m_per_day": 10.0,
+          "Sy": 0.15,
+          "z1_m": 0.0,
+          "zs_m": 22.0,
+          "Kprime_m_per_day": 0.001,
+          "bprime_m": 5.0,
+          "T2_m2_per_day": 600.0,
+          "S2": 0.0001
+        },
+        "initial": {
+          "h_m": 20.0,
+          "H_m": 20.0
+        },
+        "boundaries": {
+          "upper": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            }
+          },
+          "lower": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            }
+          }
+        },
+        "forcing": {
+          "recharge_m_per_day": 0.0005,
+          "evaporation": {
+            "E0_m_per_day": 0.0,
+            "delta_critical_m": 3.0,
+            "nu": 1.0
+          },
+          "wells": [
+            {
+              "layer": "lower",
+              "x_m": 525.0,
+              "y_m": 525.0,
+              "rate_m3_per_day": 1000.0
+            }
+          ]
+        },
+        "time": {
+          "output_days": [
+            100.0,
+            200.0,
+            300.0,
+            400.0,
+            500.0
+          ],
+          "max_step_day": 100.0,
+          "max_picard_iterations": 100
+        },
+        "transport": {
+          "fields": {
+            "n1": 0.15,
+            "n2": 0.25,
+            "b2_m": 20.0,
+            "nprime": 0.45,
+            "alpha_L1_m": 10.0,
+            "alpha_T1_m": 1.0,
+            "alpha_L2_m": 10.0,
+            "alpha_T2_m": 1.0,
+            "Dstar1_m2_per_day": 8.64e-05,
+            "Dstar2_m2_per_day": 8.64e-05,
+            "alphaprime_z_m": 0.05,
+            "Dprime_star_m2_per_day": 8.64e-05,
+            "H_reference_m": 20.0
+          },
+          "initial": {
+            "c1_g_per_l": {
+              "type": "split_x",
+              "x_m": 500.0,
+              "west": 10.0,
+              "east": 0.0
+            },
+            "c2_g_per_l": 0.0,
+            "cprime_g_per_l": 0.0
+          },
+          "recharge_concentration_g_per_l": 0.0,
+          "boundary_inflow_concentration_g_per_l": {
+            "upper": 1.0,
+            "lower": 0.5
+          },
+          "injection_concentration_g_per_l": 0.0,
+          "aquitard": {
+            "M_min": 8
+          },
+          "advection": "upwind",
+          "dispersion_tensor": "full"
+        }
+      },
+      "salt_front_refine.json": {
+        "name": "salt_sharp_front_large_step_sublayer_refinement",
+        "domain": {
+          "length_x_m": 1000.0,
+          "length_y_m": 1000.0,
+          "dx_m": 50.0,
+          "dy_m": 50.0
+        },
+        "fields": {
+          "K1_m_per_day": 10.0,
+          "Sy": 0.15,
+          "z1_m": 0.0,
+          "zs_m": 22.0,
+          "Kprime_m_per_day": 0.001,
+          "bprime_m": 5.0,
+          "T2_m2_per_day": 600.0,
+          "S2": 0.0001
+        },
+        "initial": {
+          "h_m": 20.0,
+          "H_m": 20.0
+        },
+        "boundaries": {
+          "upper": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            }
+          },
+          "lower": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            }
+          }
+        },
+        "forcing": {
+          "recharge_m_per_day": 0.0005,
+          "evaporation": {
+            "E0_m_per_day": 0.0,
+            "delta_critical_m": 3.0,
+            "nu": 1.0
+          },
+          "wells": [
+            {
+              "layer": "lower",
+              "x_m": 525.0,
+              "y_m": 525.0,
+              "rate_m3_per_day": 1000.0
+            }
+          ]
+        },
+        "time": {
+          "output_days": [
+            100.0,
+            200.0,
+            300.0,
+            400.0,
+            500.0
+          ],
+          "max_step_day": 100.0,
+          "max_picard_iterations": 100
+        },
+        "transport": {
+          "fields": {
+            "n1": 0.15,
+            "n2": 0.25,
+            "b2_m": 20.0,
+            "nprime": 0.45,
+            "alpha_L1_m": 10.0,
+            "alpha_T1_m": 1.0,
+            "alpha_L2_m": 10.0,
+            "alpha_T2_m": 1.0,
+            "Dstar1_m2_per_day": 8.64e-05,
+            "Dstar2_m2_per_day": 8.64e-05,
+            "alphaprime_z_m": 0.05,
+            "Dprime_star_m2_per_day": 8.64e-05,
+            "H_reference_m": 20.0
+          },
+          "initial": {
+            "c1_g_per_l": {
+              "type": "split_x",
+              "x_m": 500.0,
+              "west": 10.0,
+              "east": 0.0
+            },
+            "c2_g_per_l": 0.0,
+            "cprime_g_per_l": 0.0
+          },
+          "recharge_concentration_g_per_l": 0.0,
+          "boundary_inflow_concentration_g_per_l": {
+            "upper": 1.0,
+            "lower": 0.5
+          },
+          "injection_concentration_g_per_l": 0.0,
+          "aquitard": {
+            "M_min": 2
+          },
+          "advection": "upwind",
+          "dispersion_tensor": "diagonal"
+        }
+      },
+      "salt_front_tvd.json": {
+        "name": "salt_sharp_front_large_step_tvd",
+        "domain": {
+          "length_x_m": 1000.0,
+          "length_y_m": 1000.0,
+          "dx_m": 50.0,
+          "dy_m": 50.0
+        },
+        "fields": {
+          "K1_m_per_day": 10.0,
+          "Sy": 0.15,
+          "z1_m": 0.0,
+          "zs_m": 22.0,
+          "Kprime_m_per_day": 0.001,
+          "bprime_m": 5.0,
+          "T2_m2_per_day": 600.0,
+          "S2": 0.0001
+        },
+        "initial": {
+          "h_m": 20.0,
+          "H_m": 20.0
+        },
+        "boundaries": {
+          "upper": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            }
+          },
+          "lower": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            }
+          }
+        },
+        "forcing": {
+          "recharge_m_per_day": 0.0005,
+          "evaporation": {
+            "E0_m_per_day": 0.0,
+            "delta_critical_m": 3.0,
+            "nu": 1.0
+          },
+          "wells": [
+            {
+              "layer": "lower",
+              "x_m": 525.0,
+              "y_m": 525.0,
+              "rate_m3_per_day": 1000.0
+            }
+          ]
+        },
+        "time": {
+          "output_days": [
+            100.0,
+            200.0,
+            300.0,
+            400.0,
+            500.0
+          ],
+          "max_step_day": 100.0,
+          "max_picard_iterations": 100
+        },
+        "transport": {
+          "fields": {
+            "n1": 0.15,
+            "n2": 0.25,
+            "b2_m": 20.0,
+            "nprime": 0.45,
+            "alpha_L1_m": 10.0,
+            "alpha_T1_m": 1.0,
+            "alpha_L2_m": 10.0,
+            "alpha_T2_m": 1.0,
+            "Dstar1_m2_per_day": 8.64e-05,
+            "Dstar2_m2_per_day": 8.64e-05,
+            "alphaprime_z_m": 0.05,
+            "Dprime_star_m2_per_day": 8.64e-05,
+            "H_reference_m": 20.0
+          },
+          "initial": {
+            "c1_g_per_l": {
+              "type": "split_x",
+              "x_m": 500.0,
+              "west": 10.0,
+              "east": 0.0
+            },
+            "c2_g_per_l": 0.0,
+            "cprime_g_per_l": 0.0
+          },
+          "recharge_concentration_g_per_l": 0.0,
+          "boundary_inflow_concentration_g_per_l": {
+            "upper": 1.0,
+            "lower": 0.5
+          },
+          "injection_concentration_g_per_l": 0.0,
+          "aquitard": {
+            "M_min": 8
+          },
+          "advection": "tvd_van_leer",
+          "dispersion_tensor": "diagonal"
+        }
+      },
+      "salt_t13.json": {
+        "name": "salt_t13_full_vs_condensed",
+        "domain": {
+          "length_x_m": 500.0,
+          "length_y_m": 500.0,
+          "dx_m": 100.0,
+          "dy_m": 100.0
+        },
+        "fields": {
+          "K1_m_per_day": [
+            [
+              10.0,
+              12.0,
+              8.0,
+              15.0,
+              9.0
+            ],
+            [
+              6.0,
+              10.0,
+              20.0,
+              11.0,
+              7.0
+            ],
+            [
+              14.0,
+              9.0,
+              10.0,
+              5.0,
+              12.0
+            ],
+            [
+              8.0,
+              16.0,
+              7.0,
+              10.0,
+              13.0
+            ],
+            [
+              11.0,
+              6.0,
+              12.0,
+              9.0,
+              10.0
+            ]
+          ],
+          "Sy": 0.15,
+          "z1_m": 0.0,
+          "zs_m": 21.0,
+          "Kprime_m_per_day": 0.001,
+          "bprime_m": 5.0,
+          "T2_m2_per_day": 600.0,
+          "S2": 0.0001
+        },
+        "initial": {
+          "h_m": 20.0,
+          "H_m": 20.0
+        },
+        "boundaries": {
+          "upper": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.2
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 19.9
+            },
+            "south": {
+              "type": "no_flow"
+            },
+            "north": {
+              "type": "robin",
+              "chi_m_per_day": 0.5,
+              "external_head_m": 20.1
+            }
+          },
+          "lower": {
+            "west": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "east": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "south": {
+              "type": "dirichlet",
+              "head_m": 20.0
+            },
+            "north": {
+              "type": "no_flow"
+            }
+          }
+        },
+        "forcing": {
+          "recharge_m_per_day": 0.0005,
+          "evaporation": {
+            "E0_m_per_day": 0.002,
+            "delta_critical_m": 3.0,
+            "nu": 1.0
+          },
+          "wells": [
+            {
+              "layer": "lower",
+              "x_m": 250.0,
+              "y_m": 250.0,
+              "rate_m3_per_day": 500.0
+            },
+            {
+              "layer": "upper",
+              "x_m": 50.0,
+              "y_m": 450.0,
+              "rate_m3_per_day": -50.0
+            }
+          ]
+        },
+        "time": {
+          "output_days": [
+            1.0
+          ],
+          "max_step_day": 1.0,
+          "max_picard_iterations": 100
+        },
+        "transport": {
+          "fields": {
+            "n1": 0.15,
+            "n2": 0.25,
+            "b2_m": 20.0,
+            "nprime": 0.45,
+            "alpha_L1_m": 10.0,
+            "alpha_T1_m": 1.0,
+            "alpha_L2_m": 10.0,
+            "alpha_T2_m": 1.0,
+            "Dstar1_m2_per_day": 8.64e-05,
+            "Dstar2_m2_per_day": 8.64e-05,
+            "alphaprime_z_m": 0.05,
+            "Dprime_star_m2_per_day": 8.64e-05,
+            "H_reference_m": 20.0
+          },
+          "initial": {
+            "c1_g_per_l": {
+              "type": "split_x",
+              "x_m": 250.0,
+              "west": 5.0,
+              "east": 1.0
+            },
+            "c2_g_per_l": 0.5,
+            "cprime_g_per_l": "linear_between_layers"
+          },
+          "recharge_concentration_g_per_l": 0.2,
+          "boundary_inflow_concentration_g_per_l": {
+            "upper": 1.5,
+            "lower": 0.5
+          },
+          "injection_concentration_g_per_l": 3.0,
+          "aquitard": {
+            "M_min": 8
+          },
+          "advection": "upwind",
+          "dispersion_tensor": "diagonal"
+        }
+      }
+    },
+    "git_commit": null,
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-09T05:29:48.887144+00:00",
+    "wall_seconds": 3.5312240999992355
+  }
+}

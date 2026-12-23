@@ -1,0 +1,143 @@
+{
+  "name": "t14a_background",
+  "description": "Series 14a: column problem with a background concentration c_b in the lower layer, the aquitard and the lateral inflow; exact solution, relations (a)-(d) and the criterion",
+  "definitions": {
+    "gamma": "c_b / c1",
+    "Delta": "c1 - c_b",
+    "eps": "(dm2_model - dm2_M0) / dm2_M0, dm2 = n2 b2 (c2 - c_b)",
+    "undefined": "dm2_M0 < 0.01 n2 b2 Delta"
+  },
+  "undefined_fraction": 0.01,
+  "grid": {
+    "gamma": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.5
+    ],
+    "Pe_prime": {
+      "min": 0.001,
+      "max": 1.0,
+      "points": 31
+    },
+    "T": {
+      "min": 0.01,
+      "max": 1000.0,
+      "points": 81
+    },
+    "T_extra": [
+      3,
+      4,
+      5,
+      6,
+      6.2,
+      8,
+      9,
+      10,
+      12,
+      18,
+      31,
+      32,
+      35,
+      48
+    ],
+    "R": [
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.12,
+      0.15,
+      0.2,
+      0.233,
+      0.3,
+      0.45,
+      0.7,
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "Phi": [
+      0.0,
+      0.001,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      100.0
+    ],
+    "signs": [
+      1.0,
+      -1.0
+    ]
+  },
+  "criterion": {
+    "formula": "Pe' c1/(c1 - c_b) + A/T < e, T >= T_min",
+    "A": 0.31,
+    "T_min": 5.0
+  },
+  "error_levels": [
+    0.05,
+    0.01
+  ],
+  "early_band_T": [
+    3.0,
+    5.0
+  ],
+  "boundary_check": {
+    "note": "dense check on the limit of the criterion itself, Pe' = (1 - gamma)(e - A/T); the grid nodes need not come close to it",
+    "T": {
+      "min": 5.0,
+      "max": 1000.0,
+      "points": 80
+    },
+    "R": {
+      "min": 0.001,
+      "max": 10.0,
+      "points": 81
+    },
+    "Phi": {
+      "min": 0.001,
+      "max": 100.0,
+      "points": 51,
+      "with_zero": true
+    }
+  },
+  "finite_volume_check": {
+    "seed": 141,
+    "points": 200,
+    "T_range": [
+      1.0,
+      100.0
+    ],
+    "T_nodes": 41,
+    "T_first": 0.001,
+    "Pe_prime": [
+      0.001,
+      1.0
+    ],
+    "R": [
+      0.001,
+      10.0
+    ],
+    "Phi": [
+      0.001,
+      100.0
+    ],
+    "gamma": [
+      0.0,
+      0.5
+    ],
+    "substeps": 40,
+    "sublayers": 100,
+    "refined_substeps": 80,
+    "refined_sublayers": 200
+  },
+  "first_order_accuracy": 0.1
+}

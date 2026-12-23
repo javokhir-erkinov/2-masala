@@ -1,0 +1,187 @@
+{
+  "name": "t8_old_salt",
+  "description": "T8: old salt in the aquitard (c'_0 = 0.5, 5, 20 g/l), fresh recharge c_R = 0.2 g/l, c1(0) = c2(0) = 0.5 g/l, 50 years, well on and off",
+  "base_config": "base_wide10.json",
+  "transport": {
+    "fields": {
+      "n1": 0.15,
+      "n2": 0.25,
+      "b2_m": 20.0,
+      "nprime": 0.45,
+      "alpha_L1_m": 10.0,
+      "alpha_T1_m": 1.0,
+      "alpha_L2_m": 10.0,
+      "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-05,
+      "Dstar2_m2_per_day": 8.64e-05,
+      "alphaprime_z_m": 0.05,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": 0.5,
+      "c2_g_per_l": 0.5,
+      "cprime_g_per_l": 0.5
+    },
+    "recharge_concentration_g_per_l": 0.2,
+    "boundary_inflow_concentration_g_per_l": {
+      "upper": 0.5,
+      "lower": 0.5
+    },
+    "injection_concentration_g_per_l": 0.0,
+    "aquitard": {
+      "M_min": 20,
+      "M_rule": "auto"
+    },
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal"
+  },
+  "time": {
+    "output_days": [
+      30.0,
+      100.0,
+      365.0,
+      1000.0,
+      1825.0,
+      3650.0,
+      7300.0,
+      10950.0,
+      14600.0,
+      18262.5
+    ],
+    "max_step_day": 5.0,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    },
+    "max_picard_iterations": 100
+  },
+  "central_half_width_m": 1012.5,
+  "c2_return_factor": 1.1,
+  "variants": [
+    {
+      "label": "cprime0_0.5_well",
+      "cprime0_g_per_l": 0.5,
+      "well_on": true,
+      "overrides": [
+        {
+          "path": [
+            "transport",
+            "initial",
+            "cprime_g_per_l"
+          ],
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "label": "cprime0_0.5_nowell",
+      "cprime0_g_per_l": 0.5,
+      "well_on": false,
+      "overrides": [
+        {
+          "path": [
+            "transport",
+            "initial",
+            "cprime_g_per_l"
+          ],
+          "value": 0.5
+        },
+        {
+          "path": [
+            "forcing",
+            "wells",
+            0,
+            "rate_m3_per_day"
+          ],
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "label": "cprime0_5_well",
+      "cprime0_g_per_l": 5.0,
+      "well_on": true,
+      "overrides": [
+        {
+          "path": [
+            "transport",
+            "initial",
+            "cprime_g_per_l"
+          ],
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "label": "cprime0_5_nowell",
+      "cprime0_g_per_l": 5.0,
+      "well_on": false,
+      "overrides": [
+        {
+          "path": [
+            "transport",
+            "initial",
+            "cprime_g_per_l"
+          ],
+          "value": 5.0
+        },
+        {
+          "path": [
+            "forcing",
+            "wells",
+            0,
+            "rate_m3_per_day"
+          ],
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "label": "cprime0_20_well",
+      "cprime0_g_per_l": 20.0,
+      "well_on": true,
+      "overrides": [
+        {
+          "path": [
+            "transport",
+            "initial",
+            "cprime_g_per_l"
+          ],
+          "value": 20.0
+        }
+      ]
+    },
+    {
+      "label": "cprime0_20_nowell",
+      "cprime0_g_per_l": 20.0,
+      "well_on": false,
+      "overrides": [
+        {
+          "path": [
+            "transport",
+            "initial",
+            "cprime_g_per_l"
+          ],
+          "value": 20.0
+        },
+        {
+          "path": [
+            "forcing",
+            "wells",
+            0,
+            "rate_m3_per_day"
+          ],
+          "value": 0.0
+        }
+      ]
+    }
+  ],
+  "parallel_processes": 6,
+  "notes": [
+    "c'_0 = 20 g/l is an intermediate value; lagoon clays reach 75-77 g/l (Colombani 2024, Gaiolini 2025, as quoted)",
+    "boundary inflow concentrations equal the initial layer values (0.5 g/l); evaporation as in base.json",
+    "50 years = 18262.5 days"
+  ]
+}

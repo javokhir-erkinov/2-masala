@@ -1,0 +1,10 @@
+{
+  "name": "t4_criterion",
+  "description": "Is the water balance of T4 conservative independently of the Picard stopping rule? T4 (t4_balance_3a.json, 20 years, 760 steps) is run without the water-balance condition (picard_balance_tol = null) for head-change and linear-residual tolerances 1e-6, 1e-8, 1e-10, 1e-12, and once with the default rule. Per step: package water balance (storage - external flows), per-cell algebraic balance from the inter-cell face flows of the solved system (system head) and of the final heads, their global sums, Picard iterations.",
+  "base_config": "t4_balance_3a.json",
+  "default_rule": {"picard_head_change_tol_m": 1e-8, "picard_residual_tol": 1e-10, "picard_balance_tol": 1e-10},
+  "tolerances": [1e-6, 1e-8, 1e-10, 1e-12],
+  "tolerance_note": "the same value is used for the head change (m) and for the normalized linear residual; picard_balance_tol = null in these runs",
+  "max_picard_iterations": 100,
+  "parallel_processes": 5
+}

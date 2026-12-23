@@ -1,0 +1,27 @@
+{
+  "figure": "results/figures/fig01_schematic_en.png",
+  "script": "experiments/fig01_schematic.py",
+  "sources": [
+    {
+      "file": "configs/base_wide10.json",
+      "sha256": "c18b40f6402ec9bc18121bcb52605506c6cf5649d0a1d83c707529dedf018a73"
+    },
+    {
+      "file": "configs/t5_reduced_models.json",
+      "sha256": "2c4ddcd9b5fdea521207bad35b11282f7e92a1db07499c28b93f569cac00942a"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "not_to_scale": true,
+    "z1_m": 0.0,
+    "zs_m": 22.0,
+    "h0_m": 20.0,
+    "bprime_m": 5.0,
+    "Kprime_m_per_day": 0.001,
+    "b2_m": 20.0,
+    "well_layer": "lower",
+    "well_rate_m3_per_day": 1000.0
+  }
+}

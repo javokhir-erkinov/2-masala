@@ -1,0 +1,40 @@
+{
+  "figure": "results/figures/t18_2d_check_en.png",
+  "script": "experiments/f_t18_2d_check.py",
+  "sources": [
+    {
+      "file": "results/json/t18_2d_check.json",
+      "sha256": "27b40558b5f3d8825194d1de02ed04b3c3da9a5c69123d9fef93afb9fe88c08b"
+    },
+    {
+      "file": "results/json/t18_2d_check_points.npz",
+      "sha256": "17b97164ef99ff6a962f7f5e87d219d8077c64b197c1d9d326ebecd1c0516be6"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "t18_2d_check": {
+      "points_total": 302715,
+      "points_not_plotted_Pe_or_t_zero": 0,
+      "M2|undefined": 0,
+      "M2|0-0.01|down": 31484,
+      "M2|0-0.01|up_or_zero": 0,
+      "M2|0.01-0.05|down": 137075,
+      "M2|0.01-0.05|up_or_zero": 51332,
+      "M2|0.05-inf|down": 51012,
+      "M2|0.05-inf|up_or_zero": 31812,
+      "M2|class_A_points_defined": 31584,
+      "M2|class_A_max_abs_eps": 0.023975161692100688,
+      "M1|undefined": 0,
+      "M1|0-0.01|down": 136736,
+      "M1|0-0.01|up_or_zero": 72084,
+      "M1|0.01-0.05|down": 65211,
+      "M1|0.01-0.05|up_or_zero": 9560,
+      "M1|0.05-inf|down": 17624,
+      "M1|0.05-inf|up_or_zero": 1500,
+      "M1|class_A_points_defined": 31584,
+      "M1|class_A_max_abs_eps": 0.007350439845607194
+    }
+  }
+}

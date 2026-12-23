@@ -1,0 +1,91 @@
+{
+  "name": "t14a_constants",
+  "description": "Series 14a: the constant A of the criterion and the rows of the rule table against the exact column solution (gamma = 0)",
+  "undefined_fraction": 0.01,
+  "A": 0.31,
+  "T_min": 5.0,
+  "supremum": {
+    "P": [
+      0.001,
+      -0.001,
+      0.0
+    ],
+    "P_note": "1e-3 downward is the main case; -1e-3 and 0 show how much of T S(T) at large T is the advective part",
+    "T": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      15,
+      20,
+      30,
+      50,
+      100
+    ],
+    "R": {
+      "min": 0.001,
+      "max": 10.0,
+      "points": 400
+    },
+    "Phi": [
+      0.0,
+      0.001,
+      0.01,
+      0.1
+    ]
+  },
+  "table": {
+    "0.05": [
+      [
+        0.005,
+        7.0
+      ],
+      [
+        0.01,
+        8.0
+      ],
+      [
+        0.02,
+        9.0
+      ],
+      [
+        0.03,
+        12.0
+      ],
+      [
+        0.04,
+        18.0
+      ]
+    ],
+    "0.01": [
+      [
+        0.001,
+        32.0
+      ],
+      [
+        0.002,
+        35.0
+      ],
+      [
+        0.005,
+        48.0
+      ]
+    ],
+    "source": "t14_formula_map.json",
+    "R": {
+      "min": 0.001,
+      "max": 10.0,
+      "points": 400
+    },
+    "Phi": {
+      "min": 0.001,
+      "max": 100.0,
+      "points": 300,
+      "with_zero": true
+    },
+    "T_max": 1000.0,
+    "T_points": 40
+  }
+}

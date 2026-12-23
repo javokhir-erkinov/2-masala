@@ -1,0 +1,15 @@
+{
+  "name": "t15a_aquitard_horizontal",
+  "description": "T15a: horizontal dispersivity and horizontal flow in the aquitard (MODFLOW 6) against aquisalt (none of either); base scenario",
+  "t10_config": "t10_mf6.json",
+  "Na": 10,
+  "aquitard_alpha_h_values_m": [0.0, 1.0, 10.0],
+  "aquitard_alpha_th_fraction": 0.0,
+  "kh_over_kv_values": [1.0, 10.0, 100.0],
+  "parallel_processes": 4,
+  "workspace": "results/mf6/t15a",
+  "notes": [
+    "transverse dispersivities in the aquitard are 0 (only the longitudinal horizontal one is varied)",
+    "the MF6 reference for the effect alone is alpha_h = 0, K_h/K_v = 1"
+  ]
+}

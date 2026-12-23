@@ -1,0 +1,16 @@
+{
+  "name": "hantush_S1e-4_dx50",
+  "domain": {
+    "length_x_m": 160000.0, "length_y_m": 160000.0,
+    "dx_m": {"type": "symmetric_geometric", "central_width_m": 2000.0, "central_spacing_m": 50.0, "max_growth_ratio": 1.2},
+    "dy_m": {"type": "symmetric_geometric", "central_width_m": 2000.0, "central_spacing_m": 50.0, "max_growth_ratio": 1.2}
+  },
+  "fields": {"K1_m_per_day": 10.0, "Sy": 1000000.0, "z1_m": 0.0, "zs_m": 22.0, "Kprime_m_per_day": 0.02, "bprime_m": 5.0, "T2_m2_per_day": 600.0, "S2": 0.0001},
+  "initial": {"h_m": 20.0, "H_m": 20.0},
+  "boundaries": {
+    "upper": {"west": {"type": "dirichlet", "head_m": 20.0}, "east": {"type": "dirichlet", "head_m": 20.0}, "south": {"type": "dirichlet", "head_m": 20.0}, "north": {"type": "dirichlet", "head_m": 20.0}},
+    "lower": {"west": {"type": "dirichlet", "head_m": 20.0}, "east": {"type": "dirichlet", "head_m": 20.0}, "south": {"type": "dirichlet", "head_m": 20.0}, "north": {"type": "dirichlet", "head_m": 20.0}}
+  },
+  "forcing": {"recharge_m_per_day": 0.0, "evaporation": {"E0_m_per_day": 0.0, "delta_critical_m": 3.0, "nu": 1.0}, "wells": [{"layer": "lower", "x_m": 80000.0, "y_m": 80000.0, "rate_m3_per_day": 1000.0}]},
+  "time": {"output_days": [1.0, 10.0, 100.0], "max_step_day": 100.0, "max_picard_iterations": 100, "step_schedule": {"type": "geometric", "first_step_day": 0.001, "growth_ratio": 1.2}}
+}

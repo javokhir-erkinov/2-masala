@@ -1,0 +1,30 @@
+{
+  "figure": "results/figures/fig07_old_salt_en.png",
+  "script": "experiments/f_t8_old_salt.py --article",
+  "sources": [
+    {
+      "file": "results/json/t8_old_salt.json",
+      "sha256": "db4d40b252f82594909bc669b2464a2e113b8bcc2bee56bd4e60acb981855947"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "cprime0_0.5|max_abs_frac_on_minus_off": 0.0008889206152615792,
+    "cprime0_0.5|frac_on_at_end": 1.2084882386911993,
+    "cprime0_0.5|frac_off_at_end": 1.2075993180759377,
+    "cprime0_0.5|c2_on_at_end_g_per_l": 0.503663963990255,
+    "cprime0_0.5|c2_off_at_end_g_per_l": 0.5000430360568398,
+    "end_time_year": 50.023972602739725,
+    "cprime0_5|max_abs_frac_on_minus_off": 0.0007767915027991901,
+    "cprime0_5|frac_on_at_end": 0.5556945275601672,
+    "cprime0_5|frac_off_at_end": 0.5564713190629664,
+    "cprime0_5|c2_on_at_end_g_per_l": 1.421105677190501,
+    "cprime0_5|c2_off_at_end_g_per_l": 1.0188753635958379,
+    "cprime0_20|max_abs_frac_on_minus_off": 0.0009156008459695331,
+    "cprime0_20|frac_on_at_end": 0.501295051632582,
+    "cprime0_20|frac_off_at_end": 0.5022106524785516,
+    "cprime0_20|c2_on_at_end_g_per_l": 4.479244721191349,
+    "cprime0_20|c2_off_at_end_g_per_l": 2.7483164553925126
+  }
+}

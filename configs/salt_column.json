@@ -1,0 +1,14 @@
+{
+  "name": "salt_aquitard_column_steady",
+  "column": {
+    "bprime_m": 5.0,
+    "nprime": 0.45,
+    "alphaprime_z_m": 0.01,
+    "Dprime_star_m2_per_day": 8.64e-5,
+    "c1_g_per_l": 1.0,
+    "c2_g_per_l": 0.0,
+    "peclet_values": [0.1, 1.0, 10.0, 50.0],
+    "M_min": 8,
+    "sublayer_counts": [4, 8, 16, 32, 64, 128, 256, 512]
+  }
+}

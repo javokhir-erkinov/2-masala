@@ -1,0 +1,645 @@
+{
+  "description": "T16 heterogeneous case with the area-fraction window (configs/t9_window_v10.json) on L1, L2, L3; homogeneous runs as in t16_gci.json (same inputs, read from the cache)",
+  "trial": {
+    "values": {
+      "30.0": {
+        "cum_J_minus_net_kg": -15610.695146967733,
+        "lower_mass_kg": 3001551468.831168,
+        "c2_well_g_per_l": 0.5000000000000009,
+        "cum_J_minus_down_kg": 13392.198774677057,
+        "aquitard_mass_kg": 1436755719.713951
+      }
+    },
+    "steps": 25,
+    "grid_shape": [
+      225,
+      225
+    ],
+    "well_cell_size_m": [
+      12.5,
+      12.5
+    ],
+    "max_sublayers": 40,
+    "min_sublayers": 40,
+    "balance_summary": {
+      "max_abs_water_residual_m3": 1.9045546650886536e-07,
+      "max_water_relative_residual": 8.584445734100776e-11,
+      "max_abs_salt_residual_kg": 5.94489392824471e-06,
+      "max_salt_relative_residual": 2.2674042583964223e-12,
+      "max_salt_relative_residual_to_total_mass": 2.6583802633629464e-16,
+      "steps_with_salt_relative_residual_ge_1e-10": 0,
+      "steps_with_water_relative_residual_ge_1e-10": 0,
+      "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+      "max_salt_relative_residual_legacy": 4.56466902202616e-08,
+      "steps_with_salt_relative_residual_legacy_ge_1e-10": 25,
+      "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+      "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+      "max_cells_h_above_zs": 0,
+      "steps_with_h_above_zs": 0
+    },
+    "wall_time_s": 124.5551693999987,
+    "full_steps": 2933,
+    "estimate_hours": 4.059114576113291,
+    "fallback_used": false
+  },
+  "cell_size_at_well_m": {
+    "L3": 12.5,
+    "L2": 25.0,
+    "L1": 50.0
+  },
+  "runs": {
+    "a|L1": {
+      "values": {
+        "365.0": {
+          "cum_J_minus_net_kg": -1750982.7812251484,
+          "lower_mass_kg": 3001533360.725918,
+          "c2_well_g_per_l": 0.500000000001166,
+          "cum_J_minus_down_kg": 166537.35136925304,
+          "aquitard_mass_kg": 1621645749.9308794
+        },
+        "1825.0": {
+          "cum_J_minus_net_kg": -12616923.117973398,
+          "lower_mass_kg": 3001531166.2000394,
+          "c2_well_g_per_l": 0.5000011713614013,
+          "cum_J_minus_down_kg": 832424.1594868124,
+          "aquitard_mass_kg": 2288847419.790123
+        },
+        "7300.0": {
+          "cum_J_minus_net_kg": -53611316.974706285,
+          "lower_mass_kg": 3001577562.1806717,
+          "c2_well_g_per_l": 0.5072523626017419,
+          "cum_J_minus_down_kg": 3357990.0680795214,
+          "aquitard_mass_kg": 3501980736.7696357
+        }
+      },
+      "steps": 751,
+      "grid_shape": [
+        87,
+        87
+      ],
+      "well_cell_size_m": [
+        50.0,
+        50.0
+      ],
+      "max_sublayers": 10,
+      "min_sublayers": 10,
+      "balance_summary": {
+        "max_abs_water_residual_m3": 9.951346297283994e-07,
+        "max_water_relative_residual": 9.951346297283994e-11,
+        "max_abs_salt_residual_kg": 8.52532684803009e-06,
+        "max_salt_relative_residual": 1.5941402945860122e-11,
+        "max_salt_relative_residual_to_total_mass": 3.6416954740315154e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 8.044255082495508e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 655,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 435.7197614999968
+    },
+    "a|L2": {
+      "values": {
+        "365.0": {
+          "cum_J_minus_net_kg": -1758145.6025427699,
+          "lower_mass_kg": 3001533310.813736,
+          "c2_well_g_per_l": 0.4999999999999996,
+          "cum_J_minus_down_kg": 166548.08172678397,
+          "aquitard_mass_kg": 1760812464.3120852
+        },
+        "1825.0": {
+          "cum_J_minus_net_kg": -12683267.128404701,
+          "lower_mass_kg": 3001531195.133933,
+          "c2_well_g_per_l": 0.5000000187888887,
+          "cum_J_minus_down_kg": 832304.7184625659,
+          "aquitard_mass_kg": 2388794766.022683
+        },
+        "7300.0": {
+          "cum_J_minus_net_kg": -53920995.83578808,
+          "lower_mass_kg": 3001548032.578022,
+          "c2_well_g_per_l": 0.5052134057621951,
+          "cum_J_minus_down_kg": 3341207.3307065275,
+          "aquitard_mass_kg": 3551104687.5464077
+        }
+      },
+      "steps": 1479,
+      "grid_shape": [
+        135,
+        135
+      ],
+      "well_cell_size_m": [
+        25.0,
+        25.0
+      ],
+      "max_sublayers": 20,
+      "min_sublayers": 20,
+      "balance_summary": {
+        "max_abs_water_residual_m3": 4.992089088773355e-07,
+        "max_water_relative_residual": 9.984178177546709e-11,
+        "max_abs_salt_residual_kg": 9.362585842609406e-06,
+        "max_salt_relative_residual": 3.1780448168080964e-12,
+        "max_salt_relative_residual_to_total_mass": 4.0446542286303145e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 3.2056454478556064e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 1376,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 1914.7127091000002
+    },
+    "a|L3": {
+      "values": {
+        "365.0": {
+          "cum_J_minus_net_kg": -1762883.4708073474,
+          "lower_mass_kg": 3001533286.798066,
+          "c2_well_g_per_l": 0.4999999999999998,
+          "cum_J_minus_down_kg": 166540.37096219757,
+          "aquitard_mass_kg": 1818865899.8829477
+        },
+        "1825.0": {
+          "cum_J_minus_net_kg": -12724432.92984696,
+          "lower_mass_kg": 3001531213.4372225,
+          "c2_well_g_per_l": 0.500000000843354,
+          "cum_J_minus_down_kg": 832303.8609015852,
+          "aquitard_mass_kg": 2409326748.265547
+        },
+        "7300.0": {
+          "cum_J_minus_net_kg": -54099159.87668452,
+          "lower_mass_kg": 3001542370.7756624,
+          "c2_well_g_per_l": 0.504639654068666,
+          "cum_J_minus_down_kg": 3337742.991798823,
+          "aquitard_mass_kg": 3562993261.535554
+        }
+      },
+      "steps": 2933,
+      "grid_shape": [
+        225,
+        225
+      ],
+      "well_cell_size_m": [
+        12.5,
+        12.5
+      ],
+      "max_sublayers": 40,
+      "min_sublayers": 40,
+      "balance_summary": {
+        "max_abs_water_residual_m3": 2.486658701172928e-07,
+        "max_water_relative_residual": 9.946634804691712e-11,
+        "max_abs_salt_residual_kg": 1.2354692444205284e-05,
+        "max_salt_relative_residual": 3.190900892205335e-12,
+        "max_salt_relative_residual_to_total_mass": 5.111027947550682e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 4.56466902202616e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 2849,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 10491.911936699998
+    },
+    "d|L1": {
+      "values": {
+        "365.0": {
+          "cum_J_minus_net_kg": -1707031.3296021547,
+          "lower_mass_kg": 3001535880.63476,
+          "c2_well_g_per_l": 0.5000170248000243,
+          "cum_J_minus_down_kg": 169957.81650035022,
+          "aquitard_mass_kg": 1804029291.7255719
+        },
+        "1825.0": {
+          "cum_J_minus_net_kg": -11496533.677677523,
+          "lower_mass_kg": 3002090051.3662214,
+          "c2_well_g_per_l": 0.812224267628759,
+          "cum_J_minus_down_kg": 1563443.8601211936,
+          "aquitard_mass_kg": 2406958592.8681602
+        },
+        "7300.0": {
+          "cum_J_minus_net_kg": -47533481.48588548,
+          "lower_mass_kg": 3002547699.1428924,
+          "c2_well_g_per_l": 1.1531094470355243,
+          "cum_J_minus_down_kg": 7730186.208529107,
+          "aquitard_mass_kg": 3579327910.106909
+        }
+      },
+      "steps": 751,
+      "grid_shape": [
+        87,
+        87
+      ],
+      "well_cell_size_m": [
+        50.0,
+        50.0
+      ],
+      "max_sublayers": 30,
+      "min_sublayers": 30,
+      "balance_summary": {
+        "max_abs_water_residual_m3": 9.972193328877665e-07,
+        "max_water_relative_residual": 9.972193328877665e-11,
+        "max_abs_salt_residual_kg": 9.09995287656784e-06,
+        "max_salt_relative_residual": 5.5251303291236045e-12,
+        "max_salt_relative_residual_to_total_mass": 3.53460402882356e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 8.35780519992113e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 556,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 988.8231178999995,
+      "window": {
+        "window_area_m2": 40000.0,
+        "window_area_over_nominal": 1.0,
+        "window_cells_full": 9,
+        "window_cells_boundary": 16,
+        "window_boundary_cells_area_m2": 40000.0,
+        "salt_down_total_kg": 7730186.208529117,
+        "salt_down_window_kg": 3675710.8461166467,
+        "window_share_of_salt_down": 0.47550094486223937,
+        "salt_down_full_cells_share": 0.3308825447139217,
+        "salt_down_boundary_cells_share": 0.31255665778559955,
+        "salt_down_boundary_cells_window_part_share": 0.14461840014831767,
+        "salt_net_total_kg": -47533481.4858855,
+        "salt_net_window_kg": 3675710.8461166467
+      }
+    },
+    "d|L2": {
+      "values": {
+        "365.0": {
+          "cum_J_minus_net_kg": -1722434.0466770907,
+          "lower_mass_kg": 3001537901.019328,
+          "c2_well_g_per_l": 0.5000058038120703,
+          "cum_J_minus_down_kg": 172060.73615068474,
+          "aquitard_mass_kg": 1818694185.0975802
+        },
+        "1825.0": {
+          "cum_J_minus_net_kg": -11568219.17221939,
+          "lower_mass_kg": 3002155346.451009,
+          "c2_well_g_per_l": 0.8477779958209418,
+          "cum_J_minus_down_kg": 1650579.0061606609,
+          "aquitard_mass_kg": 2411402248.209297
+        },
+        "7300.0": {
+          "cum_J_minus_net_kg": -48172024.21022795,
+          "lower_mass_kg": 3002494351.11271,
+          "c2_well_g_per_l": 1.148772556763871,
+          "cum_J_minus_down_kg": 7772638.0986416815,
+          "aquitard_mass_kg": 3576362285.6618857
+        }
+      },
+      "steps": 1479,
+      "grid_shape": [
+        135,
+        135
+      ],
+      "well_cell_size_m": [
+        25.0,
+        25.0
+      ],
+      "max_sublayers": 40,
+      "min_sublayers": 40,
+      "balance_summary": {
+        "max_abs_water_residual_m3": 4.957095226585484e-07,
+        "max_water_relative_residual": 9.914190453170969e-11,
+        "max_abs_salt_residual_kg": 9.577255696058273e-06,
+        "max_salt_relative_residual": 3.03236060334824e-12,
+        "max_salt_relative_residual_to_total_mass": 3.849214545159308e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 6.098182186380854e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 1280,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 3134.7612587999974,
+      "window": {
+        "window_area_m2": 40000.0,
+        "window_area_over_nominal": 1.0,
+        "window_cells_full": 49,
+        "window_cells_boundary": 32,
+        "window_boundary_cells_area_m2": 20000.0,
+        "salt_down_total_kg": 7772638.098641677,
+        "salt_down_window_kg": 4326073.234275905,
+        "window_share_of_salt_down": 0.556577210899851,
+        "salt_down_full_cells_share": 0.47436762912505437,
+        "salt_down_boundary_cells_share": 0.17029987124899823,
+        "salt_down_boundary_cells_window_part_share": 0.08220958177479655,
+        "salt_net_total_kg": -48172024.21022797,
+        "salt_net_window_kg": 4326073.234275905
+      }
+    },
+    "d|L3": {
+      "values": {
+        "365.0": {
+          "cum_J_minus_net_kg": -1727661.1637902032,
+          "lower_mass_kg": 3001539499.590089,
+          "c2_well_g_per_l": 0.5000013575040633,
+          "cum_J_minus_down_kg": 173687.0024944282,
+          "aquitard_mass_kg": 1819097004.9370532
+        },
+        "1825.0": {
+          "cum_J_minus_net_kg": -11583668.524763353,
+          "lower_mass_kg": 3002186325.3529215,
+          "c2_well_g_per_l": 0.8648901967590025,
+          "cum_J_minus_down_kg": 1694544.9902138722,
+          "aquitard_mass_kg": 2411252304.608757
+        },
+        "7300.0": {
+          "cum_J_minus_net_kg": -48396611.748585194,
+          "lower_mass_kg": 3002468609.7832108,
+          "c2_well_g_per_l": 1.146874681891575,
+          "cum_J_minus_down_kg": 7798013.972001795,
+          "aquitard_mass_kg": 3575042442.3133965
+        }
+      },
+      "steps": 2933,
+      "grid_shape": [
+        225,
+        225
+      ],
+      "well_cell_size_m": [
+        12.5,
+        12.5
+      ],
+      "max_sublayers": 40,
+      "min_sublayers": 40,
+      "balance_summary": {
+        "max_abs_water_residual_m3": 2.498618882996292e-07,
+        "max_water_relative_residual": 9.994475531985167e-11,
+        "max_abs_salt_residual_kg": 1.097051426768303e-05,
+        "max_salt_relative_residual": 4.240667087755393e-12,
+        "max_salt_relative_residual_to_total_mass": 4.129383396845039e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 8.539524666654571e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 2747,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 11108.9493916,
+      "window": {
+        "window_area_m2": 40000.0,
+        "window_area_over_nominal": 1.0,
+        "window_cells_full": 225,
+        "window_cells_boundary": 64,
+        "window_boundary_cells_area_m2": 10000.0,
+        "salt_down_total_kg": 7798013.97200181,
+        "salt_down_window_kg": 4683474.154543924,
+        "window_share_of_salt_down": 0.6005983281588864,
+        "salt_down_full_cells_share": 0.5570950161906052,
+        "salt_down_boundary_cells_share": 0.08847657928873534,
+        "salt_down_boundary_cells_window_part_share": 0.04350331196828131,
+        "salt_net_total_kg": -48396611.748585165,
+        "salt_net_window_kg": 4683474.154543924
+      }
+    }
+  },
+  "gci": {
+    "cum_J_minus_net_kg": {
+      "phi": [
+        -54099159.87668452,
+        -53920995.83578808,
+        -53611316.974706285
+      ],
+      "h": [
+        12.5,
+        25.0,
+        50.0
+      ],
+      "r21": 2.0,
+      "r32": 2.0,
+      "e21": 178164.04089643806,
+      "e32": 309678.8610817939,
+      "oscillatory": false,
+      "p": 0.7975667218618184,
+      "p_iteration_converged": true,
+      "phi_extrapolated": -54340519.94107734,
+      "relative_error_21": 0.003293286648120808,
+      "relative_error_32": 0.005743196250026524,
+      "GCI_fine_percent": 0.5576797887041698,
+      "GCI_32_percent": 0.9725434841904721,
+      "asymptotic_ratio": 1.0033041682212067
+    },
+    "lower_mass_kg": {
+      "phi": [
+        3001542370.7756624,
+        3001548032.578022,
+        3001577562.1806717
+      ],
+      "h": [
+        12.5,
+        25.0,
+        50.0
+      ],
+      "r21": 2.0,
+      "r32": 2.0,
+      "e21": 5661.802359580994,
+      "e32": 29529.60264968872,
+      "oscillatory": false,
+      "p": 2.382828649609299,
+      "p_iteration_converged": true,
+      "phi_extrapolated": 3001541027.7107143,
+      "relative_error_21": 1.8862976630637612e-06,
+      "relative_error_32": 9.838124304253036e-06,
+      "GCI_fine_percent": 5.593228339957712e-05,
+      "GCI_32_percent": 0.00029171894101379055,
+      "asymptotic_ratio": 0.9999981137058951
+    },
+    "c2_well_g_per_l": {
+      "phi": [
+        0.504639654068666,
+        0.5052134057621951,
+        0.5072523626017419
+      ],
+      "h": [
+        12.5,
+        25.0,
+        50.0
+      ],
+      "r21": 2.0,
+      "r32": 2.0,
+      "e21": 0.0005737516935291342,
+      "e32": 0.0020389568395468016,
+      "oscillatory": false,
+      "p": 1.8293328248263567,
+      "p_iteration_converged": true,
+      "phi_extrapolated": 0.5044149817716007,
+      "relative_error_21": 0.001136953247536636,
+      "relative_error_32": 0.004035832811029053,
+      "GCI_fine_percent": 0.05565166531548341,
+      "GCI_32_percent": 0.19754622044069423,
+      "asymptotic_ratio": 0.9988643379471221
+    }
+  },
+  "heterogeneous_two_grids": {
+    "cum_J_minus_net_kg": {
+      "L1": -47533481.48588548,
+      "L2": -48172024.21022795,
+      "relative_difference_L2_L1": 0.013255467977758272,
+      "homogeneous_relative_difference_L2_L1": 0.005743196250026524,
+      "L3": -48396611.748585194,
+      "relative_difference_L3_L2": 0.004640563259344461,
+      "homogeneous_relative_difference_L3_L2": 0.003293286648120808,
+      "difference_ratio_L2L1_over_L3L2": 2.843179675119672
+    },
+    "lower_mass_kg": {
+      "L1": 3002547699.1428924,
+      "L2": 3002494351.11271,
+      "relative_difference_L2_L1": -1.776790359741762e-05,
+      "homogeneous_relative_difference_L2_L1": -9.838124304253036e-06,
+      "L3": 3002468609.7832108,
+      "relative_difference_L3_L2": -8.57338838293577e-06,
+      "homogeneous_relative_difference_L3_L2": -1.8862976630637612e-06,
+      "difference_ratio_L2L1_over_L3L2": 2.0724660000147606
+    },
+    "c2_well_g_per_l": {
+      "L1": 1.1531094470355243,
+      "L2": 1.148772556763871,
+      "relative_difference_L2_L1": -0.003775238402169497,
+      "homogeneous_relative_difference_L2_L1": -0.004035832811029053,
+      "L3": 1.146874681891575,
+      "relative_difference_L3_L2": -0.0016548232359317211,
+      "homogeneous_relative_difference_L3_L2": -0.001136953247536636,
+      "difference_ratio_L2L1_over_L3L2": 2.2851297179601695
+    },
+    "window_per_level": {
+      "L1": {
+        "window_area_m2": 40000.0,
+        "window_area_over_nominal": 1.0,
+        "window_cells_full": 9,
+        "window_cells_boundary": 16,
+        "window_boundary_cells_area_m2": 40000.0,
+        "salt_down_total_kg": 7730186.208529117,
+        "salt_down_window_kg": 3675710.8461166467,
+        "window_share_of_salt_down": 0.47550094486223937,
+        "salt_down_full_cells_share": 0.3308825447139217,
+        "salt_down_boundary_cells_share": 0.31255665778559955,
+        "salt_down_boundary_cells_window_part_share": 0.14461840014831767,
+        "salt_net_total_kg": -47533481.4858855,
+        "salt_net_window_kg": 3675710.8461166467
+      },
+      "L2": {
+        "window_area_m2": 40000.0,
+        "window_area_over_nominal": 1.0,
+        "window_cells_full": 49,
+        "window_cells_boundary": 32,
+        "window_boundary_cells_area_m2": 20000.0,
+        "salt_down_total_kg": 7772638.098641677,
+        "salt_down_window_kg": 4326073.234275905,
+        "window_share_of_salt_down": 0.556577210899851,
+        "salt_down_full_cells_share": 0.47436762912505437,
+        "salt_down_boundary_cells_share": 0.17029987124899823,
+        "salt_down_boundary_cells_window_part_share": 0.08220958177479655,
+        "salt_net_total_kg": -48172024.21022797,
+        "salt_net_window_kg": 4326073.234275905
+      },
+      "L3": {
+        "window_area_m2": 40000.0,
+        "window_area_over_nominal": 1.0,
+        "window_cells_full": 225,
+        "window_cells_boundary": 64,
+        "window_boundary_cells_area_m2": 10000.0,
+        "salt_down_total_kg": 7798013.97200181,
+        "salt_down_window_kg": 4683474.154543924,
+        "window_share_of_salt_down": 0.6005983281588864,
+        "salt_down_full_cells_share": 0.5570950161906052,
+        "salt_down_boundary_cells_share": 0.08847657928873534,
+        "salt_down_boundary_cells_window_part_share": 0.04350331196828131,
+        "salt_net_total_kg": -48396611.748585165,
+        "salt_net_window_kg": 4683474.154543924
+      }
+    }
+  },
+  "definitions": {
+    "Fs": 1.25,
+    "procedure": "Celik et al. (2008), see the script docstring",
+    "relative_difference_L2_L1": "(phi_L2 - phi_L1) / phi_L2"
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t16_gci",
+      "description": "T16 heterogeneous case with the area-fraction window (configs/t9_window_v10.json) on L1, L2, L3; homogeneous runs as in t16_gci.json (same inputs, read from the cache)",
+      "scenario_config": "t9_window.json",
+      "output_days": [
+        365.0,
+        1825.0,
+        7300.0
+      ],
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2,
+      "central_width_m": 2025.0,
+      "max_growth_ratio": 1.2,
+      "levels": [
+        {
+          "label": "L1",
+          "central_spacing_m": 50.0,
+          "M": 10,
+          "max_step_day": 10.0
+        },
+        {
+          "label": "L2",
+          "central_spacing_m": 25.0,
+          "M": 20,
+          "max_step_day": 5.0
+        },
+        {
+          "label": "L3",
+          "central_spacing_m": 12.5,
+          "M": 40,
+          "max_step_day": 2.5
+        }
+      ],
+      "levels_note": "the grid generator makes the central cell count odd (well at a cell centre): 41 x 50 m, 81 x 25 m, 163 x 12.5 m; the actual cell ratios r21, r32 are used in the GCI formulas (Celik et al. 2008 procedure for non-constant r)",
+      "M_rule": "peclet_only",
+      "M_rule_note": "M = M_min of the level unless ceil(max Pe'/4) is larger (recorded per run)",
+      "finest_limit_hours": 8.0,
+      "finest_fallback": {
+        "rule": "if the L3 run is estimated above finest_limit_hours, L3 keeps the L2 cell widths outside the central uniform region and only the central region is refined (163 cells over the L2 central width)",
+        "estimate": "wall time of the first trial_days of the L3 run scaled by the number of steps"
+      },
+      "trial_days": 30.0,
+      "metrics": [
+        "cum_J_minus_net_kg",
+        "lower_mass_kg",
+        "c2_well_g_per_l"
+      ],
+      "metrics_note": "at 20 years: cumulative net salt flux into the lower layer J- (kg), salt mass of the lower layer (kg), c2 of the well cell (g/l, a cell mean, its size changes with the grid: see T17)",
+      "Fs": 1.25,
+      "heterogeneous_case": {
+        "label": "d_heterogeneous_K1_and_window",
+        "levels": [
+          "L1",
+          "L2",
+          "L3"
+        ]
+      },
+      "central_half_width_m": 1012.5,
+      "parallel_processes": 4,
+      "window_config": "t9_window_v10.json"
+    },
+    "git_commit": "4e75233f0f5d8274c056a13b42210b7e869227e8-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-18T06:35:56.953065+00:00",
+    "wall_time_s": 11113.449512700005
+  }
+}

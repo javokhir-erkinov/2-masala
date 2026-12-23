@@ -1,0 +1,56 @@
+{
+  "name": "salt_aquitard_column_schemes_2a",
+  "column": {
+    "bprime_m": 5.0,
+    "nprime": 0.45,
+    "alphaprime_z_m": 0.01,
+    "Dprime_star_m2_per_day": 8.64e-05,
+    "c1_g_per_l": 1.0,
+    "c2_g_per_l": 0.0,
+    "peclet_values": [
+      0.1,
+      1.0,
+      10.0,
+      50.0
+    ],
+    "sublayer_counts": [
+      4,
+      8,
+      13,
+      16,
+      32,
+      64
+    ],
+    "schemes": [
+      "upwind",
+      "samarskii",
+      "exponential"
+    ],
+    "flux_tolerance_for_minimum_M": 0.01,
+    "minimum_M_search_limit": 4096,
+    "transient": {
+      "peclet_values": [
+        1.0,
+        10.0
+      ],
+      "initial_cprime_g_per_l": 0.0,
+      "output_t_over_td": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "td_definition": "b'^2 / D'_z = n' b'^2 / (n' D'_z)",
+      "reference_sublayers": 1024,
+      "time_steps": {
+        "first_step_t_over_td": 1e-06,
+        "growth_ratio": 1.02,
+        "max_step_t_over_td": 0.01
+      },
+      "fine_time_steps": {
+        "first_step_t_over_td": 5e-07,
+        "growth_ratio": 1.01,
+        "max_step_t_over_td": 0.005
+      }
+    }
+  }
+}

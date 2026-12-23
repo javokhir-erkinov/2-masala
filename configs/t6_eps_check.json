@@ -1,0 +1,18 @@
+{
+  "name": "t6_eps_check",
+  "description": "The T6/T18 error eps = (m2_model - m2_M0)/m2_M0 has the salt gained by the lower layer in M0 as denominator (the lower layer starts at c2 = 0). Nodes where this denominator is below a fraction of the reference mass n2 b2 c1 are 'undefined' (eps not meaningful); statistics and min |eps| are taken over the remaining nodes. For the T18 field points the column problem is solved directly (base R, Phi, leakage down) and the additional metric |m2_model - m2_M0| / M_in is given, M_in = salt that entered the aquitard from the upper layer in M0 up to that time (integral of J+).",
+  "t6_json": "results/json/t6_error_map.json",
+  "t18_json": "results/json/t18_rule.json",
+  "undefined_threshold": {
+    "fraction": 0.01,
+    "reference": "n2 b2 c1 (lower-layer salt mass at c2 = c1), n2 b2 = n' b' / R",
+    "note": "m2_M0 < 0.01 n2 b2 c1 means the mean lower-layer concentration in M0 is below 1 % of c1"
+  },
+  "field_point_solve": {
+    "models": ["M1", "M2"],
+    "output_times_over_t": {"first": 0.1, "points": 11},
+    "substeps_per_output_interval": 100,
+    "sublayers": "M_used of t6_error_map.json",
+    "note": "output times geomspace(0.1 t, t, 11); the first interval uses the 40 geometric steps of column_problem"
+  }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "aquisalt"
+version: "1.2.0"
+license: MIT
+authors:
+  - family-names: "Erkinov"
+    given-names: "Javokhir"
+    orcid: "https://orcid.org/0009-0007-6580-7402"
+repository-code: "https://github.com/javokhir-erkinov/2-masala"

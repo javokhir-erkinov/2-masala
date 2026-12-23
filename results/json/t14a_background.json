@@ -1,0 +1,5167 @@
+{
+  "description": "Series 14a: column problem with a background concentration c_b in the lower layer, the aquitard and the lateral inflow; exact solution, relations (a)-(d) and the criterion",
+  "definitions": {
+    "gamma": "c_b / c1",
+    "Delta": "c1 - c_b",
+    "eps": "(dm2_model - dm2_M0) / dm2_M0, dm2 = n2 b2 (c2 - c_b)",
+    "undefined": "dm2_M0 < 0.01 n2 b2 Delta"
+  },
+  "axes": {
+    "sign": [
+      1.0,
+      -1.0
+    ],
+    "Pe_prime": [
+      0.001,
+      0.0012589254117941675,
+      0.001584893192461114,
+      0.001995262314968879,
+      0.0025118864315095794,
+      0.0031622776601683794,
+      0.003981071705534973,
+      0.005011872336272725,
+      0.00630957344480193,
+      0.007943282347242814,
+      0.01,
+      0.012589254117941675,
+      0.01584893192461114,
+      0.0199526231496888,
+      0.025118864315095808,
+      0.03162277660168379,
+      0.039810717055349734,
+      0.05011872336272725,
+      0.06309573444801933,
+      0.07943282347242818,
+      0.1,
+      0.12589254117941676,
+      0.15848931924611143,
+      0.19952623149688808,
+      0.25118864315095824,
+      0.31622776601683794,
+      0.3981071705534973,
+      0.5011872336272725,
+      0.6309573444801936,
+      0.7943282347242822,
+      1.0
+    ],
+    "T": [
+      0.01,
+      0.011547819846894581,
+      0.01333521432163324,
+      0.01539926526059492,
+      0.01778279410038923,
+      0.02053525026457146,
+      0.023713737056616554,
+      0.027384196342643614,
+      0.03162277660168379,
+      0.03651741272548377,
+      0.042169650342858224,
+      0.04869675251658631,
+      0.05623413251903491,
+      0.06493816315762113,
+      0.07498942093324558,
+      0.08659643233600653,
+      0.1,
+      0.11547819846894582,
+      0.1333521432163324,
+      0.1539926526059492,
+      0.1778279410038923,
+      0.2053525026457146,
+      0.23713737056616552,
+      0.27384196342643613,
+      0.31622776601683794,
+      0.3651741272548377,
+      0.4216965034285822,
+      0.4869675251658631,
+      0.5623413251903491,
+      0.6493816315762113,
+      0.7498942093324559,
+      0.8659643233600653,
+      1.0,
+      1.1547819846894583,
+      1.333521432163324,
+      1.539926526059492,
+      1.7782794100389228,
+      2.0535250264571463,
+      2.371373705661655,
+      2.7384196342643614,
+      3.0,
+      3.1622776601683795,
+      3.651741272548377,
+      4.0,
+      4.216965034285822,
+      4.869675251658631,
+      5.0,
+      5.623413251903491,
+      6.0,
+      6.2,
+      6.493816315762113,
+      7.498942093324558,
+      8.0,
+      8.659643233600654,
+      9.0,
+      10.0,
+      11.547819846894582,
+      12.0,
+      13.33521432163324,
+      15.39926526059492,
+      17.78279410038923,
+      18.0,
+      20.53525026457146,
+      23.71373705661655,
+      27.384196342643612,
+      31.0,
+      31.622776601683793,
+      32.0,
+      35.0,
+      36.51741272548377,
+      42.169650342858226,
+      48.0,
+      48.69675251658631,
+      56.23413251903491,
+      64.93816315762113,
+      74.98942093324558,
+      86.59643233600653,
+      100.0,
+      115.47819846894582,
+      133.3521432163324,
+      153.9926526059492,
+      177.82794100389228,
+      205.3525026457146,
+      237.13737056616552,
+      273.8419634264361,
+      316.22776601683796,
+      365.1741272548377,
+      421.6965034285823,
+      486.9675251658631,
+      562.341325190349,
+      649.3816315762114,
+      749.8942093324558,
+      865.9643233600654,
+      1000.0
+    ],
+    "R": [
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.12,
+      0.15,
+      0.2,
+      0.233,
+      0.3,
+      0.45,
+      0.7,
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "Phi": [
+      0.0,
+      0.001,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      100.0
+    ]
+  },
+  "finite_volumes": {
+    "points": 200,
+    "defined": 146,
+    "T_nodes_used": [
+      1.0,
+      1.333521432163324,
+      1.7782794100389228,
+      2.371373705661655,
+      3.1622776601683795,
+      4.216965034285822,
+      5.623413251903491,
+      7.498942093324558,
+      10.0,
+      13.33521432163324,
+      17.78279410038923,
+      23.71373705661655,
+      31.622776601683793,
+      42.169650342858226,
+      56.23413251903491,
+      74.98942093324558,
+      100.0
+    ],
+    "definition": "difference = |c2 of the finite volumes - (c_b + Delta u2)| / Delta",
+    "base": {
+      "substeps": 40,
+      "sublayers": 100,
+      "M0": {
+        "max_difference_over_Delta": 0.0009238890771056107,
+        "at": {
+          "P": 0.03491238041688902,
+          "T": 1.7782794100389228,
+          "R": 3.901733752837767,
+          "Phi": 0.2625569366677692,
+          "gamma": 0.03235808078560343
+        },
+        "max_relative_difference_of_dm2_defined": 0.0014159039984286137
+      },
+      "M1": {
+        "max_difference_over_Delta": 0.0010695262309505793,
+        "at": {
+          "P": -0.23885532126025596,
+          "T": 2.371373705661655,
+          "R": 0.9418888850963292,
+          "Phi": 0.001134529474485253,
+          "gamma": 0.10646231695173486
+        },
+        "max_relative_difference_of_dm2_defined": 0.0014038377027429938
+      },
+      "M2": {
+        "max_difference_over_Delta": 0.0009781784443465558,
+        "at": {
+          "P": -0.23885532126025596,
+          "T": 2.371373705661655,
+          "R": 0.9418888850963292,
+          "Phi": 0.001134529474485253,
+          "gamma": 0.10646231695173486
+        },
+        "max_relative_difference_of_dm2_defined": 0.0011537125166041218
+      }
+    },
+    "refined": {
+      "substeps": 80,
+      "sublayers": 200,
+      "M0": {
+        "max_difference_over_Delta": 0.0004620910838786241,
+        "at": {
+          "P": 0.03491238041688902,
+          "T": 1.7782794100389228,
+          "R": 3.901733752837767,
+          "Phi": 0.2625569366677692,
+          "gamma": 0.03235808078560343
+        },
+        "max_relative_difference_of_dm2_defined": 0.0007086016136347295
+      },
+      "M1": {
+        "max_difference_over_Delta": 0.000535571555237091,
+        "at": {
+          "P": -0.23885532126025596,
+          "T": 2.371373705661655,
+          "R": 0.9418888850963292,
+          "Phi": 0.001134529474485253,
+          "gamma": 0.10646231695173486
+        },
+        "max_relative_difference_of_dm2_defined": 0.0007025897571483197
+      },
+      "M2": {
+        "max_difference_over_Delta": 0.0004897217070324311,
+        "at": {
+          "P": -0.23885532126025596,
+          "T": 2.371373705661655,
+          "R": 0.9418888850963292,
+          "Phi": 0.001134529474485253,
+          "gamma": 0.10646231695173486
+        },
+        "max_relative_difference_of_dm2_defined": 0.0005776468281444291
+      }
+    }
+  },
+  "grid": {
+    "nodes_per_gamma": 932480,
+    "defined_share": 0.6353079958819492
+  },
+  "relation_b": [
+    {
+      "gamma": 0.0,
+      "max_abs_difference_of_eps_defined": 2.1316282072803006e-14,
+      "max_relative_difference_of_dm2_all": 5.69789677971749e-16
+    },
+    {
+      "gamma": 0.05,
+      "max_abs_difference_of_eps_defined": 3.552713678800501e-14,
+      "max_relative_difference_of_dm2_all": 1.402425434601239e-12
+    },
+    {
+      "gamma": 0.1,
+      "max_abs_difference_of_eps_defined": 2.842170943040401e-14,
+      "max_relative_difference_of_dm2_all": 1.9320191006278563e-12
+    },
+    {
+      "gamma": 0.2,
+      "max_abs_difference_of_eps_defined": 2.1316282072803006e-14,
+      "max_relative_difference_of_dm2_all": 5.926838733684797e-12
+    },
+    {
+      "gamma": 0.5,
+      "max_abs_difference_of_eps_defined": 3.552713678800501e-14,
+      "max_relative_difference_of_dm2_all": 2.555357443447911e-11
+    }
+  ],
+  "criterion": {
+    "definition": {
+      "formula": "Pe' c1/(c1 - c_b) + A/T < e, T >= T_min",
+      "A": 0.31,
+      "T_min": 5.0
+    },
+    "table": [
+      {
+        "gamma": 0.0,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 221760,
+        "defined": 182956,
+        "max_defined": {
+          "value": 0.04843698650497763,
+          "sign": -1.0,
+          "Pe_prime": 0.001995262314968879,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.04843698650497763,
+          "sign": -1.0,
+          "Pe_prime": 0.001995262314968879,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.0,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 221760,
+        "defined": 182956,
+        "max_defined": {
+          "value": 0.04061378510815228,
+          "sign": -1.0,
+          "Pe_prime": 0.039810717055349734,
+          "T": 865.9643233600654,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.04061378510815228,
+          "sign": -1.0,
+          "Pe_prime": 0.039810717055349734,
+          "T": 865.9643233600654,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.0,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.0,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.0,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 70080,
+        "defined": 57816,
+        "max_defined": {
+          "value": 0.00911910760434309,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 35.0,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.00911910760434309,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 35.0,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.0,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 70080,
+        "defined": 57816,
+        "max_defined": {
+          "value": 0.007974913911815484,
+          "sign": -1.0,
+          "Pe_prime": 0.007943282347242814,
+          "T": 749.8942093324558,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.007974913911815484,
+          "sign": -1.0,
+          "Pe_prime": 0.007943282347242814,
+          "T": 749.8942093324558,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.0,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.0,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.05,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 219520,
+        "defined": 181073,
+        "max_defined": {
+          "value": 0.04854708686333509,
+          "sign": -1.0,
+          "Pe_prime": 0.001995262314968879,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.04854708686333509,
+          "sign": -1.0,
+          "Pe_prime": 0.001995262314968879,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.05,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 219520,
+        "defined": 181073,
+        "max_defined": {
+          "value": 0.04279418410619784,
+          "sign": -1.0,
+          "Pe_prime": 0.039810717055349734,
+          "T": 865.9643233600654,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.04279418410619784,
+          "sign": -1.0,
+          "Pe_prime": 0.039810717055349734,
+          "T": 865.9643233600654,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.05,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.05,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.05,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 68800,
+        "defined": 56760,
+        "max_defined": {
+          "value": 0.009172219136322157,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 35.0,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.009172219136322157,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 35.0,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.05,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 68800,
+        "defined": 56760,
+        "max_defined": {
+          "value": 0.008396315456033587,
+          "sign": -1.0,
+          "Pe_prime": 0.007943282347242814,
+          "T": 316.22776601683796,
+          "R": 5.0,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.008396315456033587,
+          "sign": -1.0,
+          "Pe_prime": 0.007943282347242814,
+          "T": 316.22776601683796,
+          "R": 5.0,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.05,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.05,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.1,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 217600,
+        "defined": 179471,
+        "max_defined": {
+          "value": 0.04866942059484347,
+          "sign": -1.0,
+          "Pe_prime": 0.001995262314968879,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.04866942059484347,
+          "sign": -1.0,
+          "Pe_prime": 0.001995262314968879,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.1,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 217600,
+        "defined": 179471,
+        "max_defined": {
+          "value": 0.045216849659581726,
+          "sign": -1.0,
+          "Pe_prime": 0.039810717055349734,
+          "T": 865.9643233600654,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.045216849659581726,
+          "sign": -1.0,
+          "Pe_prime": 0.039810717055349734,
+          "T": 865.9643233600654,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.1,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.1,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.1,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 67520,
+        "defined": 55704,
+        "max_defined": {
+          "value": 0.009231231949632601,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 35.0,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.009231231949632601,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 35.0,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.1,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 67520,
+        "defined": 55704,
+        "max_defined": {
+          "value": 0.00886453939405385,
+          "sign": -1.0,
+          "Pe_prime": 0.007943282347242814,
+          "T": 749.8942093324558,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.00886453939405385,
+          "sign": -1.0,
+          "Pe_prime": 0.007943282347242814,
+          "T": 749.8942093324558,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.1,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.1,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.2,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 207680,
+        "defined": 171190,
+        "max_defined": {
+          "value": 0.04853406685311068,
+          "sign": -1.0,
+          "Pe_prime": 0.001584893192461114,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.04853406685311068,
+          "sign": -1.0,
+          "Pe_prime": 0.001584893192461114,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.2,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 207680,
+        "defined": 171190,
+        "max_defined": {
+          "value": 0.04028777799170524,
+          "sign": -1.0,
+          "Pe_prime": 0.03162277660168379,
+          "T": 421.6965034285823,
+          "R": 5.0,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.04028777799170524,
+          "sign": -1.0,
+          "Pe_prime": 0.03162277660168379,
+          "T": 421.6965034285823,
+          "R": 5.0,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.2,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.2,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.2,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 61760,
+        "defined": 50952,
+        "max_defined": {
+          "value": 0.009046813305185086,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 36.51741272548377,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.009046813305185086,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 36.51741272548377,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.2,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 61760,
+        "defined": 50952,
+        "max_defined": {
+          "value": 0.00791689823941244,
+          "sign": -1.0,
+          "Pe_prime": 0.00630957344480193,
+          "T": 237.13737056616552,
+          "R": 2.0,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.00791689823941244,
+          "sign": -1.0,
+          "Pe_prime": 0.00630957344480193,
+          "T": 237.13737056616552,
+          "R": 2.0,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.2,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.2,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.5,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 179520,
+        "defined": 147708,
+        "max_defined": {
+          "value": 0.04871311236360154,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.04871311236360154,
+          "sign": -1.0,
+          "Pe_prime": 0.001,
+          "T": 6.493816315762113,
+          "R": 0.2,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.5,
+        "level": 0.05,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 179520,
+        "defined": 147708,
+        "max_defined": {
+          "value": 0.040507735754129914,
+          "sign": -1.0,
+          "Pe_prime": 0.0199526231496888,
+          "T": 421.6965034285823,
+          "R": 5.0,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.040507735754129914,
+          "sign": -1.0,
+          "Pe_prime": 0.0199526231496888,
+          "T": 421.6965034285823,
+          "R": 5.0,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.5,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.5,
+        "level": 0.05,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.5,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M2",
+        "nodes": 46080,
+        "defined": 38016,
+        "max_defined": {
+          "value": 0.009202438235121901,
+          "sign": -1.0,
+          "Pe_prime": 0.0012589254117941675,
+          "T": 42.169650342858226,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.009202438235121901,
+          "sign": -1.0,
+          "Pe_prime": 0.0012589254117941675,
+          "T": 42.169650342858226,
+          "R": 0.03,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.5,
+        "level": 0.01,
+        "band": "T_ge_5",
+        "model": "M1",
+        "nodes": 46080,
+        "defined": 38016,
+        "max_defined": {
+          "value": 0.007985958925165848,
+          "sign": -1.0,
+          "Pe_prime": 0.003981071705534973,
+          "T": 421.6965034285823,
+          "R": 5.0,
+          "Phi": 0.0
+        },
+        "max_all_nodes": {
+          "value": 0.007985958925165848,
+          "sign": -1.0,
+          "Pe_prime": 0.003981071705534973,
+          "T": 421.6965034285823,
+          "R": 5.0,
+          "Phi": 0.0
+        },
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.5,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M2",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      },
+      {
+        "gamma": 0.5,
+        "level": 0.01,
+        "band": "T_3_to_5",
+        "model": "M1",
+        "nodes": 0,
+        "defined": 0,
+        "max_defined": null,
+        "max_all_nodes": null,
+        "violations_defined": 0,
+        "violations_all_nodes": 0
+      }
+    ],
+    "violations": [],
+    "violations_total": 0,
+    "violations_file": "results/csv/t14a_background_violations.csv"
+  },
+  "boundary": [
+    {
+      "gamma": 0.0,
+      "level": 0.05,
+      "model": "M2",
+      "nodes": 640224,
+      "defined": 494816,
+      "max_defined": {
+        "value": 0.05094525284450535,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 8.91250938133746,
+        "Phi": 0.0,
+        "Pe_prime": 0.049690000000000005
+      },
+      "excess_pp": 0.09452528445053482,
+      "max_down": 0.04733778544141698,
+      "max_up": 0.05094525284450535,
+      "nodes_above_level": 13072,
+      "T_range_above_level": [
+        261.4934172729644,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.05094525284450535,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 8.91250938133746,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.0,
+      "level": 0.05,
+      "model": "M1",
+      "nodes": 640224,
+      "defined": 494816,
+      "max_defined": {
+        "value": 0.05094525284450535,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.3548133892335757,
+        "Phi": 0.0,
+        "Pe_prime": 0.049690000000000005
+      },
+      "excess_pp": 0.09452528445053482,
+      "max_down": 0.04733778544141698,
+      "max_up": 0.05094525284450535,
+      "nodes_above_level": 13064,
+      "T_range_above_level": [
+        261.4934172729644,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.05094525284450535,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.3548133892335757,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.05,
+      "level": 0.05,
+      "model": "M2",
+      "nodes": 640224,
+      "defined": 494794,
+      "max_defined": {
+        "value": 0.05094201460596404,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.039810717055349734,
+        "Phi": 0.0,
+        "Pe_prime": 0.047205500000000004
+      },
+      "excess_pp": 0.09420146059640339,
+      "max_down": 0.04745009456119276,
+      "max_up": 0.05094201460596404,
+      "nodes_above_level": 13314,
+      "T_range_above_level": [
+        261.4934172729644,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.05094201460596404,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.039810717055349734,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.05,
+      "level": 0.05,
+      "model": "M1",
+      "nodes": 640224,
+      "defined": 494794,
+      "max_defined": {
+        "value": 0.05094201460596626,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 2.23872113856834,
+        "Phi": 0.0,
+        "Pe_prime": 0.047205500000000004
+      },
+      "excess_pp": 0.09420146059662543,
+      "max_down": 0.04745009456119442,
+      "max_up": 0.05094201460596626,
+      "nodes_above_level": 13304,
+      "T_range_above_level": [
+        261.4934172729644,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.05094201460596626,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 2.23872113856834,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.1,
+      "level": 0.05,
+      "model": "M2",
+      "nodes": 640224,
+      "defined": 494767,
+      "max_defined": {
+        "value": 0.05093232132033987,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.1412537544622754,
+        "Phi": 0.0,
+        "Pe_prime": 0.044721000000000004
+      },
+      "excess_pp": 0.09323213203398656,
+      "max_down": 0.04756293785613663,
+      "max_up": 0.05093232132033987,
+      "nodes_above_level": 13355,
+      "T_range_above_level": [
+        261.4934172729644,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.05093232132033987,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.1412537544622754,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.1,
+      "level": 0.05,
+      "model": "M1",
+      "nodes": 640224,
+      "defined": 494767,
+      "max_defined": {
+        "value": 0.05093232132034409,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.9952623149688808,
+        "Phi": 0.0,
+        "Pe_prime": 0.044721000000000004
+      },
+      "excess_pp": 0.09323213203440844,
+      "max_down": 0.04756293785614052,
+      "max_up": 0.05093232132034409,
+      "nodes_above_level": 13344,
+      "T_range_above_level": [
+        261.4934172729644,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.05093232132034409,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.9952623149688808,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.2,
+      "level": 0.05,
+      "model": "M2",
+      "nodes": 640224,
+      "defined": 494737,
+      "max_defined": {
+        "value": 0.050893697709526675,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.5623413251903491,
+        "Phi": 0.0,
+        "Pe_prime": 0.03975200000000001
+      },
+      "excess_pp": 0.08936977095266724,
+      "max_down": 0.04779024228854656,
+      "max_up": 0.050893697709526675,
+      "nodes_above_level": 13336,
+      "T_range_above_level": [
+        279.63254965893225,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.050893697709526675,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.5623413251903491,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.2,
+      "level": 0.05,
+      "model": "M1",
+      "nodes": 640224,
+      "defined": 494737,
+      "max_defined": {
+        "value": 0.05089369770953556,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.9952623149688808,
+        "Phi": 0.0,
+        "Pe_prime": 0.03975200000000001
+      },
+      "excess_pp": 0.08936977095355542,
+      "max_down": 0.047790242288553775,
+      "max_up": 0.05089369770953556,
+      "nodes_above_level": 13325,
+      "T_range_above_level": [
+        279.63254965893225,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.05089369770953556,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.9952623149688808,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.5,
+      "level": 0.05,
+      "model": "M2",
+      "nodes": 640224,
+      "defined": 494355,
+      "max_defined": {
+        "value": 0.050626215009233144,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 2.5118864315095824,
+        "Phi": 0.0,
+        "Pe_prime": 0.024845000000000002
+      },
+      "excess_pp": 0.06262150092331414,
+      "max_down": 0.048485380716109194,
+      "max_up": 0.050626215009233144,
+      "nodes_above_level": 11318,
+      "T_range_above_level": [
+        341.9547245646251,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.050626215009233144,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 2.5118864315095824,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.5,
+      "level": 0.05,
+      "model": "M1",
+      "nodes": 640224,
+      "defined": 494355,
+      "max_defined": {
+        "value": 0.05062621500925557,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.9952623149688808,
+        "Phi": 0.0,
+        "Pe_prime": 0.024845000000000002
+      },
+      "excess_pp": 0.0626215009255568,
+      "max_down": 0.04848538071612929,
+      "max_up": 0.05062621500925557,
+      "nodes_above_level": 11305,
+      "T_range_above_level": [
+        341.9547245646251,
+        1000.0
+      ],
+      "max_all_nodes": {
+        "value": 0.05062621500925557,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.9952623149688808,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.0,
+      "level": 0.01,
+      "model": "M2",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009737101322531139,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.01584893192461114,
+        "Phi": 0.0,
+        "Pe_prime": 0.00969
+      },
+      "excess_pp": -0.02628986774688615,
+      "max_down": 0.009597005021343752,
+      "max_up": 0.009737101322531139,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009737101322531139,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.01584893192461114,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.0,
+      "level": 0.01,
+      "model": "M1",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009737100060268844,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.05623413251903491,
+        "Phi": 0.0,
+        "Pe_prime": 0.00969
+      },
+      "excess_pp": -0.02628999397311562,
+      "max_down": 0.009597005021343863,
+      "max_up": 0.009737100060268844,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009737100060268844,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.05623413251903491,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.05,
+      "level": 0.01,
+      "model": "M2",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009736984405381621,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.014125375446227547,
+        "Phi": 0.0,
+        "Pe_prime": 0.0092055
+      },
+      "excess_pp": -0.026301559461837896,
+      "max_down": 0.009601612357444611,
+      "max_up": 0.009736984405381621,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009736984405381621,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.014125375446227547,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.05,
+      "level": 0.01,
+      "model": "M1",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009736981585571902,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.05623413251903491,
+        "Phi": 0.0,
+        "Pe_prime": 0.0092055
+      },
+      "excess_pp": -0.026301841442809802,
+      "max_down": 0.009601612357445055,
+      "max_up": 0.009736981585571902,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009736981585571902,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.05623413251903491,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.1,
+      "level": 0.01,
+      "model": "M2",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009736631678070928,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.014125375446227547,
+        "Phi": 0.0,
+        "Pe_prime": 0.008721000000000001
+      },
+      "excess_pp": -0.026336832192907188,
+      "max_down": 0.009606224119454998,
+      "max_up": 0.009736631678070928,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009736631678070928,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.014125375446227547,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.1,
+      "level": 0.01,
+      "model": "M1",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009736626314516661,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.05623413251903491,
+        "Phi": 0.0,
+        "Pe_prime": 0.008721000000000001
+      },
+      "excess_pp": -0.026337368548333927,
+      "max_down": 0.009606224119455886,
+      "max_up": 0.009736626314516661,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009736626314516661,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.05623413251903491,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.2,
+      "level": 0.01,
+      "model": "M2",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009735227335374796,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.012589254117941675,
+        "Phi": 0.0,
+        "Pe_prime": 0.007752000000000001
+      },
+      "excess_pp": -0.026477266462520375,
+      "max_down": 0.009615460946741594,
+      "max_up": 0.009735227335374796,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009735227335374796,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.012589254117941675,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.2,
+      "level": 0.01,
+      "model": "M1",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009735206300875987,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.0,
+        "Phi": 0.0,
+        "Pe_prime": 0.007752000000000001
+      },
+      "excess_pp": -0.026479369912401317,
+      "max_down": 0.009615460946743037,
+      "max_up": 0.009735206300875987,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009735206300875987,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.0,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.5,
+      "level": 0.01,
+      "model": "M2",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009726401396859208,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.007943282347242814,
+        "Phi": 0.0,
+        "Pe_prime": 0.004845
+      },
+      "excess_pp": -0.02735986031407924,
+      "max_down": 0.009643278316556758,
+      "max_up": 0.009726401396859208,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009726401396859208,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 0.007943282347242814,
+        "Phi": 0.0
+      }
+    },
+    {
+      "gamma": 0.5,
+      "level": 0.01,
+      "model": "M1",
+      "nodes": 438048,
+      "defined": 338104,
+      "max_defined": {
+        "value": 0.009725286973536917,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.9952623149688808,
+        "Phi": 0.0,
+        "Pe_prime": 0.004845
+      },
+      "excess_pp": -0.02747130264630828,
+      "max_down": 0.009643278316560311,
+      "max_up": 0.009725286973536917,
+      "nodes_above_level": 0,
+      "T_range_above_level": null,
+      "max_all_nodes": {
+        "value": 0.009725286973536917,
+        "sign": -1.0,
+        "T": 1000.0,
+        "R": 1.9952623149688808,
+        "Phi": 0.0
+      }
+    }
+  ],
+  "first_order": [
+    {
+      "gamma": 0.0,
+      "direction": "down",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.10000000000000131,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.29298640954886934,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 1.0,
+      "bound_over_Pe": 1.0
+    },
+    {
+      "gamma": 0.0,
+      "direction": "up",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.2071465029442515,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.30806363002853987,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 1.0,
+      "bound_over_Pe": 1.0
+    },
+    {
+      "gamma": 0.05,
+      "direction": "down",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.10000000000000157,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.27962767246910275,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 1.0526315789473684,
+      "bound_over_Pe": 1.0526315789473684
+    },
+    {
+      "gamma": 0.05,
+      "direction": "up",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.19731365290771397,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.294108832717946,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 1.0526315789473684,
+      "bound_over_Pe": 1.0526315789473684
+    },
+    {
+      "gamma": 0.1,
+      "direction": "down",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.09999999999999787,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.26843729869989813,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 1.1111111111111112,
+      "bound_over_Pe": 1.1111111111111112
+    },
+    {
+      "gamma": 0.1,
+      "direction": "up",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.1884233897368584,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.2825460906734246,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 1.1111111111111112,
+      "bound_over_Pe": 1.1111111111111112
+    },
+    {
+      "gamma": 0.2,
+      "direction": "down",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.10000000000000131,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.25076204125706214,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 1.25,
+      "bound_over_Pe": 1.25
+    },
+    {
+      "gamma": 0.2,
+      "direction": "up",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.17295432228940757,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.26447640186272653,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 1.25,
+      "bound_over_Pe": 1.25
+    },
+    {
+      "gamma": 0.5,
+      "direction": "down",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.10000000000000131,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.2187436937641338,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 2.0,
+      "bound_over_Pe": 2.0
+    },
+    {
+      "gamma": 0.5,
+      "direction": "up",
+      "accuracy": 0.1,
+      "Pe_limit_min": 0.1391548042691283,
+      "at_R": 0.001,
+      "at_Phi": 0.0,
+      "Pe_limit_max": 0.23217020711907416,
+      "pairs_never_above": 0,
+      "max_abs_first_order_over_Pe": 2.0,
+      "bound_over_Pe": 2.0
+    }
+  ],
+  "time_limits": {
+    "definition": "smallest T after which |eps_M2| < e for every later T, all R, Phi of the grid and both directions (defined nodes)",
+    "summary": {
+      "0.05_gamma_0": {
+        "compared": 17,
+        "ratio_range": [
+          1.0205880262416271,
+          1.769817526887552
+        ],
+        "ratio_with_T_min_range": [
+          1.0205880262416271,
+          1.769817526887552
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 6.198907345153463,
+        "largest_Pe_with_T_star": 0.039810717055349734
+      },
+      "0.05_gamma_0.05": {
+        "compared": 17,
+        "ratio_range": [
+          1.0205735162879015,
+          1.9207083096928996
+        ],
+        "ratio_with_T_min_range": [
+          1.0205735162879015,
+          1.9207083096928996
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 6.2056610643487575,
+        "largest_Pe_with_T_star": 0.039810717055349734
+      },
+      "0.05_gamma_0.1": {
+        "compared": 17,
+        "ratio_range": [
+          1.0205582689268384,
+          2.166182979690533
+        ],
+        "ratio_with_T_min_range": [
+          1.0205582689268384,
+          2.166182979690533
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 6.213176928718468,
+        "largest_Pe_with_T_star": 0.039810717055349734
+      },
+      "0.05_gamma_0.2": {
+        "compared": 16,
+        "ratio_range": [
+          1.020525765402827,
+          1.6128758250481967
+        ],
+        "ratio_with_T_min_range": [
+          1.020525765402827,
+          1.6128758250481967
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 6.231076739610109,
+        "largest_Pe_with_T_star": 0.03162277660168379
+      },
+      "0.05_gamma_0.5": {
+        "compared": 14,
+        "ratio_range": [
+          1.020442167386228,
+          1.4450646883465126
+        ],
+        "ratio_with_T_min_range": [
+          1.020442167386228,
+          1.4450646883465126
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 6.328955760301223,
+        "largest_Pe_with_T_star": 0.0199526231496888
+      },
+      "0.01_gamma_0": {
+        "compared": 10,
+        "ratio_range": [
+          1.0998680817584587,
+          1.9144958079034586
+        ],
+        "ratio_with_T_min_range": [
+          1.0998680817584587,
+          1.9144958079034586
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 31.316887011917817,
+        "largest_Pe_with_T_star": 0.007943282347242814
+      },
+      "0.01_gamma_0.05": {
+        "compared": 10,
+        "ratio_range": [
+          1.09912048142029,
+          2.1346964531507298
+        ],
+        "ratio_with_T_min_range": [
+          1.09912048142029,
+          2.1346964531507298
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 31.522530431566775,
+        "largest_Pe_with_T_star": 0.007943282347242814
+      },
+      "0.01_gamma_0.1": {
+        "compared": 10,
+        "ratio_range": [
+          1.0983089208467405,
+          2.5572769640587554
+        ],
+        "ratio_with_T_min_range": [
+          1.0983089208467405,
+          2.5572769640587554
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 31.753361315788222,
+        "largest_Pe_with_T_star": 0.007943282347242814
+      },
+      "0.01_gamma_0.2": {
+        "compared": 10,
+        "ratio_range": [
+          1.0964651303330606,
+          16.980425343980666
+        ],
+        "ratio_with_T_min_range": [
+          1.0964651303330606,
+          16.980425343980666
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 32.31162619627465,
+        "largest_Pe_with_T_star": 0.007943282347242814
+      },
+      "0.01_gamma_0.5": {
+        "compared": 7,
+        "ratio_range": [
+          1.0888531443969807,
+          1.7108779094046929
+        ],
+        "ratio_with_T_min_range": [
+          1.0888531443969807,
+          1.7108779094046929
+        ],
+        "smallest_ratio_at_Pe_prime": 0.001,
+        "T_star_there": 35.58790292281352,
+        "largest_Pe_with_T_star": 0.003981071705534973
+      }
+    },
+    "rows": [
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.001,
+        "T_star": 6.198907345153463,
+        "T_criterion": 6.326530612244897,
+        "T_criterion_with_T_min": 6.326530612244897,
+        "criterion_over_exact": 1.0205880262416271,
+        "with_T_min_over_exact": 1.0205880262416271
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 6.223265936418967,
+        "T_criterion": 6.360138807342023,
+        "T_criterion_with_T_min": 6.360138807342023,
+        "criterion_over_exact": 1.0219937364595117,
+        "with_T_min_over_exact": 1.0219937364595117
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 6.254195018987067,
+        "T_criterion": 6.402960159363499,
+        "T_criterion_with_T_min": 6.402960159363499,
+        "criterion_over_exact": 1.023786456918084,
+        "with_T_min_over_exact": 1.023786456918084
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 6.293556191942517,
+        "T_criterion": 6.457695947303645,
+        "T_criterion_with_T_min": 6.457695947303645,
+        "criterion_over_exact": 1.0260806053612856,
+        "with_T_min_over_exact": 1.0260806053612856
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 6.343793370487555,
+        "T_criterion": 6.5279493478488675,
+        "T_criterion_with_T_min": 6.5279493478488675,
+        "criterion_over_exact": 1.0290293152072132,
+        "with_T_min_over_exact": 1.0290293152072132
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 6.408149204607853,
+        "T_criterion": 6.618596817129395,
+        "T_criterion_with_T_min": 6.618596817129395,
+        "criterion_over_exact": 1.0328406230570002,
+        "with_T_min_over_exact": 1.0328406230570002
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 6.490983669074091,
+        "T_criterion": 6.736358526569284,
+        "T_criterion_with_T_min": 6.736358526569284,
+        "criterion_over_exact": 1.037802414858054,
+        "with_T_min_over_exact": 1.037802414858054
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 6.598257331398171,
+        "T_criterion": 6.89070686197827,
+        "T_criterion_with_T_min": 6.89070686197827,
+        "criterion_over_exact": 1.0443222378109538,
+        "with_T_min_over_exact": 1.0443222378109538
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 6.738290555688844,
+        "T_criterion": 7.095375908228978,
+        "T_criterion_with_T_min": 7.095375908228978,
+        "criterion_over_exact": 1.052993463192035,
+        "with_T_min_over_exact": 1.052993463192035
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 6.923006506959281,
+        "T_criterion": 7.370998435006893,
+        "T_criterion_with_T_min": 7.370998435006893,
+        "criterion_over_exact": 1.0647106033480211,
+        "with_T_min_over_exact": 1.0647106033480211
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.01,
+        "T_star": 7.170069580561937,
+        "T_criterion": 7.75,
+        "T_criterion_with_T_min": 7.75,
+        "criterion_over_exact": 1.0808821187747264,
+        "with_T_min_over_exact": 1.0808821187747264
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": 7.506795027526663,
+        "T_criterion": 8.286389182865015,
+        "T_criterion_with_T_min": 8.286389182865015,
+        "criterion_over_exact": 1.103851797268962,
+        "with_T_min_over_exact": 1.103851797268962
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": 7.977871385524824,
+        "T_criterion": 9.077314926598241,
+        "T_criterion_with_T_min": 9.077314926598241,
+        "criterion_over_exact": 1.1378116402162441,
+        "with_T_min_over_exact": 1.1378116402162441
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": 8.738946357693163,
+        "T_criterion": 10.317040370756667,
+        "T_criterion_with_T_min": 10.317040370756667,
+        "criterion_over_exact": 1.180581725584602,
+        "with_T_min_over_exact": 1.180581725584602
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": 9.947781637490843,
+        "T_criterion": 12.459238353339403,
+        "T_criterion_with_T_min": 12.459238353339403,
+        "criterion_over_exact": 1.2524639972376828,
+        "with_T_min_over_exact": 1.2524639972376828
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": 12.06874599218856,
+        "T_criterion": 16.86870716434798,
+        "T_criterion_with_T_min": 16.86870716434798,
+        "criterion_over_exact": 1.3977183027355264,
+        "with_T_min_over_exact": 1.3977183027355264
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": 17.190542400177943,
+        "T_criterion": 30.42412323653853,
+        "T_criterion_with_T_min": 30.42412323653853,
+        "criterion_over_exact": 1.769817526887552,
+        "with_T_min_over_exact": 1.769817526887552
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.0,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.001,
+        "T_star": 6.2056610643487575,
+        "T_criterion": 6.333333333333333,
+        "T_criterion_with_T_min": 6.333333333333333,
+        "criterion_over_exact": 1.0205735162879015,
+        "with_T_min_over_exact": 1.0205735162879015
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 6.231825591069884,
+        "T_criterion": 6.368796629893082,
+        "T_criterion_with_T_min": 6.368796629893082,
+        "criterion_over_exact": 1.0219792798789933,
+        "with_T_min_over_exact": 1.0219792798789933
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 6.265062789043737,
+        "T_criterion": 6.414010997174583,
+        "T_criterion_with_T_min": 6.414010997174583,
+        "criterion_over_exact": 1.0237744158592192,
+        "with_T_min_over_exact": 1.0237744158592192
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 6.307385655116202,
+        "T_criterion": 6.471853591123466,
+        "T_criterion_with_T_min": 6.471853591123466,
+        "criterion_over_exact": 1.0260754526519014,
+        "with_T_min_over_exact": 1.0260754526519014
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 6.361442416070654,
+        "T_criterion": 6.5461735698619545,
+        "T_criterion_with_T_min": 6.5461735698619545,
+        "criterion_over_exact": 1.0290391929548277,
+        "with_T_min_over_exact": 1.0290391929548277
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 6.430755994681588,
+        "T_criterion": 6.642199564126694,
+        "T_criterion_with_T_min": 6.642199564126694,
+        "criterion_over_exact": 1.0328800485697134,
+        "with_T_min_over_exact": 1.0328800485697134
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 6.520078600122007,
+        "T_criterion": 6.767170322010345,
+        "T_criterion_with_T_min": 6.767170322010345,
+        "criterion_over_exact": 1.0378970464993649,
+        "with_T_min_over_exact": 1.0378970464993649
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 6.63593325157318,
+        "T_criterion": 6.931348030462139,
+        "T_criterion_with_T_min": 6.931348030462139,
+        "criterion_over_exact": 1.0445174427905715,
+        "with_T_min_over_exact": 1.0445174427905715
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 6.7874711976528666,
+        "T_criterion": 7.149719598202006,
+        "T_criterion_with_T_min": 7.149719598202006,
+        "criterion_over_exact": 1.0533701565723632,
+        "with_T_min_over_exact": 1.0533701565723632
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 6.9878887478219065,
+        "T_criterion": 7.445005993298656,
+        "T_criterion_with_T_min": 7.445005993298656,
+        "criterion_over_exact": 1.0654156444060776,
+        "with_T_min_over_exact": 1.0654156444060776
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.01,
+        "T_star": 7.2568920653596525,
+        "T_criterion": 7.8533333333333335,
+        "T_criterion_with_T_min": 7.8533333333333335,
+        "criterion_over_exact": 1.0821896291968787,
+        "with_T_min_over_exact": 1.0821896291968787
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": 7.625266719510421,
+        "T_criterion": 8.435797991682335,
+        "T_criterion_with_T_min": 8.435797991682335,
+        "criterion_over_exact": 1.106295465061969,
+        "with_T_min_over_exact": 1.106295465061969
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": 8.169309010415718,
+        "T_criterion": 9.30458331764786,
+        "T_criterion_with_T_min": 9.30458331764786,
+        "criterion_over_exact": 1.1389682169917539,
+        "with_T_min_over_exact": 1.1389682169917539
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": 9.034249535663292,
+        "T_criterion": 10.69067307570786,
+        "T_criterion_with_T_min": 10.69067307570786,
+        "criterion_over_exact": 1.1833493234281085,
+        "with_T_min_over_exact": 1.1833493234281085
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": 10.419937286438275,
+        "T_criterion": 13.158402868654994,
+        "T_criterion_with_T_min": 13.158402868654994,
+        "criterion_over_exact": 1.26281017888475,
+        "with_T_min_over_exact": 1.26281017888475
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": 12.945121653653027,
+        "T_criterion": 18.548583251101196,
+        "T_criterion_with_T_min": 18.548583251101196,
+        "criterion_over_exact": 1.4328627993902945,
+        "with_T_min_over_exact": 1.4328627993902945
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": 19.940591733264483,
+        "T_criterion": 38.30006024227463,
+        "T_criterion_with_T_min": 38.30006024227463,
+        "criterion_over_exact": 1.9207083096928996,
+        "with_T_min_over_exact": 1.9207083096928996
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.05,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.001,
+        "T_star": 6.213176928718468,
+        "T_criterion": 6.340909090909091,
+        "T_criterion_with_T_min": 6.340909090909091,
+        "criterion_over_exact": 1.0205582689268384,
+        "with_T_min_over_exact": 1.0205582689268384
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 6.241355097337388,
+        "T_criterion": 6.378444119780003,
+        "T_criterion_with_T_min": 6.378444119780003,
+        "criterion_over_exact": 1.021964624717651,
+        "with_T_min_over_exact": 1.021964624717651
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 6.27716822740186,
+        "T_criterion": 6.426334529978689,
+        "T_criterion_with_T_min": 6.426334529978689,
+        "criterion_over_exact": 1.0237633112851223,
+        "with_T_min_over_exact": 1.0237633112851223
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 6.322800258167708,
+        "T_criterion": 6.487657291236378,
+        "T_criterion_with_T_min": 6.487657291236378,
+        "criterion_over_exact": 1.0260734210060978,
+        "with_T_min_over_exact": 1.0260734210060978
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 6.381130960801275,
+        "T_criterion": 6.566542417804799,
+        "T_criterion_with_T_min": 6.566542417804799,
+        "criterion_over_exact": 1.0290562062027078,
+        "with_T_min_over_exact": 1.0290562062027078
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 6.4560023142428635,
+        "T_criterion": 6.668623060638698,
+        "T_criterion_with_T_min": 6.668623060638698,
+        "criterion_over_exact": 1.0329338088877016,
+        "with_T_min_over_exact": 1.0329338088877016
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 6.5526154506107845,
+        "T_criterion": 6.801737919555724,
+        "T_criterion_with_T_min": 6.801737919555724,
+        "criterion_over_exact": 1.0380187836174208,
+        "with_T_min_over_exact": 1.0380187836174208
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 6.678141311490611,
+        "T_criterion": 6.97707085328422,
+        "T_criterion_with_T_min": 6.97707085328422,
+        "criterion_over_exact": 1.0447623863962359,
+        "with_T_min_over_exact": 1.0447623863962359
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 6.842695789262093,
+        "T_criterion": 7.211086174042614,
+        "T_criterion_with_T_min": 7.211086174042614,
+        "criterion_over_exact": 1.0538370250740385,
+        "with_T_min_over_exact": 1.0538370250740385
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 7.060967393762241,
+        "T_criterion": 7.528999265784705,
+        "T_criterion_with_T_min": 7.528999265784705,
+        "criterion_over_exact": 1.0662843837001612,
+        "with_T_min_over_exact": 1.0662843837001612
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.01,
+        "T_star": 7.355083719165402,
+        "T_criterion": 7.9714285714285715,
+        "T_criterion_with_T_min": 7.9714285714285715,
+        "criterion_over_exact": 1.0837984822194664,
+        "with_T_min_over_exact": 1.0837984822194664
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": 7.760008636027532,
+        "T_criterion": 8.608256070849839,
+        "T_criterion_with_T_min": 8.608256070849839,
+        "criterion_over_exact": 1.109310114796024,
+        "with_T_min_over_exact": 1.109310114796024
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": 8.398448495169724,
+        "T_criterion": 9.57083285176604,
+        "T_criterion_with_T_min": 9.57083285176604,
+        "criterion_over_exact": 1.1395953499352411,
+        "with_T_min_over_exact": 1.1395953499352411
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": 9.379762453891715,
+        "T_criterion": 11.13889097718165,
+        "T_criterion_with_T_min": 11.13889097718165,
+        "criterion_over_exact": 1.1875451038272362,
+        "with_T_min_over_exact": 1.1875451038272362
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": 10.985270030733624,
+        "T_criterion": 14.033403545042225,
+        "T_criterion_with_T_min": 14.033403545042225,
+        "criterion_over_exact": 1.2774746097074356,
+        "with_T_min_over_exact": 1.2774746097074356
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": 14.216184416415842,
+        "T_criterion": 20.856346021336357,
+        "T_criterion_with_T_min": 20.856346021336357,
+        "criterion_over_exact": 1.4670846557992683,
+        "with_T_min_over_exact": 1.4670846557992683
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": 24.819996331531183,
+        "T_criterion": 53.76465360934432,
+        "T_criterion_with_T_min": 53.76465360934432,
+        "criterion_over_exact": 2.166182979690533,
+        "with_T_min_over_exact": 2.166182979690533
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.1,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.001,
+        "T_star": 6.231076739610109,
+        "T_criterion": 6.358974358974359,
+        "T_criterion_with_T_min": 6.358974358974359,
+        "criterion_over_exact": 1.020525765402827,
+        "with_T_min_over_exact": 1.020525765402827
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 6.264067179863577,
+        "T_criterion": 6.401474472148483,
+        "T_criterion_with_T_min": 6.401474472148483,
+        "criterion_over_exact": 1.0219357948022356,
+        "with_T_min_over_exact": 1.0219357948022356
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 6.306046363336095,
+        "T_criterion": 6.455793582521824,
+        "T_criterion_with_T_min": 6.455793582521824,
+        "criterion_over_exact": 1.0237466092949097,
+        "with_T_min_over_exact": 1.0237466092949097
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 6.359615864016579,
+        "T_criterion": 6.52550221646917,
+        "T_criterion_with_T_min": 6.52550221646917,
+        "criterion_over_exact": 1.0260843352805622,
+        "with_T_min_over_exact": 1.0260843352805622
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 6.428224827225789,
+        "T_criterion": 6.615430236224247,
+        "T_criterion_with_T_min": 6.615430236224247,
+        "criterion_over_exact": 1.0291224115568542,
+        "with_T_min_over_exact": 1.0291224115568542
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 6.516505958456663,
+        "T_criterion": 6.732229471523118,
+        "T_criterion_with_T_min": 6.732229471523118,
+        "criterion_over_exact": 1.0331041687741425,
+        "with_T_min_over_exact": 1.0331041687741425
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 6.630783476687831,
+        "T_criterion": 6.88526871128783,
+        "T_criterion_with_T_min": 6.88526871128783,
+        "criterion_over_exact": 1.0383793612767942,
+        "with_T_min_over_exact": 1.0383793612767942
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 6.779867681257776,
+        "T_criterion": 7.088118643659385,
+        "T_criterion_with_T_min": 7.088118643659385,
+        "criterion_over_exact": 1.045465631026065,
+        "with_T_min_over_exact": 1.045465631026065
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 6.976348768868665,
+        "T_criterion": 7.361141587022627,
+        "T_criterion_with_T_min": 7.361141587022627,
+        "criterion_over_exact": 1.0551567633589458,
+        "with_T_min_over_exact": 1.0551567633589458
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 7.238807367992491,
+        "T_criterion": 7.736287996992406,
+        "T_criterion_with_T_min": 7.736287996992406,
+        "criterion_over_exact": 1.0687241148589757,
+        "with_T_min_over_exact": 1.0687241148589757
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.01,
+        "T_star": 7.5958211935551,
+        "T_criterion": 8.266666666666666,
+        "T_criterion_with_T_min": 8.266666666666666,
+        "criterion_over_exact": 1.0883177020650203,
+        "with_T_min_over_exact": 1.0883177020650203
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": 8.148923554428835,
+        "T_criterion": 9.047546574145874,
+        "T_criterion_with_T_min": 9.047546574145874,
+        "criterion_over_exact": 1.110275058259523,
+        "with_T_min_over_exact": 1.110275058259523
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": 8.981148218120945,
+        "T_criterion": 10.26869698788702,
+        "T_criterion_with_T_min": 10.26869698788702,
+        "criterion_over_exact": 1.1433612650070994,
+        "with_T_min_over_exact": 1.1433612650070994
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": 10.28200725498155,
+        "T_criterion": 12.37069576991317,
+        "T_criterion_with_T_min": 12.37069576991317,
+        "criterion_over_exact": 1.2031401518336475,
+        "with_T_min_over_exact": 1.2031401518336475
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": 12.645784391144732,
+        "T_criterion": 16.6653947152419,
+        "T_criterion_with_T_min": 16.6653947152419,
+        "criterion_over_exact": 1.3178616841602897,
+        "with_T_min_over_exact": 1.3178616841602897
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": 18.354842037810297,
+        "T_criterion": 29.604080995362608,
+        "T_criterion_with_T_min": 29.604080995362608,
+        "criterion_over_exact": 1.6128758250481967,
+        "with_T_min_over_exact": 1.6128758250481967
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": null,
+        "T_criterion": 1310.2078502541149,
+        "T_criterion_with_T_min": 1310.2078502541149,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.2,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.001,
+        "T_star": 6.328955760301223,
+        "T_criterion": 6.458333333333333,
+        "T_criterion_with_T_min": 6.458333333333333,
+        "criterion_over_exact": 1.020442167386228,
+        "with_T_min_over_exact": 1.020442167386228
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 6.388672378729405,
+        "T_criterion": 6.5287693454702085,
+        "T_criterion_with_T_min": 6.5287693454702085,
+        "criterion_over_exact": 1.0219289640218907,
+        "with_T_min_over_exact": 1.0219289640218907
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 6.46514843605242,
+        "T_criterion": 6.619658038463235,
+        "T_criterion_with_T_min": 6.619658038463235,
+        "criterion_over_exact": 1.023898848408368,
+        "with_T_min_over_exact": 1.023898848408368
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 6.563539446575655,
+        "T_criterion": 6.73774255208554,
+        "T_criterion_with_T_min": 6.73774255208554,
+        "criterion_over_exact": 1.0265410312420336,
+        "with_T_min_over_exact": 1.0265410312420336
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 6.690875519105936,
+        "T_criterion": 6.892530114983976,
+        "T_criterion_with_T_min": 6.892530114983976,
+        "criterion_over_exact": 1.0301387457145497,
+        "with_T_min_over_exact": 1.0301387457145497
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 6.856933658921583,
+        "T_criterion": 7.097809816790404,
+        "T_criterion_with_T_min": 7.097809816790404,
+        "criterion_over_exact": 1.0351288447359288,
+        "with_T_min_over_exact": 1.0351288447359288
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 7.075649681101863,
+        "T_criterion": 7.3743055701282625,
+        "T_criterion_with_T_min": 7.3743055701282625,
+        "criterion_over_exact": 1.042208970552071,
+        "with_T_min_over_exact": 1.042208970552071
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 7.367512209856486,
+        "T_criterion": 7.7546032628799235,
+        "T_criterion_with_T_min": 7.7546032628799235,
+        "criterion_over_exact": 1.0525402662387957,
+        "with_T_min_over_exact": 1.0525402662387957
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 7.823683982742707,
+        "T_criterion": 8.293015653882566,
+        "T_criterion_with_T_min": 8.293015653882566,
+        "criterion_over_exact": 1.0599885772706439,
+        "with_T_min_over_exact": 1.0599885772706439
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 8.473256350913735,
+        "T_criterion": 9.08732870857744,
+        "T_criterion_with_T_min": 9.08732870857744,
+        "criterion_over_exact": 1.0724718257340915,
+        "with_T_min_over_exact": 1.0724718257340915
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.01,
+        "T_star": 9.426448888819682,
+        "T_criterion": 10.333333333333332,
+        "T_criterion_with_T_min": 10.333333333333332,
+        "criterion_over_exact": 1.0962063715838175,
+        "with_T_min_over_exact": 1.0962063715838175
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": 11.002422612068244,
+        "T_criterion": 12.489176836992266,
+        "T_criterion_with_T_min": 12.489176836992266,
+        "criterion_over_exact": 1.1351297143679286,
+        "with_T_min_over_exact": 1.1351297143679286
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": 13.98605298693114,
+        "T_criterion": 16.937913555343485,
+        "T_criterion_with_T_min": 16.937913555343485,
+        "criterion_over_exact": 1.211057442093965,
+        "with_T_min_over_exact": 1.211057442093965
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": 21.250966072729106,
+        "T_criterion": 30.7090206649506,
+        "T_criterion_with_T_min": 30.7090206649506,
+        "criterion_over_exact": 1.4450646883465126,
+        "with_T_min_over_exact": 1.4450646883465126
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.05,
+        "gamma": 0.5,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.001,
+        "T_star": 31.316887011917817,
+        "T_criterion": 34.44444444444444,
+        "T_criterion_with_T_min": 34.44444444444444,
+        "criterion_over_exact": 1.0998680817584587,
+        "with_T_min_over_exact": 1.0998680817584587
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 32.033565562994724,
+        "T_criterion": 35.46474713970261,
+        "T_criterion_with_T_min": 35.46474713970261,
+        "criterion_over_exact": 1.1071120718660055,
+        "with_T_min_over_exact": 1.1071120718660055
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 32.98265047044921,
+        "T_criterion": 36.83851044199209,
+        "T_criterion_with_T_min": 36.83851044199209,
+        "criterion_over_exact": 1.1169057039547972,
+        "with_T_min_over_exact": 1.1169057039547972
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 34.258572982470334,
+        "T_criterion": 38.727065420232414,
+        "T_criterion_with_T_min": 38.727065420232414,
+        "criterion_over_exact": 1.1304342839980097,
+        "with_T_min_over_exact": 1.1304342839980097
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 36.009162257353324,
+        "T_criterion": 41.39894476286569,
+        "T_criterion_with_T_min": 41.39894476286569,
+        "criterion_over_exact": 1.1496780865656415,
+        "with_T_min_over_exact": 1.1496780865656415
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 38.47970511877392,
+        "T_criterion": 45.336734162802195,
+        "T_criterion_with_T_min": 45.336734162802195,
+        "criterion_over_exact": 1.1781985860562842,
+        "with_T_min_over_exact": 1.1781985860562842
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 42.110396220502096,
+        "T_criterion": 51.50418560145903,
+        "T_criterion_with_T_min": 51.50418560145903,
+        "criterion_over_exact": 1.223075302634731,
+        "with_T_min_over_exact": 1.223075302634731
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 47.784684446497565,
+        "T_criterion": 62.147567363654616,
+        "T_criterion_with_T_min": 62.147567363654616,
+        "criterion_over_exact": 1.3005750290815157,
+        "with_T_min_over_exact": 1.3005750290815157
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 57.61722991194965,
+        "T_criterion": 84.00112977817057,
+        "T_criterion_with_T_min": 84.00112977817057,
+        "criterion_over_exact": 1.4579168402670635,
+        "with_T_min_over_exact": 1.4579168402670635
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 78.72861266526765,
+        "T_criterion": 150.72559890971004,
+        "T_criterion_with_T_min": 150.72559890971004,
+        "criterion_over_exact": 1.9144958079034586,
+        "with_T_min_over_exact": 1.9144958079034586
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.01,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.0,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.001,
+        "T_star": 31.522530431566775,
+        "T_criterion": 34.64705882352941,
+        "T_criterion_with_T_min": 34.64705882352941,
+        "criterion_over_exact": 1.09912048142029,
+        "with_T_min_over_exact": 1.09912048142029
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 32.3030615806388,
+        "T_criterion": 35.73563093597915,
+        "T_criterion_with_T_min": 35.73563093597915,
+        "criterion_over_exact": 1.1062614249974903,
+        "with_T_min_over_exact": 1.1062614249974903
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 33.339974835970025,
+        "T_criterion": 37.20733114043365,
+        "T_criterion_with_T_min": 37.20733114043365,
+        "criterion_over_exact": 1.1159975771874666,
+        "with_T_min_over_exact": 1.1159975771874666
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 34.73980170566785,
+        "T_criterion": 39.24187791232289,
+        "T_criterion_with_T_min": 39.24187791232289,
+        "criterion_over_exact": 1.129594182626567,
+        "with_T_min_over_exact": 1.129594182626567
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 36.67120007504238,
+        "T_criterion": 42.142989966263265,
+        "T_criterion_with_T_min": 42.142989966263265,
+        "criterion_over_exact": 1.1492121850395856,
+        "with_T_min_over_exact": 1.1492121850395856
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 39.41811054374667,
+        "T_criterion": 46.46779776846838,
+        "T_criterion_with_T_min": 46.46779776846838,
+        "criterion_over_exact": 1.178843864596145,
+        "with_T_min_over_exact": 1.178843864596145
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 43.500213584353226,
+        "T_criterion": 53.36180944683702,
+        "T_criterion_with_T_min": 53.36180944683702,
+        "criterion_over_exact": 1.226702240055919,
+        "with_T_min_over_exact": 1.226702240055919
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 49.99117002644445,
+        "T_criterion": 65.61756306090128,
+        "T_criterion_with_T_min": 65.61756306090128,
+        "criterion_over_exact": 1.3125830626926862,
+        "with_T_min_over_exact": 1.3125830626926862
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 61.59340363192508,
+        "T_criterion": 92.30740620566229,
+        "T_criterion_with_T_min": 92.30740620566229,
+        "criterion_over_exact": 1.4986573360563165,
+        "with_T_min_over_exact": 1.4986573360563165
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 88.62154567073918,
+        "T_criterion": 189.18009921606233,
+        "T_criterion_with_T_min": 189.18009921606233,
+        "criterion_over_exact": 2.1346964531507298,
+        "with_T_min_over_exact": 2.1346964531507298
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.01,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.05,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.001,
+        "T_star": 31.753361315788222,
+        "T_criterion": 34.875,
+        "T_criterion_with_T_min": 34.875,
+        "criterion_over_exact": 1.0983089208467405,
+        "with_T_min_over_exact": 1.0983089208467405
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 32.606424764436376,
+        "T_criterion": 36.04150778046753,
+        "T_criterion_with_T_min": 36.04150778046753,
+        "criterion_over_exact": 1.1053498824494792,
+        "with_T_min_over_exact": 1.1053498824494792
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 33.74369736368333,
+        "T_criterion": 37.62589093340405,
+        "T_criterion_with_T_min": 37.62589093340405,
+        "criterion_over_exact": 1.1150494425041557,
+        "with_T_min_over_exact": 1.1150494425041557
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 35.28619405571747,
+        "T_criterion": 39.830185303899846,
+        "T_criterion_with_T_min": 39.830185303899846,
+        "criterion_over_exact": 1.1287753289858162,
+        "with_T_min_over_exact": 1.1287753289858162
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 37.42789017915109,
+        "T_criterion": 43.001713372430146,
+        "T_criterion_with_T_min": 43.001713372430146,
+        "criterion_over_exact": 1.1489216508491282,
+        "with_T_min_over_exact": 1.1489216508491282
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 40.500654337226166,
+        "T_criterion": 47.792612213901094,
+        "T_criterion_with_T_min": 47.792612213901094,
+        "criterion_over_exact": 1.1800454337344501,
+        "with_T_min_over_exact": 1.1800454337344501
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 45.12549819516007,
+        "T_criterion": 55.58955689956493,
+        "T_criterion_with_T_min": 55.58955689956493,
+        "criterion_over_exact": 1.2318879374838057,
+        "with_T_min_over_exact": 1.2318879374838057
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 52.62941196439782,
+        "T_criterion": 69.95764015719813,
+        "T_criterion_with_T_min": 69.95764015719813,
+        "criterion_over_exact": 1.3292498917624678,
+        "with_T_min_over_exact": 1.3292498917624678
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 66.56648706331814,
+        "T_criterion": 103.7010281737499,
+        "T_criterion_with_T_min": 103.7010281737499,
+        "criterion_over_exact": 1.5578564041558831,
+        "with_T_min_over_exact": 1.5578564041558831
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 103.24463048305546,
+        "T_criterion": 264.0251151970761,
+        "T_criterion_with_T_min": 264.0251151970761,
+        "criterion_over_exact": 2.5572769640587554,
+        "with_T_min_over_exact": 2.5572769640587554
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.01,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.1,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.001,
+        "T_star": 32.31162619627465,
+        "T_criterion": 35.42857142857142,
+        "T_criterion_with_T_min": 35.42857142857142,
+        "criterion_over_exact": 1.0964651303330606,
+        "with_T_min_over_exact": 1.0964651303330606
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 33.34384697927003,
+        "T_criterion": 36.78938672981014,
+        "T_criterion_with_T_min": 36.78938672981014,
+        "criterion_over_exact": 1.1033336001296494,
+        "with_T_min_over_exact": 1.1033336001296494
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 34.73163769996332,
+        "T_criterion": 38.658748395047155,
+        "T_criterion_with_T_min": 38.658748395047155,
+        "criterion_over_exact": 1.1130701272715389,
+        "with_T_min_over_exact": 1.1130701272715389
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 36.63517468788955,
+        "T_criterion": 41.30072169817268,
+        "T_criterion_with_T_min": 41.30072169817268,
+        "criterion_over_exact": 1.1273515699059957,
+        "with_T_min_over_exact": 1.1273515699059957
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 39.31879080539822,
+        "T_criterion": 45.188569242421075,
+        "T_criterion_with_T_min": 45.188569242421075,
+        "criterion_over_exact": 1.1492868503020435,
+        "with_T_min_over_exact": 1.1492868503020435
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 43.25249381772617,
+        "T_criterion": 51.26379369855107,
+        "T_criterion_with_T_min": 51.26379369855107,
+        "criterion_over_exact": 1.185221687206892,
+        "with_T_min_over_exact": 1.185221687206892
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 49.36533854202288,
+        "T_criterion": 61.707993233308514,
+        "T_criterion_with_T_min": 61.707993233308514,
+        "criterion_over_exact": 1.2500267405393926,
+        "with_T_min_over_exact": 1.2500267405393926
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": 59.827281577386806,
+        "T_criterion": 82.99511530596865,
+        "T_criterion_with_T_min": 82.99511530596865,
+        "criterion_over_exact": 1.3872453021054312,
+        "with_T_min_over_exact": 1.3872453021054312
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": 81.65189420934149,
+        "T_criterion": 146.70853296607226,
+        "T_criterion_with_T_min": 146.70853296607226,
+        "criterion_over_exact": 1.7967560261362299,
+        "with_T_min_over_exact": 1.7967560261362299
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": 257.5045259589666,
+        "T_criterion": 4372.536378783364,
+        "T_criterion_with_T_min": 4372.536378783364,
+        "criterion_over_exact": 16.980425343980666,
+        "with_T_min_over_exact": 16.980425343980666
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.01,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.2,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.001,
+        "T_star": 35.58790292281352,
+        "T_criterion": 38.75,
+        "T_criterion_with_T_min": 38.75,
+        "criterion_over_exact": 1.0888531443969807,
+        "with_T_min_over_exact": 1.0888531443969807
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.0012589254117941675,
+        "T_star": 37.77636287151363,
+        "T_criterion": 41.43194591432507,
+        "T_criterion_with_T_min": 41.43194591432507,
+        "criterion_over_exact": 1.0967690578165226,
+        "with_T_min_over_exact": 1.0967690578165226
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.001584893192461114,
+        "T_star": 40.8627179274845,
+        "T_criterion": 45.38657463299121,
+        "T_criterion_with_T_min": 45.38657463299121,
+        "criterion_over_exact": 1.1107086590161428,
+        "with_T_min_over_exact": 1.1107086590161428
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.001995262314968879,
+        "T_star": 45.3813753153036,
+        "T_criterion": 51.585201853783325,
+        "T_criterion_with_T_min": 51.585201853783325,
+        "criterion_over_exact": 1.1367042425527296,
+        "with_T_min_over_exact": 1.1367042425527296
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.0025118864315095794,
+        "T_star": 52.37330020497492,
+        "T_criterion": 62.296191766696985,
+        "T_criterion_with_T_min": 62.296191766696985,
+        "criterion_over_exact": 1.1894646990525048,
+        "with_T_min_over_exact": 1.1894646990525048
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.0031622776601683794,
+        "T_star": 64.22323127719406,
+        "T_criterion": 84.34353582173992,
+        "T_criterion_with_T_min": 84.34353582173992,
+        "criterion_over_exact": 1.3132870169316857,
+        "with_T_min_over_exact": 1.3132870169316857
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.003981071705534973,
+        "T_star": 88.91377657428734,
+        "T_criterion": 152.1206161826927,
+        "T_criterion_with_T_min": 152.1206161826927,
+        "criterion_over_exact": 1.7108779094046929,
+        "with_T_min_over_exact": 1.7108779094046929
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.005011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.00630957344480193,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.007943282347242814,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.01,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.012589254117941675,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.01584893192461114,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.0199526231496888,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.025118864315095808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.03162277660168379,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.039810717055349734,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.05011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.06309573444801933,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.07943282347242818,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.1,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.12589254117941676,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.15848931924611143,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.19952623149688808,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.25118864315095824,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.31622776601683794,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.3981071705534973,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.5011872336272725,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.6309573444801936,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 0.7943282347242822,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      },
+      {
+        "level": 0.01,
+        "gamma": 0.5,
+        "Pe_prime": 1.0,
+        "T_star": null,
+        "T_criterion": null,
+        "T_criterion_with_T_min": null,
+        "criterion_over_exact": null,
+        "with_T_min_over_exact": null
+      }
+    ]
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t14a_background",
+      "description": "Series 14a: column problem with a background concentration c_b in the lower layer, the aquitard and the lateral inflow; exact solution, relations (a)-(d) and the criterion",
+      "definitions": {
+        "gamma": "c_b / c1",
+        "Delta": "c1 - c_b",
+        "eps": "(dm2_model - dm2_M0) / dm2_M0, dm2 = n2 b2 (c2 - c_b)",
+        "undefined": "dm2_M0 < 0.01 n2 b2 Delta"
+      },
+      "undefined_fraction": 0.01,
+      "grid": {
+        "gamma": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.5
+        ],
+        "Pe_prime": {
+          "min": 0.001,
+          "max": 1.0,
+          "points": 31
+        },
+        "T": {
+          "min": 0.01,
+          "max": 1000.0,
+          "points": 81
+        },
+        "T_extra": [
+          3,
+          4,
+          5,
+          6,
+          6.2,
+          8,
+          9,
+          10,
+          12,
+          18,
+          31,
+          32,
+          35,
+          48
+        ],
+        "R": [
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.12,
+          0.15,
+          0.2,
+          0.233,
+          0.3,
+          0.45,
+          0.7,
+          1.0,
+          2.0,
+          5.0,
+          10.0
+        ],
+        "Phi": [
+          0.0,
+          0.001,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0,
+          100.0
+        ],
+        "signs": [
+          1.0,
+          -1.0
+        ]
+      },
+      "criterion": {
+        "formula": "Pe' c1/(c1 - c_b) + A/T < e, T >= T_min",
+        "A": 0.31,
+        "T_min": 5.0
+      },
+      "error_levels": [
+        0.05,
+        0.01
+      ],
+      "early_band_T": [
+        3.0,
+        5.0
+      ],
+      "boundary_check": {
+        "note": "dense check on the limit of the criterion itself, Pe' = (1 - gamma)(e - A/T); the grid nodes need not come close to it",
+        "T": {
+          "min": 5.0,
+          "max": 1000.0,
+          "points": 80
+        },
+        "R": {
+          "min": 0.001,
+          "max": 10.0,
+          "points": 81
+        },
+        "Phi": {
+          "min": 0.001,
+          "max": 100.0,
+          "points": 51,
+          "with_zero": true
+        }
+      },
+      "finite_volume_check": {
+        "seed": 141,
+        "points": 200,
+        "T_range": [
+          1.0,
+          100.0
+        ],
+        "T_nodes": 41,
+        "T_first": 0.001,
+        "Pe_prime": [
+          0.001,
+          1.0
+        ],
+        "R": [
+          0.001,
+          10.0
+        ],
+        "Phi": [
+          0.001,
+          100.0
+        ],
+        "gamma": [
+          0.0,
+          0.5
+        ],
+        "substeps": 40,
+        "sublayers": 100,
+        "refined_substeps": 80,
+        "refined_sublayers": 200
+      },
+      "first_order_accuracy": 0.1
+    },
+    "git_commit": "e1e6f14cf8ffb19d7eee9e9330ad8dad848c4be9",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-19T17:57:24.893303+00:00",
+    "wall_time_s": 443.8444589999999
+  }
+}

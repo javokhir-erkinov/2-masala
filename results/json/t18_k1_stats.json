@@ -1,0 +1,245 @@
+{
+  "description": "Series 18: Fig. 4 (ratio of error to estimate), Fig. 3 (signed error), salt balance of the aquitard in the base scenario, statistics of the ln K1 fields; written before the runs",
+  "statistics": "mean and standard deviation (divisor N) of ln K1 over the cells, each cell with weight 1, as in t9_window.py",
+  "target": {
+    "mean": 2.302585092994046,
+    "std": 1.0
+  },
+  "cells": {
+    "grid": 8649,
+    "central": 2025
+  },
+  "rows": [
+    {
+      "seed": 12345,
+      "mean_grid": 2.35224672673109,
+      "std_grid": 1.0402143652992046,
+      "mean_central": 2.5136970437048682,
+      "std_central": 1.090122025000895
+    },
+    {
+      "seed": 20261,
+      "mean_grid": 2.399628819061864,
+      "std_grid": 1.0267766072806277,
+      "mean_central": 2.456133858632419,
+      "std_central": 1.1205379347191136
+    },
+    {
+      "seed": 31337,
+      "mean_grid": 2.306266558263479,
+      "std_grid": 0.9851112811302061,
+      "mean_central": 2.3459937173625516,
+      "std_central": 0.9465906724893646
+    },
+    {
+      "seed": 40961,
+      "mean_grid": 2.354234501626099,
+      "std_grid": 1.0532814750739552,
+      "mean_central": 2.32433896713601,
+      "std_central": 0.9718537409713164
+    },
+    {
+      "seed": 52711,
+      "mean_grid": 2.3060112024523867,
+      "std_grid": 1.0344598310040372,
+      "mean_central": 2.286661800475123,
+      "std_central": 1.0246605851992667
+    },
+    {
+      "seed": 60013,
+      "mean_grid": 2.2613286839804205,
+      "std_grid": 1.0065736234936082,
+      "mean_central": 2.232714448448996,
+      "std_central": 0.9981633277028641
+    },
+    {
+      "seed": 71719,
+      "mean_grid": 2.312786505065231,
+      "std_grid": 0.9403921955123176,
+      "mean_central": 2.3248782091161133,
+      "std_central": 0.8422477156217943
+    },
+    {
+      "seed": 80021,
+      "mean_grid": 2.3487357464525274,
+      "std_grid": 1.0108661255977631,
+      "mean_central": 2.670159844006709,
+      "std_central": 0.8947355096971874
+    },
+    {
+      "seed": 91193,
+      "mean_grid": 2.289013103178161,
+      "std_grid": 0.9997983170804584,
+      "mean_central": 2.272485144602546,
+      "std_central": 0.9418589168343896
+    },
+    {
+      "seed": 104729,
+      "mean_grid": 2.280427423997165,
+      "std_grid": 1.0187856217610747,
+      "mean_central": 2.206965955855191,
+      "std_central": 1.0061996690770982
+    }
+  ],
+  "spread": {
+    "mean_grid": {
+      "min": 2.2613286839804205,
+      "max": 2.399628819061864,
+      "mean": 2.321067927080842
+    },
+    "std_grid": {
+      "min": 0.9403921955123176,
+      "max": 1.0532814750739552,
+      "mean": 1.0116259443233253
+    },
+    "mean_central": {
+      "min": 2.206965955855191,
+      "max": 2.670159844006709,
+      "mean": 2.3634028989340528
+    },
+    "std_central": {
+      "min": 0.8422477156217943,
+      "max": 1.1205379347191136,
+      "mean": 0.9836970097313291
+    }
+  },
+  "comparison": {
+    "K1_ln_mean": {
+      "new": 2.35224672673109,
+      "stored": 2.35224672673109,
+      "difference": 0.0
+    },
+    "K1_ln_std": {
+      "new": 1.0402143652992046,
+      "stored": 1.0402143652992046,
+      "difference": 0.0
+    }
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t18_figures_balance",
+      "description": "Series 18: Fig. 4 (ratio of error to estimate), Fig. 3 (signed error), salt balance of the aquitard in the base scenario, statistics of the ln K1 fields; written before the runs",
+      "figure_dir": "results/figures",
+      "applicability": {
+        "source_config": "t14d_applicability.json",
+        "compare_with": [
+          "t14d_applicability.json",
+          "t14d_applicability.npz"
+        ],
+        "output": "t18_applicability",
+        "why_run_again": "t14d_applicability.npz holds met, undefined and the largest |eps| of a cell, not the estimate at the nodes, so |eps|/estimate cannot be formed from it",
+        "added": {
+          "max_ratio": "largest |eps|/estimate of a cell over the nodes where the criterion is met and eps is defined, for each model",
+          "ratio_at": "P, tau, R, Phi, R1, Phi1, |eps| and estimate of that node",
+          "mean_ratio": "mean of |eps|/estimate over the same nodes, for each model",
+          "above_estimate": "number of these nodes with |eps| >= estimate, for each model",
+          "met_share": "nodes where the criterion is met (eps defined or not) over all nodes of the cell"
+        }
+      },
+      "fig04": {
+        "output": "fig03_growth",
+        "width_mm": 170.0,
+        "height_mm": 82.0,
+        "curves": "t14c_growth.npz",
+        "beyond": "t17_growth_sign.json",
+        "beyond_key": "signed_error",
+        "beyond_tau": [
+          60.0,
+          100.0,
+          200.0
+        ],
+        "undefined_below_u2": 0.01,
+        "levels_percent": [
+          -5.0,
+          5.0
+        ],
+        "x_axis_a": {
+          "quantity": "tau",
+          "scale": "log",
+          "limits": [
+            4.5,
+            1000.0
+          ]
+        },
+        "x_axis_b": {
+          "quantity": "u2 of M0",
+          "scale": "log",
+          "limits": [
+            0.7,
+            0.007
+          ],
+          "note": "time runs from left to right"
+        },
+        "y_axis": {
+          "quantity": "signed eps of M2, per cent",
+          "scale": "linear",
+          "limits": [
+            -16.0,
+            6.0
+          ]
+        },
+        "expected_percent": {
+          "tau_5": -3.0674,
+          "tau_38.13": -5.2132
+        }
+      },
+      "aquitard_balance": {
+        "source_config": "t5_reduced_models.json",
+        "model": "M0",
+        "central_half_width_m": 1012.5,
+        "output": "t18_aquitard_balance",
+        "compare_c2_well": {
+          "file": "t14a_base_models.json",
+          "key": "well/M0/c2_end_g_per_l",
+          "tolerance": 1e-12
+        },
+        "compare_masses": {
+          "file": "t14c_base_masses.json",
+          "region": "whole",
+          "model": "M0"
+        },
+        "quantities": {
+          "top_in_kg": "(i) time integral of the sum over cells of max(J+, 0) A",
+          "top_out_kg": "(ii) time integral of the sum over cells of max(-J+, 0) A",
+          "bottom_in_kg": "(iii) time integral of the sum over cells of max(-J-, 0) A, from the lower aquifer into the aquitard",
+          "bottom_out_kg": "(iv) time integral of the sum over cells of max(J-, 0) A, from the aquitard into the lower aquifer",
+          "mass_change_kg": "(v) salt mass of the aquitard (sum over sublayers) minus its initial value",
+          "residual_kg": "(vi) (i) - (ii) + (iii) - (iv) - (v)",
+          "relative_residual": "|residual| / ((i) + (ii) + (iii) + (iv))"
+        },
+        "bottom_parts": "bottom_in and bottom_out are also split by the sign of q_L; the advective share of bottom_in is the time integral of max(-q_L, 0) c2 A with c2 at the end of the step",
+        "why_run_again": "t14a_runs stored J- only as a net sum and as the positive part where q_L > 0"
+      },
+      "k1_stats": {
+        "seeds_config": "t0_5a_crossing_v10.json",
+        "field_config": "t9_window_v10.json",
+        "output": "t18_k1_stats",
+        "central_half_width_m": 1012.5,
+        "compare": {
+          "file": "t9_window_v10.json",
+          "run": "d_heterogeneous_K1_and_window",
+          "keys": [
+            "K1_ln_mean",
+            "K1_ln_std"
+          ],
+          "seed": 12345
+        },
+        "statistics": "mean and standard deviation (divisor N) of ln K1 over the cells, each cell with weight 1, as in t9_window.py"
+      },
+      "test": {
+        "output_days": [
+          10.0,
+          30.0
+        ],
+        "t_min_report_days": 7300.0,
+        "max_relative_residual": 1e-12
+      }
+    },
+    "git_commit": "3b6cfcbb079bc69bddc91313fded6ae46d4e5280-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-20T05:31:47.094796+00:00",
+    "wall_time_s": 0.9001799000034225
+  }
+}

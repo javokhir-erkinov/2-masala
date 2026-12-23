@@ -1,0 +1,104 @@
+{
+ "name": "t19_audit_v08",
+ "description": "Series 19: values from an earlier check, recomputed here; written before the runs. The quoted values are expected values only; times in units of t_d, values dimensionless unless a unit is named",
+ "criterion_config": "t14d_confirm.json",
+ "share_f": 0.7,
+ "models": ["M1", "M2"],
+ "undefined_fraction": 0.01,
+ "growth_cases": {
+  "output": "t19_growth_cases",
+  "method": "exact two-reservoir solution through t14c_criteria.direct_errors with the threshold switched off; defined = u2 of M0 >= undefined_fraction; rates as in t17_growth_sign (scanned_rate for M0 and M1, quadratic_rate for M2); steady error from aquisalt.column_two_reservoir.steady_error_two_reservoir (Eq. 25)",
+  "rate_scan": {"points": 20001},
+  "brent_xtol": 1e-16,
+  "cases": {
+   "a": {"R": 1.0, "Phi": 1.0, "R1": 0.01, "Phi1": 0.1, "u_s": 0.0, "gamma": 0.1, "P": [-0.01, 0.0, 0.01], "tau": [5.0, 20.0, 38.13, 60.0, 100.0],
+         "audit_M2_percent": {"-0.01": [-2.17, -2.65, 0.61, 44.9, 3275.0], "0.0": [-3.07, -4.11, -5.21, -6.52, -8.88], "0.01": [-3.95, -5.55, -10.95, -57.2, -3242.0]}},
+   "b": {"R": 1.0, "Phi": 1.0, "R1": 0.01, "Phi1": 0.1, "u_s": 0.3, "gamma": 0.0, "P": [0.0], "tau": [5.0, 20.0, 50.0, 100.0],
+         "audit_M2_percent": {"0.0": [-1.71, -0.98, -0.08, 0.0]}},
+   "c": {"R": 0.05, "Phi": 0.0, "R1": 0.0, "Phi1": 1.0, "u_s": 0.3, "gamma": 0.0, "P": [0.0], "tau": [5.0, 50.0, 100.0],
+         "audit_M2_percent": {"0.0": [3.35, 0.41, 0.06]},
+         "alternative": {"R": 0.025, "Phi": 0.025, "reason": "the check gives R + Phi = 0.05 only"}}
+  },
+  "audit_digits": "the digits of the quoted value; equal if the computed percentage rounded to them is the quoted one"
+ },
+ "limit_background": {
+  "output": "t19_limit_background",
+  "source": "t14d_excess.json, search_both_models, f = 0.7, both models and both levels",
+  "formulas": "experiments.t17_overshoot_limit.limit_error and maximum (called, not written again); g = gamma/(1 - gamma)",
+  "maximum_grid": "the maximum block of overshoot_limit in t17_audit_checks.json",
+  "tau_for_storage_term": 5000.0,
+  "levels": [0.05, 0.01],
+  "u_s_ratio": 0.7,
+  "audit_percent": {"0.05": 5.018, "0.01": 1.0043},
+  "audit_Pe_prime": {"plain": 0.00995, "with_storage_term": 0.00989}
+ },
+ "gamma_high": {
+  "output": "t19_gamma_high",
+  "status": "search after the results (post hoc), outside the tested range gamma <= 0.5",
+  "search_settings_from": "t14d_excess.json, block search; only the seed is replaced",
+  "seed": 1901,
+  "gamma": [0.5, 0.95],
+  "other_ranges": "the random block of t14d_confirm.json",
+  "f": 0.7,
+  "audit_M2_percent": {"0.05": 4.994, "0.01": 0.995}
+ },
+ "ulb_check": {
+  "output": "t19_ulb_check",
+  "existing_check": "experiments/t14c_factorial.py, u_lb against u1 of M0 at the node time (u_lb_against_u1_of_M0)",
+  "points": 250000,
+  "batch": 50000,
+  "seed": 1904,
+  "domain": {"u_lb_min": 0.7, "u_s": [0.7, 1.0], "T": [5.0, 5000.0]},
+  "draw": {
+   "Pe_prime": [0.0005, 0.045], "P_zero_share": 0.1,
+   "T": [5.0, 5000.0], "T_late": [1000.0, 5000.0], "T_late_share": 0.25,
+   "R": [0.001, 10.0],
+   "Phi": [0.0001, 100.0], "Phi_zero_share": 0.25,
+   "R1": [0.0001, 0.77], "R1_zero_share": 0.1,
+   "Phi1": [1e-06, 100.0], "Phi1_zero_share": 0.15,
+   "gamma": [0.0, 0.5], "u_s": [0.7, 1.0],
+   "rule": "log-uniform except gamma and u_s (uniform); direction with probability 1/2; T from T_late for the share T_late_share; points with u_lb(T) < u_lb_min are drawn again until the count is reached"
+  },
+  "times": {"fractions_of_T": {"min": 0.0001, "max": 1.0, "points": 41}, "note": "u1 of M0 at these times t in (0, T]; u1(0) = 1"},
+  "tests": {
+   "at_T": "u1(T) - u_lb(T), as in t14c_factorial",
+   "minimum_over_time": "min over t of u1(t) - u_lb(T)",
+   "pointwise": "min over t of u1(t) - u_lb(t)"
+  },
+  "tolerance": 1e-09,
+  "audit": {"violations": 0, "smallest_margin": 3e-07}
+ },
+ "base_checks": {
+  "output": "t19_base_checks",
+  "years": 20.0,
+  "day_per_year": 365.0,
+  "masses": {"file": "t14c_base_masses.json", "region": "whole", "model": "M0", "time_day": 7300.0, "key": "gross_upper_kg"},
+  "semi_infinite": "M = 2 n' (c1 - c_b) sqrt(D t / pi) A; n' = nprime, D = Dprime_star (no leakage), c1 - c_b = initial c1 minus initial cprime, A = length_x_m * length_y_m of the base config",
+  "audit_kg": 2.18e9,
+  "peclet": {
+   "heads": "t10_mf6_maps.npz, keys aquisalt|Na10|7300.0|h_m and aquisalt|Na10|7300.0|H_m (run of t10_mf6.json on base_wide10.json; the water problem is the one of t5_reduced_models.json)",
+   "velocity": "Darcy flux from the head gradient between neighbouring cell centres, K1 for the upper and T2/b2 for the lower aquifer, pore velocity v = q/n; |v| at a cell from the mean of its two faces in x and in y",
+   "D_xx": "alpha_L |v| + D* (diagonal tensor, the larger of the two directions taken as the flow direction)",
+   "central_half_width_m": 1012.5,
+   "audit": {"grid_peclet": 4.5, "numerical_dispersivity_m": 22.0}
+  },
+  "arrival_files": ["t16_gci_v10.json", "t16_window_check_v10.json", "t16_window_gci.json"],
+  "covariance": {"script": "experiments/t9_window.py", "function": "lognormal_field", "config": "t9_window_v10.json"},
+  "storage": {"file": "t17_storage_table.json", "key": "supremum_below_level", "audit": {"tau": 6.108, "R": 0.205, "Phi": 0.0}},
+  "first_violation": {"file": "t17_first_violation.json", "level_5": 0.05, "audit_excess_pp": 0.003},
+  "fig3_grid": {"file": "t18_applicability.json", "npz": "t18_applicability.npz", "factorial": "factorial block of t14d_confirm.json", "audit": {"M1": 4, "M2": 2}, "relative_tolerance": 1e-09}
+ },
+ "fig03": {
+  "output": "fig04_applicability",
+  "source": "t18_applicability",
+  "width_mm": 170.0,
+  "height_mm": 82.0,
+  "panels": {"a": "max_ratio, gamma 0.1", "b": "max_ratio, gamma 0.5"},
+  "ratio_class_limits": [0.85, 0.95, 0.99, 1.0],
+  "x_axis": {"limits": [0.5, 1.325]},
+  "edge_of_domain_u_s": 1.0,
+  "removed": "panels c, d (share of nodes meeting the criterion), after an earlier check"
+ },
+ "fig04": {"figure": "results/figures/fig03_growth_en.png", "rule": "redraw with four Okabe-Ito colours only if the figure does not already have four distinguishable series"},
+ "figure_dir": "results/figures"
+}

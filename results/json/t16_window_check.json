@@ -1,0 +1,112 @@
+{
+  "description": "T16: K' window area and well-cell K1 per level (geometry only)",
+  "window": {
+    "centre_offset_from_well_m": [
+      300.0,
+      0.0
+    ],
+    "size_m": [
+      200.0,
+      200.0
+    ],
+    "Kprime_factor": 100.0,
+    "cell_rule": "cells whose centres lie inside the square"
+  },
+  "nominal_area_m2": 40000.0,
+  "levels": {
+    "L1": {
+      "window_cells": 9,
+      "window_area_m2": 22500.0,
+      "window_area_over_nominal": 0.5625,
+      "well_cell_K1_m_per_day": 102.13552831545555,
+      "well_cell_size_m": 50.0
+    },
+    "L2": {
+      "window_cells": 64,
+      "window_area_m2": 40000.0,
+      "window_area_over_nominal": 1.0,
+      "well_cell_K1_m_per_day": 102.13552831545755,
+      "well_cell_size_m": 25.0
+    },
+    "L3": {
+      "window_cells": 225,
+      "window_area_m2": 35156.25,
+      "window_area_over_nominal": 0.87890625,
+      "well_cell_K1_m_per_day": 102.13552831545555,
+      "well_cell_size_m": 12.5
+    }
+  },
+  "t9_own_grid": {
+    "window_cells": 20,
+    "window_area_m2": 40500.0,
+    "window_area_over_nominal": 1.0125,
+    "well_cell_size_m": 45.0
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t16_gci",
+      "description": "T16: Roache grid convergence index. Three systematically refined discretizations, ratio about 2: central cell size 50, 25, 12.5 m together with M = 10, 20, 40 aquitard sublayers and maximum time step tau = 10, 5, 2.5 days; base scenario (T9 settings, homogeneous case a), 20 years. Second case: T9 (d) heterogeneous K1(x, y) and the K' window, two discretizations only (difference, no order).",
+      "scenario_config": "t9_window.json",
+      "output_days": [
+        365.0,
+        1825.0,
+        7300.0
+      ],
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2,
+      "central_width_m": 2025.0,
+      "max_growth_ratio": 1.2,
+      "levels": [
+        {
+          "label": "L1",
+          "central_spacing_m": 50.0,
+          "M": 10,
+          "max_step_day": 10.0
+        },
+        {
+          "label": "L2",
+          "central_spacing_m": 25.0,
+          "M": 20,
+          "max_step_day": 5.0
+        },
+        {
+          "label": "L3",
+          "central_spacing_m": 12.5,
+          "M": 40,
+          "max_step_day": 2.5
+        }
+      ],
+      "levels_note": "the grid generator makes the central cell count odd (well at a cell centre): 41 x 50 m, 81 x 25 m, 163 x 12.5 m; the actual cell ratios r21, r32 are used in the GCI formulas (Celik et al. 2008 procedure for non-constant r)",
+      "M_rule": "peclet_only",
+      "M_rule_note": "M = M_min of the level unless ceil(max Pe'/4) is larger (recorded per run)",
+      "finest_limit_hours": 8.0,
+      "finest_fallback": {
+        "rule": "if the L3 run is estimated above finest_limit_hours, L3 keeps the L2 cell widths outside the central uniform region and only the central region is refined (163 cells over the L2 central width)",
+        "estimate": "wall time of the first trial_days of the L3 run scaled by the number of steps"
+      },
+      "trial_days": 30.0,
+      "metrics": [
+        "cum_J_minus_net_kg",
+        "lower_mass_kg",
+        "c2_well_g_per_l"
+      ],
+      "metrics_note": "at 20 years: cumulative net salt flux into the lower layer J- (kg), salt mass of the lower layer (kg), c2 of the well cell (g/l, a cell mean, its size changes with the grid: see T17)",
+      "Fs": 1.25,
+      "heterogeneous_case": {
+        "label": "d_heterogeneous_K1_and_window",
+        "levels": [
+          "L1",
+          "L2"
+        ]
+      },
+      "central_half_width_m": 1012.5,
+      "parallel_processes": 4
+    },
+    "git_commit": "11422b74d5f5a2b4da2ea0bce8aef640c641e8e8-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-18T01:17:31.194175+00:00",
+    "wall_time_s": 2.326827400000184
+  }
+}

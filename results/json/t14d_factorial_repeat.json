@@ -1,0 +1,308 @@
+{
+  "blocks_repeated": 3,
+  "blocks": 204,
+  "nodes_repeated": 5544000,
+  "rows": [
+    {
+      "P": -0.007,
+      "R1": 0.06,
+      "bitwise": {
+        "met": true,
+        "undefined": true,
+        "violations": true,
+        "max_abs_eps": true,
+        "nodes": true,
+        "smallest": true
+      }
+    },
+    {
+      "P": -0.015,
+      "R1": 0.035,
+      "bitwise": {
+        "met": true,
+        "undefined": true,
+        "violations": true,
+        "max_abs_eps": true,
+        "nodes": true,
+        "smallest": true
+      }
+    },
+    {
+      "P": 0.004,
+      "R1": 0.015,
+      "bitwise": {
+        "met": true,
+        "undefined": true,
+        "violations": true,
+        "max_abs_eps": true,
+        "nodes": true,
+        "smallest": true
+      }
+    }
+  ],
+  "metadata": {
+    "configuration": {
+      "name": "t14d_confirm",
+      "description": "Series 14d: test of the criterion Df written down before the results; the grid of series 14c is not evidence here",
+      "criterion": {
+        "source_config": "t14c_criterion.json",
+        "source_config_sha256": "f3da72459e54a7dda30d9b23812888d09cb575b020be643a86e496862c80b10c",
+        "function": "experiments.t14c_criteria.estimates, keys D0.5, D0.7, D0.8; called, not written again",
+        "function_sha256": {
+          "experiments.t14c_criteria.estimates": "29c641a364530886fe72f93dbd2248602663f8b1174f225e76954333f0ffa6ee",
+          "experiments.t14c_criteria.lower_share": "777a4130ae45cf3adb184104bba90fa0c93cb54c1ff7974d7af06ae6950b1396",
+          "experiments.t14c_criteria.excess_share": "3b04e3bd08cc97df7cc524bcc3831620b7f1844f3aacc80046a8e009b15482af",
+          "experiments.t14b_two_reservoir.advective_supremum": "0f3b4976b69719d54c53eef2fe70de06cbff372e9d693fab404610f22b0e6a36",
+          "experiments.t14b_two_reservoir.upper_term": "3795b39c0ce5d9852679025f28416a1c979932c4a60f1af37858eb8a03653bf8",
+          "aquisalt.column_two_reservoir.source_factor": "51b6e05df7b813e5ec5ad25e5fde9928f2f792ba1d1158b483f857cd468b0250",
+          "aquisalt.column_two_reservoir.steady_supremum": "1d009efec17f321533ca843fdade079d4d53699f77cb8f9b8f85c2abf72fb975",
+          "aquisalt.column_two_reservoir._bernoulli": "f18f56d0ea745a9bfff1473611e8f37d94ec6e5c73919e2a9c0e7b260a84a53e"
+        },
+        "hash_rule": "sha256 of the UTF-8 source text with \\n line ends; checked at the start of every script",
+        "shares_f": [
+          0.5,
+          0.7,
+          0.8
+        ],
+        "domain": {
+          "u_s_above": 0.0,
+          "u_s_up_to": 1.0,
+          "u_s_rounding": 1e-12,
+          "u_lb": "u_lb(T) >= f",
+          "T_min": 5.0,
+          "meaning": "the entering water is saltier than the background and not saltier than the initial state of the upper aquifer; u_s_rounding only absorbs the rounding of u_s = (sigma - gamma)/(1 - gamma)"
+        }
+      },
+      "undefined_fraction": 0.01,
+      "models": [
+        "M1",
+        "M2"
+      ],
+      "levels": [
+        0.05,
+        0.01
+      ],
+      "definitions": {
+        "margin": "e - |eps|, smallest over the nodes where the criterion is met and eps is defined",
+        "violation": "criterion met, eps defined and |eps| >= e",
+        "undefined": "u2 of M0 < 0.01, as in series 14c"
+      },
+      "selection_rule": "the smallest f without a violation for M1 and M2 at e = 0.05 and e = 0.01 on the product grid (factorial), at the random and edge points (random) and on the dense grids (dense) inside the domain; if none passes, none is selected; the formula and the domain are not changed",
+      "factorial": {
+        "Pe_prime": [
+          0.0,
+          0.0005,
+          0.002,
+          0.004,
+          0.007,
+          0.015,
+          0.025,
+          0.035,
+          0.045
+        ],
+        "signs": [
+          1.0,
+          -1.0
+        ],
+        "T": {
+          "min": 5.5,
+          "max": 5000.0,
+          "points": 24
+        },
+        "R": {
+          "min": 0.0015,
+          "max": 8.0,
+          "points": 19
+        },
+        "R_times_T_extra": [
+          0.6,
+          1.2,
+          2.4
+        ],
+        "Phi": [
+          0.0,
+          0.0003,
+          0.003,
+          0.03,
+          0.3,
+          3.0,
+          30.0
+        ],
+        "R1": [
+          0.0,
+          0.0005,
+          0.002,
+          0.005,
+          0.015,
+          0.025,
+          0.035,
+          0.06,
+          0.15,
+          0.3,
+          0.5,
+          0.77
+        ],
+        "Phi1": [
+          0.0,
+          3e-06,
+          3e-05,
+          0.0002,
+          0.0005,
+          0.003,
+          0.03,
+          0.3,
+          3.0,
+          30.0
+        ],
+        "gamma": [
+          0.0,
+          0.05,
+          0.2,
+          0.4,
+          0.5
+        ],
+        "u_s": [
+          0.02,
+          0.05,
+          0.15,
+          0.25,
+          0.4,
+          0.55,
+          0.7,
+          0.85,
+          0.95,
+          1.0
+        ],
+        "overlap_relative_tolerance": 1e-09,
+        "reduction_if_longer_than_hours": 8.0,
+        "reduced": {
+          "T_points": 18,
+          "R_points": 15
+        },
+        "linearity_check": {
+          "seed": 1441,
+          "points": 2000
+        },
+        "repeat_share": 0.01,
+        "repeat_seed": 1442,
+        "smallest_margins_kept": 200
+      },
+      "random": {
+        "seed": 1443,
+        "points": 20000,
+        "edge_seeds": {
+          "P": 1444,
+          "Phi1": 1445,
+          "Phi": 1446
+        },
+        "edge_points": 5000,
+        "distribution": "log-uniform, gamma and u_s uniform, direction with probability 1/2; on an edge the named parameter is zero and the others are drawn as before",
+        "Pe_prime": [
+          0.0005,
+          0.045
+        ],
+        "T": [
+          5.0,
+          5000.0
+        ],
+        "R": [
+          0.001,
+          10.0
+        ],
+        "Phi": [
+          0.0001,
+          100.0
+        ],
+        "R1": [
+          0.0001,
+          0.77
+        ],
+        "Phi1": [
+          1e-06,
+          100.0
+        ],
+        "gamma": [
+          0.0,
+          0.5
+        ],
+        "u_s": [
+          0.0,
+          1.0
+        ]
+      },
+      "dense": {
+        "rule": "for every f, model and level: the 200 nodes of the product grid and the 200 random or edge points with the smallest margin; one parameter at a time is moved over its whole dense axis, u_s at fixed gamma, gamma at fixed u_s; every f, model and level is counted on every dense grid; if a group has violations, up to 500 violating nodes drawn at random are added and the last passed and first violated values are reported",
+        "points_per_source": 200,
+        "violating_nodes": 500,
+        "seed": 1447,
+        "axes": {
+          "u_s": {
+            "start": 0.005,
+            "stop": 1.0,
+            "step": 0.005
+          },
+          "gamma": {
+            "start": 0.0,
+            "stop": 0.5,
+            "step": 0.01
+          },
+          "P": {
+            "start": -0.045,
+            "stop": 0.045,
+            "step": 0.00025
+          },
+          "Phi1": {
+            "min": 1e-06,
+            "max": 100.0,
+            "points": 97,
+            "with_zero": true
+          },
+          "Phi": {
+            "min": 0.0001,
+            "max": 100.0,
+            "points": 73,
+            "with_zero": true
+          },
+          "R1": {
+            "log": {
+              "min": 0.0001,
+              "max": 0.77,
+              "points": 91
+            },
+            "linear": {
+              "start": 0.01,
+              "stop": 0.1,
+              "step": 0.002
+            },
+            "with_zero": true
+          },
+          "R": {
+            "min": 0.001,
+            "max": 10.0,
+            "points": 81
+          },
+          "T": {
+            "min": 5.0,
+            "max": 5000.0,
+            "points": 100
+          }
+        }
+      },
+      "beyond_the_domain": {
+        "u_s": {
+          "start": 0.9,
+          "stop": 1.3,
+          "step": 0.005
+        },
+        "nodes": "every node of the product grid (its u_s replaced by this axis) and every random and edge point",
+        "use": "limitation only; the domain is not widened and these counts do not enter the selection rule"
+      }
+    },
+    "git_commit": "c10ea7227e7a9117f09c32e64c742f5bb5bcb03b",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-19T23:16:47.120530+00:00",
+    "wall_time_s": 19.477710999999545
+  }
+}

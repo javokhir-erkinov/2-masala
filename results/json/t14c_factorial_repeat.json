@@ -1,0 +1,516 @@
+{
+  "blocks_repeated": 2,
+  "blocks": 180,
+  "nodes_repeated": 1814400,
+  "rows": [
+    {
+      "P": 0.01,
+      "R1": 0.003,
+      "bitwise": {
+        "met": true,
+        "undefined": true,
+        "violations": true,
+        "max_abs_eps": true,
+        "nodes": true,
+        "u_lb_check": true
+      }
+    },
+    {
+      "P": 0.0,
+      "R1": 0.77,
+      "bitwise": {
+        "met": true,
+        "undefined": true,
+        "violations": true,
+        "max_abs_eps": true,
+        "nodes": true,
+        "u_lb_check": true
+      }
+    }
+  ],
+  "metadata": {
+    "configuration": {
+      "name": "t14c_criterion",
+      "description": "Series 14c: steady error of the two-reservoir column, tables of the earlier check, narrowed criterion on the full product grid, brackets",
+      "definitions": {
+        "gamma": "c_b/c1(0)",
+        "sigma": "c_s/c1(0)",
+        "u_s": "(sigma - gamma)/(1 - gamma)",
+        "g": "gamma/(1 - gamma)",
+        "R1": "n' b'/(n1 b1)",
+        "Phi1": "q_1h t_d/(n1 b1)",
+        "R": "n' b'/(n2 b2)",
+        "Phi": "q_h t_d/(n2 b2)",
+        "eps": "(dm2_model - dm2_M0)/dm2_M0, dm2 = n2 b2 (c2 - c_b)",
+        "undefined": "dm2_M0 < 0.01 n2 b2 (c1(0) - c_b), i.e. u2 of M0 < 0.01; such a node is never a violation and is counted separately",
+        "violation": "criterion met, eps defined and |eps| >= e"
+      },
+      "undefined_fraction": 0.01,
+      "models": [
+        "M1",
+        "M2"
+      ],
+      "levels": [
+        0.05,
+        0.01
+      ],
+      "criterion": {
+        "A_storage": 0.31,
+        "T_min": 5.0,
+        "shares_f": [
+          0.5,
+          0.7,
+          0.8,
+          0.9
+        ],
+        "C0": "A(Pe', gamma) + 0.31/T + R1 (1 + Pe' T/(1 - gamma)) min(1, 1/(Phi1 T)) < e, A = exp(Pe') (1 + Pe' gamma/(1 - gamma)) - 1",
+        "Caud": "C0 with gamma replaced by c_b/min(c1(0), c_s) = gamma/min(1, sigma) in A and in E_up",
+        "Cf": "u_lb(T) >= f and A_2(Pe', gamma, u_s, R1, Phi1) + 0.31/T + R1 min(1, 1/(Phi1 T))/u_lb(T) < e",
+        "u_lb": "min(1, u_s) - R1 [(1 + Pe') min(T, 1/Phi1) + 1/3], min = T for Phi1 = 0",
+        "A_2": "supremum of |eps_inf| over R > 0 and Phi >= 0 (closed form if proved, checked on the grid of steady.supremum_grid)"
+      },
+      "edge_cases": {
+        "P = 0": "A_2 = 0",
+        "R1 = 0 and Phi1 = 0": "the source stays at c1(0): A_2 of u_s = 1; u_lb is used as written",
+        "Phi1 = 0, R1 > 0, upward": "the steady source excess is zero, A_2 is infinite: Cf not met",
+        "Phi1 = 0, R1 > 0, downward": "e_1 = 0: A_2 = 0",
+        "u_s <= 0": "Cf not met (u_lb < f)",
+        "Caud, gamma/min(1, sigma) >= 1": "Caud not met; sigma = 0 with gamma = 0 gives 0, sigma = 0 with gamma > 0 not met"
+      },
+      "selection_rule": "the smallest f for which Cf has no violation for M1 and M2 at e = 0.05 and e = 0.01 on the product grid, at the random points and on every bracket grid; if no f passes, none is selected and the formula is not changed",
+      "diagnostic_variant": {
+        "name": "Df",
+        "definition": "Cf with A_2 replaced by max(A_2, A_q), A_q = A of C0 with g/u_lb in place of g",
+        "formula": "A_q = expm1(Pe') (1 + x) + x, x = Pe' g/u_lb",
+        "status": "additional check; written down before the results; not part of the selection rule; reported separately"
+      },
+      "steady": {
+        "check": {
+          "seed": 1431,
+          "points": 1000,
+          "T": 5000.0,
+          "decay_min": 30.0,
+          "decay_rule": "points with (slowest rate of the M2 system) T >= decay_min are compared at T; the rate is that of the closed M2 solution and does not use the result of the comparison",
+          "T_late": 100000000.0,
+          "Pe_prime": [
+            0.0001,
+            0.1
+          ],
+          "R": [
+            0.001,
+            10.0
+          ],
+          "Phi": [
+            0.001,
+            100.0
+          ],
+          "R1": [
+            0.001,
+            1.0
+          ],
+          "Phi1": [
+            0.001,
+            100.0
+          ],
+          "gamma": [
+            0.0,
+            0.5
+          ],
+          "u_s": [
+            0.05,
+            1.5
+          ],
+          "zero_share_of_Phi": 0.2,
+          "limit": 1e-08
+        },
+        "supremum_grid": {
+          "R": {
+            "min": 0.001,
+            "max": 10.0,
+            "points": 201
+          },
+          "Phi": {
+            "min": 0.0001,
+            "max": 100.0,
+            "points": 161,
+            "with_zero": true
+          },
+          "Pe_prime": [
+            0.001,
+            0.005,
+            0.01,
+            0.02,
+            0.04,
+            0.1
+          ],
+          "gamma": [
+            0.0,
+            0.1,
+            0.5
+          ],
+          "u_s": [
+            0.1111111111111111,
+            0.5,
+            1.0,
+            1.5
+          ],
+          "R1": [
+            0.001,
+            0.01,
+            0.045,
+            0.2,
+            0.77
+          ],
+          "Phi1": [
+            0.0,
+            0.001,
+            0.01,
+            0.1,
+            1.0,
+            100.0
+          ]
+        }
+      },
+      "audit": {
+        "source": "an earlier check; numbers as quoted in it",
+        "level": 0.05,
+        "Pe_prime": [
+          0.001,
+          0.005,
+          0.01,
+          0.02
+        ],
+        "signs": [
+          1.0,
+          -1.0
+        ],
+        "R": {
+          "min": 0.001,
+          "max": 10.0,
+          "points": 33
+        },
+        "Phi": [
+          0.0,
+          0.001,
+          0.01,
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "R1": [
+          0.001,
+          0.003,
+          0.01,
+          0.02,
+          0.03,
+          0.04,
+          0.045
+        ],
+        "Phi1": [
+          0.001,
+          0.01,
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "T": {
+          "min": 5.0,
+          "max": 1000.0,
+          "points": 25
+        },
+        "table_i": [
+          [
+            0.1,
+            0.2
+          ],
+          [
+            0.3,
+            0.5
+          ],
+          [
+            0.5,
+            0.75
+          ],
+          [
+            0.5,
+            0.6
+          ],
+          [
+            0.5,
+            1.0
+          ]
+        ],
+        "table_ii_u_s": [
+          0.0,
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.5,
+          1.0
+        ],
+        "table_iii": [
+          [
+            0.03,
+            0.0
+          ],
+          [
+            0.045,
+            0.0
+          ],
+          [
+            0.03,
+            1e-05
+          ],
+          [
+            0.03,
+            0.0001
+          ],
+          [
+            0.03,
+            0.0003
+          ]
+        ],
+        "quoted": {
+          "i": {
+            "0.1,0.2": {
+              "share": 0.003,
+              "max": 0.0652
+            },
+            "0.3,0.5": {
+              "share": 0.04
+            },
+            "0.5,0.6": {
+              "share": 0.345,
+              "max": 0.1267
+            }
+          },
+          "ii_violations_at": [
+            0.0,
+            0.05,
+            0.1,
+            0.2
+          ],
+          "iii": {
+            "0.045,0": 0.118,
+            "0.03,1e-05": 0.108,
+            "0.03,0.0001": 0.069,
+            "0.03,0.0003": "no violation"
+          }
+        }
+      },
+      "factorial": {
+        "Pe_prime": [
+          0.0,
+          0.001,
+          0.003,
+          0.005,
+          0.01,
+          0.02,
+          0.03,
+          0.04
+        ],
+        "signs": [
+          1.0,
+          -1.0
+        ],
+        "T": {
+          "min": 5.0,
+          "max": 1000.0,
+          "points": 20
+        },
+        "R": {
+          "min": 0.001,
+          "max": 10.0,
+          "points": 17
+        },
+        "R_times_T_extra": 1.2,
+        "Phi": [
+          0.0,
+          0.001,
+          0.01,
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "R1": [
+          0.0,
+          0.001,
+          0.003,
+          0.01,
+          0.02,
+          0.03,
+          0.04,
+          0.045,
+          0.05,
+          0.1,
+          0.2,
+          0.77
+        ],
+        "Phi1": [
+          0.0,
+          1e-05,
+          0.0001,
+          0.0003,
+          0.001,
+          0.01,
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "gamma": [
+          0.0,
+          0.1,
+          0.3,
+          0.5
+        ],
+        "sigma": [
+          0.0,
+          0.2,
+          0.3,
+          0.5,
+          0.6,
+          0.75,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "reduction_if_longer_than_hours": 8.0,
+        "reduced": {
+          "R_points": 13,
+          "T_points": 16
+        },
+        "linearity_check": {
+          "seed": 1432,
+          "points": 2000,
+          "note": "u2 = a + u_s b + g c from three solutions against a direct solution"
+        },
+        "repeat_share": 0.01,
+        "repeat_seed": 1433,
+        "article_values": {
+          "gamma": 0.1,
+          "sigma": 0.2,
+          "R1": 0.77
+        }
+      },
+      "random": {
+        "seed": 1434,
+        "points": 5000,
+        "distribution": "log-uniform, gamma and sigma uniform, direction with probability 1/2",
+        "Pe_prime": [
+          0.001,
+          0.04
+        ],
+        "T": [
+          5.0,
+          1000.0
+        ],
+        "R": [
+          0.001,
+          10.0
+        ],
+        "Phi": [
+          0.001,
+          100.0
+        ],
+        "R1": [
+          0.001,
+          0.77
+        ],
+        "Phi1": [
+          1e-05,
+          100.0
+        ],
+        "gamma": [
+          0.0,
+          0.5
+        ],
+        "sigma": [
+          0.0,
+          2.0
+        ]
+      },
+      "bracket": {
+        "seed": 1435,
+        "combinations": {
+          "largest_error": 500,
+          "random": 500,
+          "at_smallest_violated_value": 500,
+          "at_largest_violated_value": 500
+        },
+        "rule": "for every criterion, model and level with violations: the violating nodes of the product grid give the values of the other parameters; one parameter is moved over its dense axis; u_s is moved at fixed gamma (sigma follows), gamma at fixed u_s; a value passes if no combination violates; every criterion is evaluated on every dense grid",
+        "axes": {
+          "u_s": {
+            "start": 0.0,
+            "stop": 1.5,
+            "step": 0.01
+          },
+          "gamma": {
+            "start": 0.0,
+            "stop": 0.5,
+            "step": 0.02
+          },
+          "Pe_prime": {
+            "start": 0.0,
+            "stop": 0.04,
+            "step": 0.0005
+          },
+          "Phi1": {
+            "min": 1e-06,
+            "max": 100.0,
+            "points": 81,
+            "with_zero": true
+          },
+          "R1": {
+            "log": {
+              "min": 0.0001,
+              "max": 1.0,
+              "points": 61
+            },
+            "linear": {
+              "start": 0.02,
+              "stop": 0.06,
+              "step": 0.001
+            },
+            "with_zero": true
+          },
+          "T": {
+            "min": 5.0,
+            "max": 10000.0,
+            "points": 100
+          }
+        },
+        "unbounded_growth": {
+          "note": "M2 and M1 as the source excess falls: error against u2 of M0 down to the undefined limit",
+          "u_s": [
+            0.0,
+            0.05,
+            0.1,
+            0.3
+          ],
+          "Pe_prime": 0.0,
+          "gamma": 0.0,
+          "R1": 0.01,
+          "Phi1": 0.1,
+          "R": 1.0,
+          "Phi": 1.0,
+          "T": {
+            "min": 5.0,
+            "max": 1000.0,
+            "points": 400
+          }
+        }
+      }
+    },
+    "git_commit": "af60da54244fc9aae782cad80fb89e4dcbc0fec3",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-19T21:30:09.163277+00:00",
+    "wall_time_s": 26.216444000001502
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "description": "errors around the first violation for u_s > 1",
+  "hashes": {
+    "checked": 9,
+    "identical": true
+  },
+  "points": {
+    "rounded_point": {
+      "gamma": 0.5,
+      "P": -0.004,
+      "T": 7.4,
+      "R": 0.176,
+      "Phi": 0.0,
+      "R1": 0.0,
+      "Phi1": 0.3
+    },
+    "grid_node": {
+      "P": -0.004,
+      "T": 7.396015116664281,
+      "R": 0.17645993215304287,
+      "Phi": 0.0,
+      "R1": 0.0,
+      "Phi1": 0.3,
+      "gamma": 0.5,
+      "u_s": 1.2,
+      "abs_eps": 0.0500276321436679
+    }
+  },
+  "sweep": {
+    "rounded_point": [
+      {
+        "u_s": 1.19,
+        "u2_M0": 0.7861032366099093,
+        "estimate": 0.04991593461194313,
+        "M1": 0.006550599794471257,
+        "M2": 0.049921897067367826,
+        "violated": {
+          "M1": false,
+          "M2": false
+        }
+      },
+      {
+        "u_s": 1.195,
+        "u2_M0": 0.7884373106117557,
+        "estimate": 0.04991593461194313,
+        "M1": 0.006539383888046535,
+        "M2": 0.049961628929043655,
+        "violated": {
+          "M1": false,
+          "M2": false
+        }
+      },
+      {
+        "u_s": 1.2,
+        "u2_M0": 0.7907713846136009,
+        "estimate": 0.04991593461194313,
+        "M1": 0.006528234192303861,
+        "M2": 0.050001126242260385,
+        "violated": {
+          "M1": false,
+          "M2": true
+        }
+      },
+      {
+        "u_s": 1.25,
+        "u2_M0": 0.8141121246320568,
+        "estimate": 0.04991593461194313,
+        "M1": 0.006420253536322473,
+        "M2": 0.050383643029154435,
+        "violated": {
+          "M1": false,
+          "M2": true
+        }
+      },
+      {
+        "u_s": 1.3,
+        "u2_M0": 0.8374528646505128,
+        "estimate": 0.04991593461194313,
+        "M1": 0.006318291961593836,
+        "M2": 0.05074483748197456,
+        "violated": {
+          "M1": false,
+          "M2": true
+        }
+      }
+    ],
+    "grid_node": [
+      {
+        "u_s": 1.19,
+        "u2_M0": 0.7868742753806361,
+        "estimate": 0.04993850545573787,
+        "M1": 0.006551980797760315,
+        "M2": 0.049948197748554746,
+        "violated": {
+          "M1": false,
+          "M2": false
+        }
+      },
+      {
+        "u_s": 1.195,
+        "u2_M0": 0.7892105433896924,
+        "estimate": 0.04993850545573787,
+        "M1": 0.006540764552869449,
+        "M2": 0.04998803251932227,
+        "violated": {
+          "M1": false,
+          "M2": false
+        }
+      },
+      {
+        "u_s": 1.2,
+        "u2_M0": 0.7915468113987483,
+        "estimate": 0.04993850545573787,
+        "M1": 0.006529614517972071,
+        "M2": 0.050027632143667455,
+        "violated": {
+          "M1": false,
+          "M2": true
+        }
+      },
+      {
+        "u_s": 1.25,
+        "u2_M0": 0.814909491489309,
+        "estimate": 0.04993850545573787,
+        "M1": 0.006421630438846915,
+        "M2": 0.05041114026786553,
+        "violated": {
+          "M1": false,
+          "M2": true
+        }
+      },
+      {
+        "u_s": 1.3,
+        "u2_M0": 0.8382721715798699,
+        "estimate": 0.04993850545573787,
+        "M1": 0.006319665401224084,
+        "M2": 0.050773271617498894,
+        "violated": {
+          "M1": false,
+          "M2": true
+        }
+      }
+    ]
+  },
+  "agreement_with_t14d_bracket": {
+    "first_violation": {
+      "u_s": 1.2,
+      "stored": 0.0500276321436679,
+      "computed": 0.050027632143667455,
+      "difference": -4.440892098500626e-16
+    },
+    "largest_up_to_1.3": {
+      "u_s": 1.3,
+      "stored": 0.050773271617498894,
+      "computed": 0.050773271617498894,
+      "difference": 0.0
+    }
+  },
+  "by_gamma_from_t14d_bracket": [
+    {
+      "model": "M1",
+      "level": 0.05,
+      "0": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.04613083110171812
+      },
+      "0.05": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.04882495056928016
+      },
+      "0.2": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.04574696680848733
+      },
+      "0.4": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.04438155139222655
+      },
+      "0.5": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.032073912070359034
+      }
+    },
+    {
+      "model": "M1",
+      "level": 0.01,
+      "0": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.007039959711029775
+      },
+      "0.05": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.007443291966817478
+      },
+      "0.2": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.00898494502650471
+      },
+      "0.4": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.00698483245320114
+      },
+      "0.5": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.008473243341130088
+      }
+    },
+    {
+      "model": "M2",
+      "level": 0.05,
+      "0": {
+        "first_violated_u_s": 1.295,
+        "max_abs_eps": 0.05005135582093745
+      },
+      "0.05": {
+        "first_violated_u_s": 1.3,
+        "max_abs_eps": 0.05003766108568097
+      },
+      "0.2": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.049290798793750756
+      },
+      "0.4": {
+        "first_violated_u_s": 1.295,
+        "max_abs_eps": 0.05006686176549113
+      },
+      "0.5": {
+        "first_violated_u_s": 1.2,
+        "max_abs_eps": 0.050773271617498894
+      }
+    },
+    {
+      "model": "M2",
+      "level": 0.01,
+      "0": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.00974222895965493
+      },
+      "0.05": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.00974222895965493
+      },
+      "0.2": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.00974222895965493
+      },
+      "0.4": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.009742228959655153
+      },
+      "0.5": {
+        "first_violated_u_s": null,
+        "max_abs_eps": 0.00974222895965493
+      }
+    }
+  ],
+  "audit": [
+    {
+      "item": "M2, u_s 1.195, rounded_point",
+      "computed_percent": 4.9961628929043655,
+      "audit_percent": 4.999,
+      "digits": 3,
+      "equal": false
+    },
+    {
+      "item": "M2, u_s 1.2, rounded_point",
+      "computed_percent": 5.0001126242260385,
+      "audit_percent": 5.003,
+      "digits": 3,
+      "equal": false
+    },
+    {
+      "item": "M2, u_s 1.3, rounded_point",
+      "computed_percent": 5.074483748197456,
+      "audit_percent": 5.077,
+      "digits": 3,
+      "equal": false
+    },
+    {
+      "item": "M2, u_s 1.195, grid_node",
+      "computed_percent": 4.998803251932227,
+      "audit_percent": 4.999,
+      "digits": 3,
+      "equal": true
+    },
+    {
+      "item": "M2, u_s 1.2, grid_node",
+      "computed_percent": 5.0027632143667455,
+      "audit_percent": 5.003,
+      "digits": 3,
+      "equal": true
+    },
+    {
+      "item": "M2, u_s 1.3, grid_node",
+      "computed_percent": 5.077327161749889,
+      "audit_percent": 5.077,
+      "digits": 3,
+      "equal": true
+    }
+  ],
+  "metadata": {
+    "configuration": {
+      "name": "t17_audit_checks",
+      "description": "Series 17: independent check of numbers from an earlier check; written before the runs. All times are in units of t_d, all values dimensionless",
+      "criterion_config": "t14d_confirm.json",
+      "share_f": 0.7,
+      "models": [
+        "M1",
+        "M2"
+      ],
+      "undefined_fraction": 0.01,
+      "audit_values": "only for the comparison; a check passes if the computed value rounded to the digits of the quoted value equals the quoted one",
+      "overshoot_limit": {
+        "case": "R1 = 0, Phi = 0, upward leakage, R -> 0 with x = R tau and y = Phi1 tau fixed",
+        "levels": [
+          0.05,
+          0.01
+        ],
+        "velocity": "Pe' = ln(1 + level), so that e^Pe' - 1 equals the level",
+        "u_s": [
+          0.5,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "u_s_table": {
+          "start": 0.5,
+          "stop": 1.0,
+          "step": 0.05
+        },
+        "maximum": {
+          "x": {
+            "min": 0.01,
+            "max": 1000.0,
+            "points": 301
+          },
+          "y": {
+            "min": 0.0001,
+            "max": 100.0,
+            "points": 301
+          },
+          "method": "largest node of the log grid, then Nelder-Mead in (ln x, ln y) from this node",
+          "xatol": 1e-09,
+          "fatol": 1e-15,
+          "maxiter": 2000
+        },
+        "division_branch": {
+          "series_below": 1e-06,
+          "note": "(1 - e^-d)/d is taken as 1 - d/2 + d^2/6 for |d| below this value, d = x - y or beta x - y"
+        },
+        "exact": {
+          "gamma": 0.0,
+          "u_s": 0.7,
+          "R1": 0.0,
+          "Phi": 0.0,
+          "R": 0.0015,
+          "Phi1": 0.00034,
+          "tau_of_x_y": 5000.0,
+          "level_fraction": 0.999999,
+          "points": [
+            {
+              "level": 0.05,
+              "Pe_prime": 0.04873,
+              "tau": 5000.0,
+              "fixed": "R, Phi1"
+            },
+            {
+              "level": 0.05,
+              "Pe_prime": 0.04873,
+              "tau": 1000000.0,
+              "fixed": "R, Phi1"
+            },
+            {
+              "level": 0.05,
+              "Pe_prime": 0.04873,
+              "tau": 1000000.0,
+              "fixed": "x, y"
+            },
+            {
+              "level": 0.05,
+              "Pe_prime": "from estimate",
+              "tau": 5000.0,
+              "fixed": "R, Phi1"
+            },
+            {
+              "level": 0.05,
+              "Pe_prime": "from estimate",
+              "tau": 1000000.0,
+              "fixed": "x, y"
+            },
+            {
+              "level": 0.01,
+              "Pe_prime": "from estimate",
+              "tau": 20000.0,
+              "fixed": "R, Phi1"
+            },
+            {
+              "level": 0.01,
+              "Pe_prime": "from estimate",
+              "tau": 1000000.0,
+              "fixed": "R, Phi1"
+            },
+            {
+              "level": 0.01,
+              "Pe_prime": "from estimate",
+              "tau": 20000.0,
+              "fixed": "x, y"
+            },
+            {
+              "level": 0.01,
+              "Pe_prime": "from estimate",
+              "tau": 1000000.0,
+              "fixed": "x, y"
+            }
+          ],
+          "note": "fixed = 'R, Phi1': the values of the task text at every tau; fixed = 'x, y': x = R tau_of_x_y, y = Phi1 tau_of_x_y, R = x/tau, Phi1 = y/tau. 'from estimate': Pe' at which the estimate of Eq. (29) equals level_fraction times the level"
+        },
+        "inversions": [
+          "saddle",
+          "talbot"
+        ],
+        "added_after_first_run": {
+          "reason": "in the first run the saddle contour was outside its range, (Pe' tau - 1)/sqrt(tau) > 8, at Pe' = 0.0487 and tau = 1e6, and x = 7.5, y = 1.7 of the task text are not exactly the place of the maximum; nothing above was changed",
+          "inversions": [
+            "dehoog"
+          ],
+          "points": [
+            {
+              "level": 0.05,
+              "Pe_prime": "from estimate",
+              "tau": 1000000.0,
+              "fixed": "x, y of the limit maximum"
+            },
+            {
+              "level": 0.01,
+              "Pe_prime": "from estimate",
+              "tau": 20000.0,
+              "fixed": "x, y of the limit maximum"
+            },
+            {
+              "level": 0.01,
+              "Pe_prime": "from estimate",
+              "tau": 1000000.0,
+              "fixed": "x, y of the limit maximum"
+            }
+          ]
+        },
+        "convergence": {
+          "R": [
+            0.015,
+            0.0015,
+            0.00015
+          ],
+          "levels": [
+            0.05,
+            0.01
+          ],
+          "x_y": "as in exact",
+          "Pe_prime": "ln(1 + level)"
+        },
+        "search_limits": {
+          "Pe_prime_max": 0.045,
+          "tau_max": 5000.0,
+          "u_s": 0.7,
+          "gamma": [
+            0.0,
+            0.5
+          ],
+          "Pe_prime": {
+            "start": 0.005,
+            "stop": 0.045,
+            "step": 0.0025
+          },
+          "level_fraction": 0.999999,
+          "note": "for gamma > 0 the balance of M2 has the additional term +R Pe' g, g = gamma/(1 - gamma): u2 of M2 gains Pe' g (1 - e^-x); gamma = 0 gives the two formulas of the task"
+        },
+        "audit": {
+          "maximum": {
+            "0.05": {
+              "0.7": 5.054,
+              "0.8": 5.029,
+              "0.9": 5.012,
+              "1.0": 5.0
+            },
+            "0.01": {
+              "0.7": 1.011,
+              "0.8": 1.006,
+              "0.9": 1.002,
+              "1.0": 1.0
+            }
+          },
+          "at_x_y": {
+            "0.7": [
+              7.3,
+              1.65
+            ],
+            "0.8": [
+              8.1,
+              1.5
+            ],
+            "0.9": [
+              9.3,
+              1.4
+            ]
+          },
+          "estimate_percent": 4.9999,
+          "M2_percent": {
+            "0.05": {
+              "5000": 5.046,
+              "1000000": 5.054
+            },
+            "0.01": {
+              "20000": 1.009,
+              "1000000": 1.011
+            }
+          }
+        }
+      },
+      "growth": {
+        "source_config": "t14c_criterion.json",
+        "source_keys": "bracket.unbounded_growth",
+        "u_s": 0.0,
+        "tau": [
+          5.0,
+          38.1,
+          60.0,
+          100.0,
+          200.0
+        ],
+        "tau_late": [
+          200.0,
+          500.0,
+          1000.0,
+          2000.0,
+          5000.0,
+          10000.0,
+          20000.0
+        ],
+        "late_method": "Talbot inversion of U2(s - rate) with rate = slowest rate of M0; it gives u2 e^(rate tau) and avoids the rounding of a small u2",
+        "rate_scan": {
+          "points": 20001,
+          "note": "sign changes of the determinant (B2) at s = -rate on (0, first pole pi^2 + P^2/4), then Brent"
+        },
+        "brent_xtol": 1e-16,
+        "combinations": [
+          {
+            "P": 0.0,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.01,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.0,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.0,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.0,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.0001,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.0,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.001,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.0,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.1,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.0,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.5,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.0,
+            "R": 0.02,
+            "Phi": 0.02,
+            "R1": 0.0,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.0,
+            "R": 0.02,
+            "Phi": 0.02,
+            "R1": 0.01,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.04,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.01,
+            "Phi1": 0.1
+          },
+          {
+            "P": -0.04,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.01,
+            "Phi1": 0.1
+          },
+          {
+            "P": 0.04,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.0,
+            "Phi1": 0.1
+          },
+          {
+            "P": -0.04,
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.0,
+            "Phi1": 0.1
+          }
+        ],
+        "audit": {
+          "error_percent": [
+            -3.07,
+            -5.21,
+            -6.52,
+            -8.88,
+            -14.5
+          ],
+          "rate": {
+            "M2": 0.104724,
+            "M0": 0.104087
+          },
+          "fig4_percent": {
+            "5": 3.067,
+            "38.1": 5.213
+          }
+        }
+      },
+      "storage_table": {
+        "case": "constant source (R1 = Phi1 = 0, gamma = 0, sigma = 1), P = 0",
+        "R_Phi": [
+          [
+            1.0,
+            3.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            10.0,
+            0.0
+          ],
+          [
+            0.24,
+            0.0
+          ]
+        ],
+        "tau": [
+          1.0,
+          2.0,
+          3.0,
+          5.0,
+          6.2
+        ],
+        "supremum": {
+          "R": {
+            "min": 0.0001,
+            "max": 10000.0,
+            "points": 241
+          },
+          "Phi": {
+            "min": 0.0001,
+            "max": 10000.0,
+            "points": 81,
+            "with_zero": true
+          },
+          "method": "largest node, then a bounded search over ln R at the Phi of this node",
+          "xatol": 1e-10
+        },
+        "level": 0.05,
+        "crossing_between": [
+          5.0,
+          8.0
+        ],
+        "audit": {
+          "digits": [
+            [
+              1,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "error_percent": [
+            [
+              8.2,
+              0.53,
+              0.03,
+              0.0,
+              0.0
+            ],
+            [
+              13.9,
+              3.8,
+              1.3,
+              0.19,
+              0.06
+            ],
+            [
+              19.6,
+              2.2,
+              0.28,
+              0.0,
+              0.0
+            ],
+            [
+              25.8,
+              13.8,
+              9.8,
+              6.2,
+              4.9
+            ]
+          ],
+          "crossing_tau": 6.2
+        }
+      },
+      "first_violation": {
+        "point": {
+          "gamma": 0.5,
+          "P": -0.004,
+          "T": 7.4,
+          "R": 0.176,
+          "Phi": 0.0,
+          "R1": 0.0,
+          "Phi1": 0.3
+        },
+        "u_s": [
+          1.19,
+          1.195,
+          1.2,
+          1.25,
+          1.3
+        ],
+        "level": 0.05,
+        "note": "computed at the rounded point of the task and at the node of t14d_bracket.json (near_u_s_1, first_violation)",
+        "audit": {
+          "M2_percent": {
+            "1.195": 4.999,
+            "1.2": 5.003,
+            "1.3": 5.077
+          }
+        }
+      },
+      "random_domain": {
+        "points": 200000,
+        "levels": [
+          0.05,
+          0.01
+        ],
+        "distribution": "log-uniform; gamma and u_s uniform; the direction alternates, so each has exactly half of the points",
+        "sets": {
+          "as_14d": {
+            "seed": 1701,
+            "Pe_prime": [
+              0.0005,
+              0.045
+            ],
+            "T": [
+              5.0,
+              5000.0
+            ],
+            "R": [
+              0.001,
+              10.0
+            ],
+            "Phi": [
+              0.0001,
+              100.0
+            ],
+            "R1": [
+              0.0001,
+              0.77
+            ],
+            "Phi1": [
+              1e-06,
+              100.0
+            ],
+            "gamma": [
+              0.0,
+              0.5
+            ],
+            "u_s": [
+              0.7,
+              1.0
+            ]
+          },
+          "wider": {
+            "seed": 1702,
+            "Pe_prime": [
+              0.0005,
+              0.06
+            ],
+            "T": [
+              5.0,
+              100000.0
+            ],
+            "R": [
+              1e-05,
+              10.0
+            ],
+            "Phi": [
+              0.0001,
+              100.0
+            ],
+            "R1": [
+              0.0001,
+              0.77
+            ],
+            "Phi1": [
+              1e-07,
+              100.0
+            ],
+            "gamma": [
+              0.0,
+              0.5
+            ],
+            "u_s": [
+              0.7,
+              1.0
+            ]
+          }
+        },
+        "audit": {
+          "as_14d": {
+            "0.05": {
+              "met": 400983,
+              "violations": 0,
+              "max_percent": 4.989
+            },
+            "0.01": {
+              "met": 168597,
+              "violations": 0,
+              "max_percent": 0.991
+            }
+          },
+          "wider": {
+            "0.05": {
+              "violations": 0
+            },
+            "0.01": {
+              "violations": 0
+            }
+          },
+          "table_3": {
+            "factorial": {
+              "0.05": [
+                33947452,
+                6120316
+              ],
+              "0.01": [
+                13034714,
+                2457756
+              ]
+            },
+            "random": {
+              "0.05": [
+                2299,
+                432
+              ],
+              "0.01": [
+                941,
+                176
+              ]
+            },
+            "P = 0": {
+              "0.05": [
+                704,
+                123
+              ],
+              "0.01": [
+                507,
+                90
+              ]
+            },
+            "Phi1 = 0": {
+              "0.05": [
+                145,
+                22
+              ],
+              "0.01": [
+                29,
+                3
+              ]
+            },
+            "Phi = 0": {
+              "0.05": [
+                559,
+                1
+              ],
+              "0.01": [
+                215,
+                0
+              ]
+            },
+            "dense": {
+              "0.05": [
+                2705779,
+                49893
+              ],
+              "0.01": [
+                995885,
+                25986
+              ]
+            }
+          }
+        }
+      },
+      "tests": {
+        "u_s_1_rounding": 1e-12,
+        "limit_formula": {
+          "R": 0.00015,
+          "max_relative_difference": 0.001
+        },
+        "first_violation": {
+          "above": 1.2,
+          "below": 1.195
+        }
+      }
+    },
+    "git_commit": "93747c785543c387edef493e31773c7910732d01-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-20T05:10:57.811619+00:00",
+    "wall_time_s": 0.17882729999837466
+  }
+}

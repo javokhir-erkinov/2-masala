@@ -1,0 +1,22 @@
+{
+  "name": "t0_5_water_diagnostics",
+  "description": "Cause checks (water only): upper-layer head and evaporation in the central 2025 m x 2025 m for the old and wide domains (t0_4a_domain) and for the T7 evaporation variants E0 = 0, 3, 6 mm/day (wide domain)",
+  "central_half_width_m": 1012.5,
+  "time": {
+    "output_days": [365.0, 1825.0, 7300.0],
+    "max_step_day": 5.0,
+    "step_schedule": {"type": "geometric", "first_step_day": 0.1, "growth_ratio": 1.2},
+    "max_picard_iterations": 100
+  },
+  "cases": [
+    {"label": "base_2025m", "base_config": "base.json", "overrides": []},
+    {"label": "wide_E0_3", "base_config": "base_wide.json", "overrides": []},
+    {"label": "wide_E0_0", "base_config": "base_wide.json", "overrides": [{"path": ["forcing", "evaporation", "E0_m_per_day"], "value": 0.0}]},
+    {"label": "wide_E0_6", "base_config": "base_wide.json", "overrides": [{"path": ["forcing", "evaporation", "E0_m_per_day"], "value": 0.006}]}
+  ],
+  "parallel_processes": 4,
+  "notes": [
+    "evaporation from aquisalt.evaporation.evaporation_rate with the head of the output time",
+    "net = evaporation - recharge; positive net means the central area loses water to the atmosphere and is fed laterally or from below"
+  ]
+}

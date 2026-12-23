@@ -1,0 +1,50 @@
+{
+  "name": "t18_2d_check",
+  "description": "The T18 rule (Pe' < 0.02 and t/t_d > 6 -> diffusive exchange gives < 5 % error in the lower-layer salt) checked in the coupled 2D model (base_wide10, salt of T5); only the aquitard thickness b', K' and alpha'_z change",
+  "base_salt_config": "t5_reduced_models.json",
+  "aquitard_variants": {
+    "bprime_m": [0.2, 0.5],
+    "fK": [0.001, 0.01, 0.1],
+    "fK_note": "K' = fK * K'(base_wide10); every (b', fK) runs with the base alpha'_z",
+    "alpha_zero_variant": {"bprime_m": 0.2, "fK": 0.01, "alphaprime_z_m": 0.0}
+  },
+  "precheck": {
+    "description": "water-only runs (the water solution does not depend on salt): Pe' and t/t_d of every column at every output time",
+    "min_share_in_rule_region": 0.2,
+    "fK_step_down_factor": 0.1,
+    "decision_time_day": 7300.0
+  },
+  "rule": {
+    "Pe_max": 0.02,
+    "t_over_td_min": 6.0,
+    "error_limit": 0.05,
+    "near_Pe": [0.02, 0.05],
+    "near_t_over_td": [3.0, 6.0],
+    "class_definitions": {
+      "A": "Pe' < 0.02 and t/t_d > 6",
+      "B": "not A and (0.02 <= Pe' < 0.05 or 3 < t/t_d <= 6)",
+      "C": "neither A nor B"
+    }
+  },
+  "models": ["M0", "M1", "M2"],
+  "output_days": [365.0, 730.0, 1825.0, 3650.0, 7300.0],
+  "undefined_fraction": 0.01,
+  "undefined_definition": "eps undefined where m2_M0 < 0.01 n2 b2 c1 A (T6/T18, t6_eps_check.json); c1 = initial upper-layer concentration",
+  "discretisation_check": {
+    "bprime_m": 0.2,
+    "fK": "the b' = 0.2 variant with the most class-A columns at 20 years",
+    "step_factor": 0.5,
+    "M_factor": 2,
+    "sensitive_above_percentage_points": 0.5
+  },
+  "repeat_check": "the variant with the shortest wall time is computed again without the cache; results must be bitwise equal",
+  "balance_limit": 1e-10,
+  "parallel_processes": 7,
+  "notes": [
+    "water and salt as T5 (t5_reduced_models.json, base_wide10): c1 = 5, c2 = c' = 0.5 g/l, 20 years, geometric steps 0.1 day x 1.2 up to 5 days, the same well and evaporation",
+    "output times 1, 2, 5, 10, 20 years; t_min_report_days = 10 as T5 (M rule)",
+    "M2 = M3_equal (EUREKA form), exponential aquitard scheme, M from the automatic rule",
+    "Pe'_ij = |q_L| b' / (n' D'_z), n' D'_z = alpha'_z |q_L| + n' D'*; t_d,ij = b'^2 / D'_z (same q_L, same time); variant t_d = b'^2 / D'*",
+    "M_in,ij = salt that entered column ij of the aquitard from the upper layer in M0 (time integral of J+ times area, T6/T18 definition)"
+  ]
+}

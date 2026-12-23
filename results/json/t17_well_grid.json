@@ -1,0 +1,932 @@
+{
+  "description": "T17: cell size at the well. Uniform square cells of size dx_w around the well, geometric growth (<= 1.2) outside; domain and boundaries unchanged. Water: Hantush-Jacob benchmark (physical setting, S2 = 1e-4, K' = 0.02 m/day, 160 km domain): drawdown at r = 25, 50, 100, 300 m and in the well cell. Salt: base scenario (T7 settings, 34.65 km domain), c2 of the well cell and the salt taken by the well over 20 years.",
+  "water": {
+    "50": {
+      "dx_w_m": 50.0,
+      "grid_shape": [
+        105,
+        105
+      ],
+      "records": [
+        {
+          "r_m": 25.0,
+          "t_day": 1.0,
+          "available": false
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 1,
+          "numerical_drawdown_m": 0.5883886827091906,
+          "point_analytical_m": 0.5772813194915922,
+          "cell_average_analytical_m": 0.5766208808456954,
+          "point_rel_err": 0.019240815253437616,
+          "cell_average_rel_err": 0.02040821318547485
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.4072497209418344,
+          "point_analytical_m": 0.400892529875316,
+          "cell_average_analytical_m": 0.40110245777775083,
+          "point_rel_err": 0.015857594224805413,
+          "cell_average_rel_err": 0.015325917467924782
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 6,
+          "numerical_drawdown_m": 0.1563060577076527,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.1560212799506477,
+          "point_rel_err": 0.0025159136050144104,
+          "cell_average_rel_err": 0.0018252494601703085
+        },
+        {
+          "well_cell": true,
+          "t_day": 1.0,
+          "numerical_drawdown_m": 1.0008849952454533,
+          "r_e_m": 10.0,
+          "analytical_at_r_e_m": 1.0009087707805602,
+          "rel_err_at_r_e": -2.3753948212848112e-05
+        },
+        {
+          "r_m": 25.0,
+          "t_day": 10.0,
+          "available": false
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 1,
+          "numerical_drawdown_m": 0.5883886874354225,
+          "point_analytical_m": 0.5772813194915926,
+          "cell_average_analytical_m": 0.5766208808456954,
+          "point_rel_err": 0.019240823440488452,
+          "cell_average_rel_err": 0.0204082213819034
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.4072497254450198,
+          "point_analytical_m": 0.4008925298753162,
+          "cell_average_analytical_m": 0.4011024577777507,
+          "point_rel_err": 0.015857605457704056,
+          "cell_average_rel_err": 0.015325928694945224
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 6,
+          "numerical_drawdown_m": 0.15630606108443956,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.1560212799506477,
+          "point_rel_err": 0.0025159352630525172,
+          "cell_average_rel_err": 0.0018252711032875242
+        },
+        {
+          "well_cell": true,
+          "t_day": 10.0,
+          "numerical_drawdown_m": 1.0008850001017002,
+          "r_e_m": 10.0,
+          "analytical_at_r_e_m": 1.0009087707805602,
+          "rel_err_at_r_e": -2.3749096375096376e-05
+        },
+        {
+          "r_m": 25.0,
+          "t_day": 100.0,
+          "available": false
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 1,
+          "numerical_drawdown_m": 0.5883887344381051,
+          "point_analytical_m": 0.5772813194915922,
+          "cell_average_analytical_m": 0.5766208808456954,
+          "point_rel_err": 0.01924090486124708,
+          "cell_average_rel_err": 0.020408302895917538
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.40724977021754327,
+          "point_analytical_m": 0.4008925298753161,
+          "cell_average_analytical_m": 0.4011024577777507,
+          "point_rel_err": 0.015857717139813952,
+          "cell_average_rel_err": 0.015326040318602966
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 6,
+          "numerical_drawdown_m": 0.15630609459588385,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.1560212799506477,
+          "point_rel_err": 0.002516150198779753,
+          "cell_average_rel_err": 0.0018254858909389062
+        },
+        {
+          "well_cell": true,
+          "t_day": 100.0,
+          "numerical_drawdown_m": 1.0008850484044345,
+          "r_e_m": 10.0,
+          "analytical_at_r_e_m": 1.0009087707805604,
+          "rel_err_at_r_e": -2.370083749731962e-05
+        }
+      ],
+      "max_relative_water_balance_residual": 1.7133071367672174e-15,
+      "wall_time_s": 36.00328789999912
+    },
+    "25": {
+      "dx_w_m": 25.0,
+      "grid_shape": [
+        153,
+        153
+      ],
+      "records": [
+        {
+          "r_m": 25.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 1,
+          "numerical_drawdown_m": 0.7705750608175101,
+          "point_analytical_m": 0.7587099396910498,
+          "cell_average_analytical_m": 0.7577793521670573,
+          "point_rel_err": 0.01563854709916131,
+          "cell_average_rel_err": 0.01688579744731812
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.5841345834757554,
+          "point_analytical_m": 0.5772813194915922,
+          "cell_average_analytical_m": 0.5773127399467796,
+          "point_rel_err": 0.011871619179014518,
+          "cell_average_rel_err": 0.011816547699267366
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.40234967902490837,
+          "point_analytical_m": 0.400892529875316,
+          "cell_average_analytical_m": 0.40095784041529464,
+          "point_rel_err": 0.0036347625385925292,
+          "cell_average_rel_err": 0.0034712841833249132
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 12,
+          "numerical_drawdown_m": 0.15600764514798726,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.15594081135367843,
+          "point_rel_err": 0.0006019548994358917,
+          "cell_average_rel_err": 0.0004285843694711082
+        },
+        {
+          "well_cell": true,
+          "t_day": 1.0,
+          "numerical_drawdown_m": 1.1860063042554643,
+          "r_e_m": 5.0,
+          "analytical_at_r_e_m": 1.1846211783394889,
+          "rel_err_at_r_e": 0.0011692564182559668
+        },
+        {
+          "r_m": 25.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 1,
+          "numerical_drawdown_m": 0.7705750655963755,
+          "point_analytical_m": 0.7587099396910495,
+          "cell_average_analytical_m": 0.7577793521670574,
+          "point_rel_err": 0.015638553397834088,
+          "cell_average_rel_err": 0.016885803753725358
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.5841345881785109,
+          "point_analytical_m": 0.5772813194915926,
+          "cell_average_analytical_m": 0.5773127399467795,
+          "point_rel_err": 0.011871627325398305,
+          "cell_average_rel_err": 0.01181655584520856
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.4023496835134104,
+          "point_analytical_m": 0.4008925298753162,
+          "cell_average_analytical_m": 0.40095784041529464,
+          "point_rel_err": 0.0036347737348644904,
+          "cell_average_rel_err": 0.003471295377773711
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 12,
+          "numerical_drawdown_m": 0.1560076485218609,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.1559408113536784,
+          "point_rel_err": 0.0006019765387891521,
+          "cell_average_rel_err": 0.00042860600507517747
+        },
+        {
+          "well_cell": true,
+          "t_day": 10.0,
+          "numerical_drawdown_m": 1.1860063090738109,
+          "r_e_m": 5.0,
+          "analytical_at_r_e_m": 1.1846211783394887,
+          "rel_err_at_r_e": 0.0011692604856717121
+        },
+        {
+          "r_m": 25.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 1,
+          "numerical_drawdown_m": 0.7705751131254104,
+          "point_analytical_m": 0.7587099396910495,
+          "cell_average_analytical_m": 0.7577793521670574,
+          "point_rel_err": 0.015638616042373776,
+          "cell_average_rel_err": 0.016885866475195393
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.5841346349465439,
+          "point_analytical_m": 0.5772813194915922,
+          "cell_average_analytical_m": 0.5773127399467797,
+          "point_rel_err": 0.011871708339683299,
+          "cell_average_rel_err": 0.01181663685508335
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.4023497281392103,
+          "point_analytical_m": 0.4008925298753161,
+          "cell_average_analytical_m": 0.40095784041529464,
+          "point_rel_err": 0.003634885050982228,
+          "cell_average_rel_err": 0.0034714066757592994
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 12,
+          "numerical_drawdown_m": 0.15600768200427595,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.1559408113536784,
+          "point_rel_err": 0.0006021912883287323,
+          "cell_average_rel_err": 0.00042882071740591425
+        },
+        {
+          "well_cell": true,
+          "t_day": 100.0,
+          "numerical_drawdown_m": 1.1860063569976695,
+          "r_e_m": 5.0,
+          "analytical_at_r_e_m": 1.1846211783394884,
+          "rel_err_at_r_e": 0.0011693009406794038
+        }
+      ],
+      "max_relative_water_balance_residual": 5.653913551331816e-15,
+      "wall_time_s": 78.04686939999738
+    },
+    "12.5": {
+      "dx_w_m": 12.5,
+      "grid_shape": [
+        241,
+        241
+      ],
+      "records": [
+        {
+          "r_m": 25.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.7657539194824601,
+          "point_analytical_m": 0.7587099396910498,
+          "cell_average_analytical_m": 0.7586739942833168,
+          "point_rel_err": 0.00928415382864048,
+          "cell_average_rel_err": 0.009331972958729543
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.5788576478787739,
+          "point_analytical_m": 0.5772813194915922,
+          "cell_average_analytical_m": 0.5773020647427713,
+          "point_rel_err": 0.002730606957055103,
+          "cell_average_rel_err": 0.00269457400381149
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 8,
+          "numerical_drawdown_m": 0.4012079287225063,
+          "point_analytical_m": 0.400892529875316,
+          "cell_average_analytical_m": 0.4009096616449718,
+          "point_rel_err": 0.0007867416419269131,
+          "cell_average_rel_err": 0.0007439757782605646
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 24,
+          "numerical_drawdown_m": 0.15594026267271133,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.15592055610066327,
+          "point_rel_err": 0.0001697771274869202,
+          "cell_average_rel_err": 0.00012638854388983422
+        },
+        {
+          "well_cell": true,
+          "t_day": 1.0,
+          "numerical_drawdown_m": 1.3702558804935485,
+          "r_e_m": 2.5,
+          "analytical_at_r_e_m": 1.3684407862234123,
+          "rel_err_at_r_e": 0.001326395916001243
+        },
+        {
+          "r_m": 25.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.7657539242528806,
+          "point_analytical_m": 0.7587099396910495,
+          "cell_average_analytical_m": 0.7586739942833168,
+          "point_rel_err": 0.009284160116182782,
+          "cell_average_rel_err": 0.009331979246569299
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.5788576525754614,
+          "point_analytical_m": 0.5772813194915926,
+          "cell_average_analytical_m": 0.5773020647427713,
+          "point_rel_err": 0.0027306150929274943,
+          "cell_average_rel_err": 0.002694582139392099
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 8,
+          "numerical_drawdown_m": 0.4012079332074734,
+          "point_analytical_m": 0.4008925298753162,
+          "cell_average_analytical_m": 0.4009096616449718,
+          "point_rel_err": 0.0007867528293811757,
+          "cell_average_rel_err": 0.0007439869652373165
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 24,
+          "numerical_drawdown_m": 0.15594026604582467,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.1559205561006633,
+          "point_rel_err": 0.00016979876196389148,
+          "cell_average_rel_err": 0.0001264101774280975
+        },
+        {
+          "well_cell": true,
+          "t_day": 10.0,
+          "numerical_drawdown_m": 1.3702558852997413,
+          "r_e_m": 2.5,
+          "analytical_at_r_e_m": 1.368440786223415,
+          "rel_err_at_r_e": 0.0013263994281664437
+        },
+        {
+          "r_m": 25.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 2,
+          "numerical_drawdown_m": 0.7657539716975279,
+          "point_analytical_m": 0.7587099396910495,
+          "cell_average_analytical_m": 0.7586739942833168,
+          "point_rel_err": 0.009284222649497345,
+          "cell_average_rel_err": 0.009332041782846644
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.5788576992828602,
+          "point_analytical_m": 0.5772813194915922,
+          "cell_average_analytical_m": 0.5773020647427713,
+          "point_rel_err": 0.002730696002178486,
+          "cell_average_rel_err": 0.002694663045735052
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 8,
+          "numerical_drawdown_m": 0.40120797779794515,
+          "point_analytical_m": 0.4008925298753161,
+          "cell_average_analytical_m": 0.4009096616449719,
+          "point_rel_err": 0.0007868640573750832,
+          "cell_average_rel_err": 0.0007440981884777864
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 24,
+          "numerical_drawdown_m": 0.1559402995206618,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.15592055610066327,
+          "point_rel_err": 0.00017001346290008534,
+          "cell_average_rel_err": 0.0001266248690504812
+        },
+        {
+          "well_cell": true,
+          "t_day": 100.0,
+          "numerical_drawdown_m": 1.3702559331021007,
+          "r_e_m": 2.5,
+          "analytical_at_r_e_m": 1.3684407862234154,
+          "rel_err_at_r_e": 0.0013264343601557859
+        }
+      ],
+      "max_relative_water_balance_residual": 2.91500172574978e-14,
+      "wall_time_s": 188.71011460000227
+    },
+    "6.25": {
+      "dx_w_m": 6.25,
+      "grid_shape": [
+        407,
+        407
+      ],
+      "records": [
+        {
+          "r_m": 25.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.7603327265141218,
+          "point_analytical_m": 0.7587099396910498,
+          "cell_average_analytical_m": 0.7587138570787334,
+          "point_rel_err": 0.002138876450903935,
+          "cell_average_rel_err": 0.002133702212348503
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 8,
+          "numerical_drawdown_m": 0.5776260454398141,
+          "point_analytical_m": 0.5772813194915922,
+          "cell_average_analytical_m": 0.5772873139597486,
+          "point_rel_err": 0.0005971541717744789,
+          "cell_average_rel_err": 0.000586764115327652
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 16,
+          "numerical_drawdown_m": 0.40097183796593683,
+          "point_analytical_m": 0.400892529875316,
+          "cell_average_analytical_m": 0.4008968630827195,
+          "point_rel_err": 0.00019782880625266429,
+          "cell_average_rel_err": 0.0001870178844524109
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 1.0,
+          "available": true,
+          "r_over_dx": 48,
+          "numerical_drawdown_m": 0.15592370874274053,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.15591548365812097,
+          "point_rel_err": 6.360351865937973e-05,
+          "cell_average_rel_err": 5.2753481736280025e-05
+        },
+        {
+          "well_cell": true,
+          "t_day": 1.0,
+          "numerical_drawdown_m": 1.5542334480457356,
+          "r_e_m": 1.25,
+          "analytical_at_r_e_m": 1.5522915019751937,
+          "rel_err_at_r_e": 0.0012510189407536362
+        },
+        {
+          "r_m": 25.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.7603327312823929,
+          "point_analytical_m": 0.7587099396910495,
+          "cell_average_analytical_m": 0.7587138570787333,
+          "point_rel_err": 0.002138882735613276,
+          "cell_average_rel_err": 0.0021337084970251014
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 8,
+          "numerical_drawdown_m": 0.5776260501350308,
+          "point_analytical_m": 0.5772813194915926,
+          "cell_average_analytical_m": 0.5772873139597486,
+          "point_rel_err": 0.0005971623050990264,
+          "cell_average_rel_err": 0.0005867722485683215
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 16,
+          "numerical_drawdown_m": 0.4009718424500299,
+          "point_analytical_m": 0.4008925298753162,
+          "cell_average_analytical_m": 0.4008968630827195,
+          "point_rel_err": 0.00019783999152687268,
+          "cell_average_rel_err": 0.00018702906960627405
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 10.0,
+          "available": true,
+          "r_over_dx": 48,
+          "numerical_drawdown_m": 0.15592371211565847,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.155915483658121,
+          "point_rel_err": 6.362515188309916e-05,
+          "cell_average_rel_err": 5.277511472511507e-05
+        },
+        {
+          "well_cell": true,
+          "t_day": 10.0,
+          "numerical_drawdown_m": 1.554233452848237,
+          "r_e_m": 1.25,
+          "analytical_at_r_e_m": 1.55229150197519,
+          "rel_err_at_r_e": 0.0012510220345702814
+        },
+        {
+          "r_m": 25.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 4,
+          "numerical_drawdown_m": 0.7603327787055747,
+          "point_analytical_m": 0.7587099396910495,
+          "cell_average_analytical_m": 0.7587138570787334,
+          "point_rel_err": 0.0021389452406357424,
+          "cell_average_rel_err": 0.0021337710017246955
+        },
+        {
+          "r_m": 50.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 8,
+          "numerical_drawdown_m": 0.5776260968277178,
+          "point_analytical_m": 0.5772813194915922,
+          "cell_average_analytical_m": 0.5772873139597486,
+          "point_rel_err": 0.0005972431888654101,
+          "cell_average_rel_err": 0.0005868531314942425
+        },
+        {
+          "r_m": 100.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 16,
+          "numerical_drawdown_m": 0.4009718870317762,
+          "point_analytical_m": 0.4008925298753161,
+          "cell_average_analytical_m": 0.4008968630827195,
+          "point_rel_err": 0.000197951197755683,
+          "cell_average_rel_err": 0.00018714027463280334
+        },
+        {
+          "r_m": 300.0,
+          "t_day": 100.0,
+          "available": true,
+          "r_over_dx": 48,
+          "numerical_drawdown_m": 0.15592374558855937,
+          "point_analytical_m": 0.1559137920769569,
+          "cell_average_analytical_m": 0.155915483658121,
+          "point_rel_err": 6.383984040070626e-05,
+          "cell_average_rel_err": 5.298980091349197e-05
+        },
+        {
+          "well_cell": true,
+          "t_day": 100.0,
+          "numerical_drawdown_m": 1.554233500613666,
+          "r_e_m": 1.25,
+          "analytical_at_r_e_m": 1.5522915019751902,
+          "rel_err_at_r_e": 0.0012510528054845474
+        }
+      ],
+      "max_relative_water_balance_residual": 1.1231804055955519e-13,
+      "wall_time_s": 564.951990900001
+    }
+  },
+  "salt": {
+    "50": {
+      "dx_w_m": 50.0,
+      "grid_shape": [
+        59,
+        59
+      ],
+      "values": [
+        {
+          "t_day": 30.0,
+          "c2_well_g_per_l": 0.4999999999999999,
+          "well_salt_cumulative_kg": 15000.0
+        },
+        {
+          "t_day": 365.0,
+          "c2_well_g_per_l": 0.4999999999999991,
+          "well_salt_cumulative_kg": 182499.99999999994
+        },
+        {
+          "t_day": 1825.0,
+          "c2_well_g_per_l": 0.500000000051666,
+          "well_salt_cumulative_kg": 912500.0000036353
+        },
+        {
+          "t_day": 3650.0,
+          "c2_well_g_per_l": 0.5000146298222496,
+          "well_salt_cumulative_kg": 1825003.817576652
+        },
+        {
+          "t_day": 7300.0,
+          "c2_well_g_per_l": 0.5047766723645223,
+          "well_salt_cumulative_kg": 3654706.3761333567
+        }
+      ],
+      "balance_summary": {
+        "max_abs_water_residual_m3": 4.987313931281712e-07,
+        "max_water_relative_residual": 9.974627862563423e-11,
+        "max_abs_salt_residual_kg": 1.0544899851083755e-05,
+        "max_salt_relative_residual": 1.4252158173219887e-12,
+        "max_salt_relative_residual_to_total_mass": 3.8947902662789923e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 5.1395763875916605e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 1374,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 900.0602069999986
+    },
+    "25": {
+      "dx_w_m": 25.0,
+      "grid_shape": [
+        77,
+        77
+      ],
+      "values": [
+        {
+          "t_day": 30.0,
+          "c2_well_g_per_l": 0.5000000000000009,
+          "well_salt_cumulative_kg": 15000.000000000007
+        },
+        {
+          "t_day": 365.0,
+          "c2_well_g_per_l": 0.4999999999999962,
+          "well_salt_cumulative_kg": 182499.99999999994
+        },
+        {
+          "t_day": 1825.0,
+          "c2_well_g_per_l": 0.5000000000957768,
+          "well_salt_cumulative_kg": 912500.0000070329
+        },
+        {
+          "t_day": 3650.0,
+          "c2_well_g_per_l": 0.5000145604444631,
+          "well_salt_cumulative_kg": 1825003.9572880722
+        },
+        {
+          "t_day": 7300.0,
+          "c2_well_g_per_l": 0.5045667345991358,
+          "well_salt_cumulative_kg": 3654411.869737677
+        }
+      ],
+      "balance_summary": {
+        "max_abs_water_residual_m3": 4.994348442033392e-07,
+        "max_water_relative_residual": 9.988696884066783e-11,
+        "max_abs_salt_residual_kg": 8.44709575176239e-06,
+        "max_salt_relative_residual": 1.1325140715607447e-12,
+        "max_salt_relative_residual_to_total_mass": 3.56611994322304e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 6.882134281719723e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 1371,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 1556.8469350999985
+    },
+    "12.5": {
+      "dx_w_m": 12.5,
+      "grid_shape": [
+        103,
+        103
+      ],
+      "values": [
+        {
+          "t_day": 30.0,
+          "c2_well_g_per_l": 0.5000000000000016,
+          "well_salt_cumulative_kg": 15000.000000000002
+        },
+        {
+          "t_day": 365.0,
+          "c2_well_g_per_l": 0.4999999999999999,
+          "well_salt_cumulative_kg": 182499.99999999988
+        },
+        {
+          "t_day": 1825.0,
+          "c2_well_g_per_l": 0.5000000001416783,
+          "well_salt_cumulative_kg": 912500.000010802
+        },
+        {
+          "t_day": 3650.0,
+          "c2_well_g_per_l": 0.5000136601436633,
+          "well_salt_cumulative_kg": 1825003.791517448
+        },
+        {
+          "t_day": 7300.0,
+          "c2_well_g_per_l": 0.50451518625401,
+          "well_salt_cumulative_kg": 3654297.310558766
+        }
+      ],
+      "balance_summary": {
+        "max_abs_water_residual_m3": 4.98258590886369e-07,
+        "max_water_relative_residual": 9.965171817727381e-11,
+        "max_abs_salt_residual_kg": 8.741859346628189e-06,
+        "max_salt_relative_residual": 1.34494776332785e-12,
+        "max_salt_relative_residual_to_total_mass": 3.8489803247385884e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 9.67361847870052e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 1389,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 2817.2147625
+    },
+    "6.25": {
+      "dx_w_m": 6.25,
+      "grid_shape": [
+        151,
+        151
+      ],
+      "values": [
+        {
+          "t_day": 30.0,
+          "c2_well_g_per_l": 0.5000000000000012,
+          "well_salt_cumulative_kg": 14999.999999999996
+        },
+        {
+          "t_day": 365.0,
+          "c2_well_g_per_l": 0.5000000000000004,
+          "well_salt_cumulative_kg": 182500.0
+        },
+        {
+          "t_day": 1825.0,
+          "c2_well_g_per_l": 0.5000000001797308,
+          "well_salt_cumulative_kg": 912500.0000141751
+        },
+        {
+          "t_day": 3650.0,
+          "c2_well_g_per_l": 0.5000127649335357,
+          "well_salt_cumulative_kg": 1825003.558170686
+        },
+        {
+          "t_day": 7300.0,
+          "c2_well_g_per_l": 0.5045092664120245,
+          "well_salt_cumulative_kg": 3654262.016783627
+        }
+      ],
+      "balance_summary": {
+        "max_abs_water_residual_m3": 4.971905483430739e-07,
+        "max_water_relative_residual": 9.943810966861478e-11,
+        "max_abs_salt_residual_kg": 1.269858330488205e-05,
+        "max_salt_relative_residual": 1.6897128354116829e-12,
+        "max_salt_relative_residual_to_total_mass": 5.008578017096416e-16,
+        "steps_with_salt_relative_residual_ge_1e-10": 0,
+        "steps_with_water_relative_residual_ge_1e-10": 0,
+        "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+        "max_salt_relative_residual_legacy": 5.428925457332901e-08,
+        "steps_with_salt_relative_residual_legacy_ge_1e-10": 1394,
+        "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+        "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+        "max_cells_h_above_zs": 0,
+        "steps_with_h_above_zs": 0
+      },
+      "wall_time_s": 5588.2470498
+    }
+  },
+  "self_check": {
+    "finest_dx_w_m": 6.25,
+    "max_abs_point_rel_err_r_ge_2dx": 0.0021389452406357424,
+    "benchmark_max_err": 0.0026824298777955325,
+    "benchmark_reference": {
+      "json": "water_analytical_comparison.json",
+      "case": "hantush_dx25",
+      "key": "max_err",
+      "note": "water_analytical_comparison.json (Hantush-Jacob, mathematical setting S2 = 1, 2 km domain, 25 m grid)"
+    },
+    "passes": true
+  },
+  "definitions": {
+    "point_rel_err": "(numerical - analytical point) / analytical point, signed",
+    "cell_average_rel_err": "(numerical - cell-averaged analytical) / cell-averaged analytical",
+    "rel_err_at_r_e": "(well-cell drawdown - analytical at r_e) / analytical at r_e"
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t17_well_grid",
+      "description": "T17: cell size at the well. Uniform square cells of size dx_w around the well, geometric growth (<= 1.2) outside; domain and boundaries unchanged. Water: Hantush-Jacob benchmark (physical setting, S2 = 1e-4, K' = 0.02 m/day, 160 km domain): drawdown at r = 25, 50, 100, 300 m and in the well cell. Salt: base scenario (T7 settings, 34.65 km domain), c2 of the well cell and the salt taken by the well over 20 years.",
+      "well_cell_sizes_m": [
+        50.0,
+        25.0,
+        12.5,
+        6.25
+      ],
+      "water": {
+        "config": "benchmark_hantush_S1e-4_dx25.json",
+        "central_width_m": 2000.0,
+        "radii_m": [
+          25.0,
+          50.0,
+          100.0,
+          300.0
+        ],
+        "times_day": [
+          1.0,
+          10.0,
+          100.0
+        ],
+        "equivalent_radius_factor": 0.2,
+        "radius_rule": "a radius is used on a grid only if a cell centre lies at that distance on the x and y axes through the well (r / dx_w an integer); the numerical drawdown is the mean of the four cells, as in water_1a_convergence.json",
+        "benchmark_reference": {
+          "json": "water_analytical_comparison.json",
+          "case": "hantush_dx25",
+          "key": "max_err",
+          "note": "water_analytical_comparison.json (Hantush-Jacob, mathematical setting S2 = 1, 2 km domain, 25 m grid)"
+        }
+      },
+      "salt": {
+        "scenario_config": "t7_evap_pumping.json",
+        "central_width_m": 500.0,
+        "central_width_note": "the uniform zone is 500 m wide for every dx_w (81 cells of 6.25 m); outside, the same growth rule; the central 2 km region of the T7-T9 grid is not kept here",
+        "output_days": [
+          30.0,
+          365.0,
+          1825.0,
+          3650.0,
+          7300.0
+        ]
+      },
+      "parallel_processes": 8
+    },
+    "git_commit": "7afb4e5aecf5e9351a3f713f68d1b142c77df934-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-17T22:18:37.746984+00:00",
+    "wall_time_s": 5590.2392549
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "t6_error_map",
+  "description": "T6: error map of the reduced exchange models for an aquitard column between a large upper layer (c1 = 1 fixed) and a mixed lower layer with through-flow",
+  "aquitard": {
+    "nprime": 0.45,
+    "bprime_m": 5.0,
+    "Dprime_star_m2_per_day": 8.64e-05,
+    "alphaprime_z_m": 0.0
+  },
+  "peclet": {
+    "min": 0.01,
+    "max": 100.0,
+    "points": 25
+  },
+  "t_over_td": {
+    "min": 0.001,
+    "max": 10.0,
+    "points": 40
+  },
+  "qL_signs": [
+    1.0,
+    -1.0
+  ],
+  "storage_ratio": {
+    "definition": "R = n' b' / (n2 b2)",
+    "values": [
+      0.1,
+      0.45,
+      2.0
+    ],
+    "base": 0.45
+  },
+  "flushing_number": {
+    "definition": "Phi = q_h t_d / (n2 b2): fresh through-flow q_h of the lower layer per unit area times t_d over the lower-layer water content; inflow q_h + max(-q_L,0) at c = 0, outflow q_h + max(q_L,0) at c2",
+    "values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "base": 1.0
+  },
+  "models": [
+    "M1",
+    "M2",
+    "M2a",
+    "M3_equal",
+    "M3_double"
+  ],
+  "substeps_per_output_interval": 100,
+  "M_min": 1,
+  "refinement_check": {
+    "substeps_factor": 2,
+    "M_factor": 2
+  },
+  "c1_g_per_l": 1.0,
+  "notes": [
+    "alpha'_z = 0, so D'_z = D'* and t_d = b'^2/D'*; Pe' is set through q_L = Pe' n' D'* / b'",
+    "R = 0.45 is the base scenario (n' b' = 0.45 x 5 m, n2 b2 = 0.25 x 20 m)",
+    "error = (lower-layer salt mass of the model - that of M0) / that of M0, signed",
+    "M from the automatic sublayer rule with t_min = first output time (t/t_d = 1e-3) and Pe'_max = 100"
+  ]
+}

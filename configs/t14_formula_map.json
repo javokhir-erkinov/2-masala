@@ -1,0 +1,63 @@
+{
+  "name": "t14_formula_map",
+  "description": "Series 14: exact (Laplace) column solution, closed formulas F1-F6 and the rules derived from them; dimensionless column problem of T6 (c1 = 1 fixed, mixed lower layer, c2(0) = c'(0) = 0)",
+  "definitions": {
+    "P": "q_L b' / (n' D'_z), signed (downward > 0); Pe' = |P|",
+    "T": "t / t_d, t_d = b'^2 / D'_z",
+    "R": "n' b' / (n2 b2)",
+    "Phi": "q_h t_d / (n2 b2)",
+    "eps": "(m2_model - m2_M0) / m2_M0, m2 = n2 b2 c2",
+    "undefined": "m2_M0 < 0.01 n2 b2 c1 (as T6)"
+  },
+  "undefined_fraction": 0.01,
+  "grid": {
+    "Pe_prime": {"min": 1e-3, "max": 1e2, "points": 41},
+    "T": {"min": 1e-4, "max": 30.0, "points": 61},
+    "T_extension": {"max": 1000.0, "points": 17, "note": "nodes above T = 30, used only for T*(Pe') and the contours of the maximum error: S(T) ~ 0.3/T, so the 1 % limit lies near T = 30"},
+    "R": [0.001, 0.003, 0.01, 0.03, 0.1, 0.15, 0.2, 0.3, 0.45, 0.7, 1.0, 2.0, 5.0, 10.0],
+    "Phi": [0.0, 0.001, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 100.0],
+    "signs": [1.0, -1.0]
+  },
+  "inversion_control": {
+    "random_points": 300,
+    "seed": 14,
+    "digits": 30,
+    "second_digits": 60,
+    "relative_limit": 1e-8,
+    "forced_points": [
+      {"P": 100.0, "T": 1e-4, "R": 0.45, "Phi": 0.0},
+      {"P": -100.0, "T": 1e-4, "R": 0.45, "Phi": 0.0},
+      {"P": 100.0, "T": 0.01, "R": 0.45, "Phi": 0.0},
+      {"P": 100.0, "T": 30.0, "R": 0.45, "Phi": 0.0}
+    ]
+  },
+  "long_time": {"factor": 200.0, "T_compare": 10.0, "relative_limit": 1e-8},
+  "F2_accuracy": 0.1,
+  "storage_part": {"P": 1e-3, "T_min": 1.0},
+  "S_of_T": {
+    "T": [2, 3, 4, 5, 6, 8, 10, 15, 20, 30, 50, 100],
+    "R": {"min": 1e-3, "max": 10.0, "points": 400},
+    "Phi": {"min": 1e-3, "max": 100.0, "points": 300, "with_zero": true}
+  },
+  "bound_test": {"T_min": 1.0, "Pe_max": 0.1},
+  "rules": {
+    "old_rule": {"Pe_max": 0.02, "T_min": 6.0, "error_limit": 0.05},
+    "T6_box": {"R": [0.1, 2.0], "Phi": [0.1, 10.0]},
+    "dense_search": {"Pe_prime": [0.001, 0.005, 0.01, 0.015, 0.02], "T": [6, 7, 8, 10, 15, 20, 30, 60], "R_points": 121, "Phi_points": 101},
+    "error_levels": [0.05, 0.01],
+    "table_Pe_prime": {"0.05": [0.005, 0.01, 0.02, 0.03, 0.04], "0.01": [0.001, 0.002, 0.005]},
+    "M1": {"T_min": 0.01, "Pe_max": 0.1}
+  },
+  "T6_comparison": {"T_late": 1.0, "T_early": 0.1, "Pe_high": 1.0},
+  "base_scenario": {
+    "salt_config": "t5_reduced_models.json",
+    "time_day": 7300.0,
+    "percentiles": [5, 50, 95]
+  },
+  "elastic_time": {"specific_storage_1_per_m": [1e-4, 1e-3, 1e-2], "definition": "t_c = b'^2 S'_s / K'"},
+  "figure": {
+    "steady_pairs": [[0.001, 100.0], [0.45, 1.0], [2.0, 0.1], [10.0, 0.0]],
+    "storage_pairs": [[0.01, 0.0], [0.45, 1.0], [0.1, 0.1], [0.2, 0.0]],
+    "storage_T": {"min": 0.5, "max": 100.0, "points": 60}
+  }
+}

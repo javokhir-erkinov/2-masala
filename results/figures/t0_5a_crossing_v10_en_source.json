@@ -1,0 +1,164 @@
+{
+  "figure": "results/figures/t0_5a_crossing_v10_en.png",
+  "script": "experiments/f_t0_5a_crossing.py",
+  "sources": [
+    {
+      "file": "results/json/t0_5a_crossing_v10.json",
+      "sha256": "92ac796f6085060649243d03a00b30aaf7589cdcae1a5edd4342582863934bc9"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "c2_limit_g_per_l": 1.0,
+    "d_ensemble_spread_at_end": {
+      "c2_well_g_per_l": {
+        "min": 0.9578513088555197,
+        "max": 1.2071205354984529,
+        "time_year": 20.0
+      },
+      "c2_observation_g_per_l": {
+        "min": 2.7942672217946654,
+        "max": 3.8064270990786664,
+        "time_year": 20.0
+      }
+    },
+    "crossing_day": {
+      "t7_Kprime_x10": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_c_window_seed12345": {
+        "well_outputs": 3958.919329378425,
+        "observation_outputs": 655.3591242174523,
+        "well_steps": 3958.907262022595,
+        "observation_steps": 655.2994731714011
+      },
+      "t9_d_heterogeneous_K1_and_window_seed12345": {
+        "well_outputs": 2771.954195766259,
+        "observation_outputs": 588.7956757097215,
+        "well_steps": 2771.858100186013,
+        "observation_steps": 588.6115064602657
+      },
+      "t9_b_heterogeneous_K1_seed12345": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed20261": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed31337": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed40961": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed52711": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed60013": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed71719": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed80021": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed91193": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_b_heterogeneous_K1_seed104729": {
+        "well_outputs": null,
+        "observation_outputs": null,
+        "well_steps": null,
+        "observation_steps": null
+      },
+      "t9_d_heterogeneous_K1_and_window_seed20261": {
+        "well_outputs": 2316.1437101128245,
+        "observation_outputs": 518.6298141763453,
+        "well_steps": 2316.075487682675,
+        "observation_steps": 518.5743496254798
+      },
+      "t9_d_heterogeneous_K1_and_window_seed31337": {
+        "well_outputs": null,
+        "observation_outputs": 707.6542601201048,
+        "well_steps": null,
+        "observation_steps": 707.536461694307
+      },
+      "t9_d_heterogeneous_K1_and_window_seed40961": {
+        "well_outputs": 2831.978752279717,
+        "observation_outputs": 586.3793577540125,
+        "well_steps": 2831.8708983825263,
+        "observation_steps": 586.3234843036688
+      },
+      "t9_d_heterogeneous_K1_and_window_seed52711": {
+        "well_outputs": null,
+        "observation_outputs": 694.4759063816927,
+        "well_steps": null,
+        "observation_steps": 694.407403401434
+      },
+      "t9_d_heterogeneous_K1_and_window_seed60013": {
+        "well_outputs": 4712.960981246688,
+        "observation_outputs": 848.2346797106022,
+        "well_steps": 4712.931948284206,
+        "observation_steps": 848.136350712042
+      },
+      "t9_d_heterogeneous_K1_and_window_seed71719": {
+        "well_outputs": 2646.7226421081414,
+        "observation_outputs": 533.0396568296607,
+        "well_steps": 2646.6471052384622,
+        "observation_steps": 532.9728796788336
+      },
+      "t9_d_heterogeneous_K1_and_window_seed80021": {
+        "well_outputs": 2342.1893251893152,
+        "observation_outputs": 520.0207362558166,
+        "well_steps": 2342.1634447968345,
+        "observation_steps": 519.9562808380911
+      },
+      "t9_d_heterogeneous_K1_and_window_seed91193": {
+        "well_outputs": null,
+        "observation_outputs": 622.0119215588597,
+        "well_steps": null,
+        "observation_steps": 621.9167675626369
+      },
+      "t9_d_heterogeneous_K1_and_window_seed104729": {
+        "well_outputs": 2475.2359945805933,
+        "observation_outputs": 525.7631625199581,
+        "well_steps": 2475.1228124329978,
+        "observation_steps": 525.6963457298888
+      }
+    },
+    "d_seeds": 10,
+    "d_seeds_reaching_limit_at_well": 7,
+    "d_seeds_reaching_limit_at_observation": 10
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "t14c_indicator_2d",
+  "description": "Series 14c: the 2D points of series 14b classified with the narrowed criterion; runs with salty infiltration if too few points remain",
+  "source_config": "t14b_indicator_2d.json",
+  "source_points": "t14b_indicator_2d_points.npz",
+  "criterion_config": "t14c_criterion.json",
+  "levels": [0.05, 0.01],
+  "models": ["M1", "M2"],
+  "local_quantities": {
+    "gamma": "c_b/c1(0)",
+    "u_s": "(c_in - c_b)/(c1(0) - c_b)",
+    "c_in": "flow-weighted concentration of the water entering the upper cell, M0: infiltration with c_R; positive face flows with c1 of the neighbour cell, outer boundary with its inflow concentration; upward leakage with c2 of the cell",
+    "c_in_time": "flows and concentrations of the output time (last step before the output), main",
+    "c_in_mean": "time mean over 0..t: integral of the inflow of salt over the integral of the inflow of water, trapezoidal rule over the output times, values of the first output time used for 0..t_1 (sensitivity)",
+    "face_flows": "from the stored h and H of the output time; compared with the stored lateral inflow of series 14b",
+    "Phi1": "(t/t_1)/T with t_1 = n1 b1/Q_in of series 14b",
+    "R1": "n' b'/(n1 b1) of the output time"
+  },
+  "used_shares": "the selected f; if none is selected, f = 0.8 and 0.9; the other f are listed in the JSON only",
+  "shares_if_none_selected": [0.8, 0.9],
+  "salty_runs_if_fewer_points_than": 1000,
+  "salty_rule": "points with eps defined in the class Cf, e = 0.05, over the ten variants, for the smallest used f",
+  "salty": {
+    "variants": ["thin_K1e-05", "thin_b01", "b0.2_fK0.01"],
+    "recharge_concentration_g_per_l": 5.0,
+    "models": ["M0", "M1", "M2"],
+    "everything_else": "as in series 14b",
+    "balance_limit": 1e-10
+  }
+}

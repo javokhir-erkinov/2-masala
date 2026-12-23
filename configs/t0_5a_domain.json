@@ -1,0 +1,52 @@
+{
+  "name": "t0_5a_domain",
+  "description": "Domain-size convergence of the base scenario (5.26 B against 10 B half-width) and the effect of the upper-boundary inflow concentration (5 against 1 g/l)",
+  "t5_config": "t5_reduced_models.json",
+  "domains": {
+    "wide": "base_wide.json",
+    "wide10": "base_wide10.json"
+  },
+  "boundary_cases": {
+    "wide_cin1": {
+      "domain": "wide",
+      "upper_boundary_inflow_g_per_l": 1.0
+    },
+    "wide10_cin1": {
+      "domain": "wide10",
+      "upper_boundary_inflow_g_per_l": 1.0
+    }
+  },
+  "central_half_width_m": 1012.5,
+  "distances_m": [
+    100.0,
+    900.0
+  ],
+  "water_time": {
+    "output_days": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      7300.0
+    ],
+    "max_step_day": 5.0,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    },
+    "max_picard_iterations": 100
+  },
+  "decision_threshold": 0.01,
+  "decision_indicators": [
+    "lower_mass_central_n2b2_kg",
+    "c2_well_cell_g_per_l",
+    "J_plus_central_kg_per_day",
+    "c1_mean_central_g_per_l"
+  ],
+  "parallel_processes": 4,
+  "notes": [
+    "J+ over the whole domain grows with the domain area by definition; it is reported but not used in the decision",
+    "the drawdown at r = 100 and 900 m from the well cell is part of the decision"
+  ]
+}

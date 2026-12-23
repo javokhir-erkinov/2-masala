@@ -1,0 +1,10 @@
+{
+  "name": "t15b_r6b",
+  "description": "The T15b ratio redefined with the 6b density term, r_6b = eps |c1 (h - z1) + c'_m b' + c2 (z_b - z_H)| / |h - H|, evaluated from the T15c 6b restart cache only (no new model run); median of |q_L,on - q_L,off| / |q_L,off| in r_6b bins",
+  "source_config": "t15c_density_6b.json",
+  "source_note": "same cases, density settings and bin edges as T15c 6b; the cache entries are located with the cache keys of experiments/t15c_density_effect.py",
+  "recovery": "with viscosity off (delta = 1) q_L,on = K'/b' [(h - H)_on + eps S], so eps S = q_L,on b'/K' - (h - H)_on per column (S with the start-of-step concentrations and the Picard head of the on run); the same relation without the term is checked on the off run",
+  "denominator": "|h - H| of the density-off run at the same output time, as for the T15b ratio r",
+  "bin_edges": [0.0, 0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 1e+300],
+  "check_tolerance_relative": 1e-9
+}

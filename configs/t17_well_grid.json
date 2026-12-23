@@ -1,0 +1,22 @@
+{
+  "name": "t17_well_grid",
+  "description": "T17: cell size at the well. Uniform square cells of size dx_w around the well, geometric growth (<= 1.2) outside; domain and boundaries unchanged. Water: Hantush-Jacob benchmark (physical setting, S2 = 1e-4, K' = 0.02 m/day, 160 km domain): drawdown at r = 25, 50, 100, 300 m and in the well cell. Salt: base scenario (T7 settings, 34.65 km domain), c2 of the well cell and the salt taken by the well over 20 years.",
+  "well_cell_sizes_m": [50.0, 25.0, 12.5, 6.25],
+  "water": {
+    "config": "benchmark_hantush_S1e-4_dx25.json",
+    "central_width_m": 2000.0,
+    "radii_m": [25.0, 50.0, 100.0, 300.0],
+    "times_day": [1.0, 10.0, 100.0],
+    "equivalent_radius_factor": 0.2,
+    "radius_rule": "a radius is used on a grid only if a cell centre lies at that distance on the x and y axes through the well (r / dx_w an integer); the numerical drawdown is the mean of the four cells, as in water_1a_convergence.json",
+    "benchmark_reference": {"json": "water_analytical_comparison.json", "case": "hantush_dx25", "key": "max_err",
+                           "note": "water_analytical_comparison.json (Hantush-Jacob, mathematical setting S2 = 1, 2 km domain, 25 m grid)"}
+  },
+  "salt": {
+    "scenario_config": "t7_evap_pumping.json",
+    "central_width_m": 500.0,
+    "central_width_note": "the uniform zone is 500 m wide for every dx_w (81 cells of 6.25 m); outside, the same growth rule; the central 2 km region of the T7-T9 grid is not kept here",
+    "output_days": [30.0, 365.0, 1825.0, 3650.0, 7300.0]
+  },
+  "parallel_processes": 8
+}

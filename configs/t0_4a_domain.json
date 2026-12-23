@@ -1,0 +1,33 @@
+{
+  "name": "t0_4a_domain",
+  "description": "Domain size of the base scenario (Hantush leakage factor, full model on the 2025 m and the widened domain)",
+  "t5_config": "t5_reduced_models.json",
+  "domains": {
+    "base": "base.json",
+    "wide": "base_wide.json"
+  },
+  "central_half_width_m": 1012.5,
+  "distances_m": [
+    100.0,
+    200.0,
+    500.0,
+    900.0
+  ],
+  "water_time": {
+    "output_days": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      7300.0
+    ],
+    "max_step_day": 5.0,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    },
+    "max_picard_iterations": 100
+  },
+  "decision_threshold": 0.01
+}

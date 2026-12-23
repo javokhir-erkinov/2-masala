@@ -1,0 +1,870 @@
+{
+  "description": "checks of the base scenario from existing files",
+  "M_top": {
+    "formula": "M = 2 n' (c1 - c_b) sqrt(D t / pi) A; n' = nprime, D = Dprime_star (no leakage), c1 - c_b = initial c1 minus initial cprime, A = length_x_m * length_y_m of the base config",
+    "nprime": 0.45,
+    "D_m2_per_day": 8.64e-05,
+    "c1_minus_cb_g_per_l": 4.5,
+    "time_day": 7300.0,
+    "area_m2": 1200622500.0,
+    "sqrt_D_t_over_pi_m": 0.4480674183801367,
+    "keys": {
+      "nprime": "t5_reduced_models.json: transport.fields.nprime",
+      "D": "transport.fields.Dprime_star_m2_per_day",
+      "c1": "transport.initial.c1_g_per_l",
+      "c_b": "transport.initial.cprime_g_per_l",
+      "area": "base_wide10.json: domain.length_x_m * length_y_m"
+    },
+    "semi_infinite_kg": 2178737287.297628,
+    "stored_kg": 2162445941.252096,
+    "stored_key": "t14c_base_masses.json: rows (whole, M0, 7300 d)/gross_upper_kg",
+    "difference_percent": 0.7533758756576692,
+    "t_over_t_d": 0.0252288,
+    "audit_kg": 2180000000.0
+  },
+  "grid_peclet": {
+    "heads": "t10_mf6_maps.npz, keys aquisalt|Na10|7300.0|h_m and aquisalt|Na10|7300.0|H_m (run of t10_mf6.json on base_wide10.json; the water problem is the one of t5_reduced_models.json)",
+    "velocity": "Darcy flux from the head gradient between neighbouring cell centres, K1 for the upper and T2/b2 for the lower aquifer, pore velocity v = q/n; |v| at a cell from the mean of its two faces in x and in y",
+    "D_xx": "alpha_L |v| + D* (diagonal tensor, the larger of the two directions taken as the flow direction)",
+    "central_cells": 2025,
+    "upper": {
+      "K_m_per_day": 10.0,
+      "porosity": 0.15,
+      "alpha_L_m": 10.0,
+      "alpha_T_m": 1.0,
+      "D_star_m2_per_day": 8.64e-05,
+      "grid_peclet_max": 4.485478325934686,
+      "grid_peclet_median": 4.482321533054797,
+      "grid_peclet_5_95": [
+        4.476212474523186,
+        4.485397892344337
+      ],
+      "upper_limit_dx_over_alpha_L": 4.5,
+      "with_tensor_diagonal": {
+        "definition": "max over x, y of |v_x| dx / D_xx with D_xx = alpha_T |v| + (alpha_L - alpha_T) v_x^2 / |v| + D* (as in transport._dispersion)",
+        "max": 7.377867838306335,
+        "median": 6.4217038240149025,
+        "upper_limit": 7.5
+      },
+      "speed_m_per_day_median": 0.002190645725426042,
+      "speed_m_per_day_max": 0.00266873726553635,
+      "at_max": {
+        "x_m": 17325.000000000004,
+        "y_m": 16920.000000000004
+      },
+      "numerical_dispersivity_space_m": 22.5,
+      "numerical_dispersivity_time_m_median": 0.005476614313565105,
+      "numerical_dispersivity_time_m_max": 0.006671843163840875
+    },
+    "lower": {
+      "K_m_per_day": 30.0,
+      "porosity": 0.25,
+      "alpha_L_m": 10.0,
+      "alpha_T_m": 1.0,
+      "D_star_m2_per_day": 8.64e-05,
+      "grid_peclet_max": 4.499951793809202,
+      "grid_peclet_median": 4.4988450624573275,
+      "grid_peclet_5_95": [
+        4.498051882349691,
+        4.499667808274327
+      ],
+      "upper_limit_dx_over_alpha_L": 4.5,
+      "with_tensor_diagonal": {
+        "definition": "max over x, y of |v_x| dx / D_xx with D_xx = alpha_T |v| + (alpha_L - alpha_T) v_x^2 / |v| + D* (as in transport._dispersion)",
+        "max": 7.4921130406437575,
+        "median": 6.536965036106648,
+        "upper_limit": 7.5
+      },
+      "speed_m_per_day_median": 0.033655518072154035,
+      "speed_m_per_day_max": 0.8065267729142107,
+      "at_max": {
+        "x_m": 17325.000000000004,
+        "y_m": 17280.000000000004
+      },
+      "numerical_dispersivity_space_m": 22.5,
+      "numerical_dispersivity_time_m_median": 0.08413879518038508,
+      "numerical_dispersivity_time_m_max": 2.0163169322855268
+    },
+    "refined_grids": {
+      "arrival_time_1_g_per_l": "not available on a finer grid: t16 files keep the well concentration at 365, 1825 and 7300 d only",
+      "c2_well_g_per_l": {
+        "a|L1": {
+          "365.0": 0.500000000001166,
+          "1825.0": 0.5000011713614013,
+          "7300.0": 0.5072523626017419
+        },
+        "a|L2": {
+          "365.0": 0.4999999999999996,
+          "1825.0": 0.5000000187888887,
+          "7300.0": 0.5052134057621951
+        },
+        "a|L3": {
+          "365.0": 0.4999999999999998,
+          "1825.0": 0.500000000843354,
+          "7300.0": 0.504639654068666
+        },
+        "d|L1": {
+          "365.0": 0.5000170248000243,
+          "1825.0": 0.812224267628759,
+          "7300.0": 1.1531094470355243
+        },
+        "d|L2": {
+          "365.0": 0.5000058038120703,
+          "1825.0": 0.8477779958209418,
+          "7300.0": 1.148772556763871
+        },
+        "d|L3": {
+          "365.0": 0.5000013575040633,
+          "1825.0": 0.8648901967590025,
+          "7300.0": 1.146874681891575
+        }
+      },
+      "cell_size_at_well_m": {
+        "L3": 12.5,
+        "L2": 25.0,
+        "L1": 50.0
+      },
+      "files_checked": [
+        "t16_gci_v10.json",
+        "t16_window_check_v10.json",
+        "t16_window_gci.json"
+      ],
+      "audit": {
+        "grid_peclet": 4.5,
+        "numerical_dispersivity_m": 22.0
+      }
+    }
+  },
+  "covariance": {
+    "script": "experiments/t9_window.py",
+    "function_source": "def lognormal_field(grid: Grid, spec: dict[str, Any]) -> np.ndarray:\n    \"\"\"Randomization method for a Gaussian covariance sigma^2 exp(-r^2 / l^2).\"\"\"\n    rng = np.random.default_rng(int(spec[\"seed\"]))\n    count = int(spec[\"modes\"])\n    length = float(spec[\"correlation_length_m\"])\n    wave = rng.normal(0.0, math.sqrt(2.0) / length, size=(count, 2))\n    phase = rng.uniform(0.0, 2.0 * math.pi, size=count)\n    X, Y = np.meshgrid(grid.x_centres_m, grid.y_centres_m)\n    total = np.zeros_like(X)\n    for (kx, ky), p in zip(wave, phase):\n        total += np.cos(kx * X + ky * Y + p)\n    log_k = math.log(spec[\"geometric_mean_K1_m_per_day\"]) + spec[\"sigma_lnK\"] * math.sqrt(2.0 / count) * total\n    return np.exp(log_k)\n",
+    "wave_number_draw": "each component normal with standard deviation sqrt(2)/l",
+    "covariance": "sigma^2 exp(-r^2/l^2)",
+    "l_m": 200.0,
+    "same_with_exp_minus_r2_over_2_lsq": 141.42135623730948,
+    "integral_scale_m": 177.2453850905516,
+    "correlation_at_l": 0.36787944117144233,
+    "spec": {
+      "type": "log-normal, randomization (spectral) method",
+      "formula": "ln K1(x) = ln K_g + sigma sqrt(2/N) sum_{m=1..N} cos(k_m . x + phi_m); k_m ~ N(0, (2/l^2) I) (Gaussian covariance sigma^2 exp(-|r|^2/l^2)), phi_m ~ U(0, 2 pi); evaluated at cell centres",
+      "geometric_mean_K1_m_per_day": 10.0,
+      "sigma_lnK": 1.0,
+      "correlation_length_m": 200.0,
+      "modes": 1000,
+      "seed": 12345
+    }
+  },
+  "storage_supremum": {
+    "key": "t17_storage_table.json: supremum_below_level",
+    "level": 0.05,
+    "tau": 6.107670502257593,
+    "supremum": 0.04999999999999982,
+    "R": 0.20524210197223505,
+    "Phi": 0.0,
+    "undefined_nodes": 6645,
+    "eq_20_there": 0.0498473039496341,
+    "audit": {
+      "tau": 6.108,
+      "R": 0.205,
+      "Phi": 0.0
+    }
+  },
+  "first_violation": {
+    "key_1_percent": "t17_first_violation.json: by_gamma_from_t14d_bracket (level 0.01)",
+    "violations_at_1_percent_up_to_1.3": 0,
+    "at_1_percent": [
+      {
+        "model": "M1",
+        "first_violated": {
+          "0": null,
+          "0.05": null,
+          "0.2": null,
+          "0.4": null,
+          "0.5": null
+        },
+        "max_abs_eps": {
+          "0": 0.007039959711029775,
+          "0.05": 0.007443291966817478,
+          "0.2": 0.00898494502650471,
+          "0.4": 0.00698483245320114,
+          "0.5": 0.008473243341130088
+        }
+      },
+      {
+        "model": "M2",
+        "first_violated": {
+          "0": null,
+          "0.05": null,
+          "0.2": null,
+          "0.4": null,
+          "0.5": null
+        },
+        "max_abs_eps": {
+          "0": 0.00974222895965493,
+          "0.05": 0.00974222895965493,
+          "0.2": 0.00974222895965493,
+          "0.4": 0.009742228959655153,
+          "0.5": 0.00974222895965493
+        }
+      }
+    ],
+    "first_violation_5_percent": {
+      "P": -0.004,
+      "T": 7.396015116664281,
+      "R": 0.17645993215304287,
+      "Phi": 0.0,
+      "R1": 0.0,
+      "Phi1": 0.3,
+      "gamma": 0.5,
+      "u_s": 1.2,
+      "abs_eps": 0.0500276321436679
+    },
+    "excess_over_level_pp": 0.002763214366789668,
+    "key_5_percent": "t17_first_violation.json: points/grid_node/abs_eps"
+  },
+  "fig3_grid": {
+    "key": "t18_applicability.json: rows[part = domain]/nodes_above_estimate",
+    "nodes_above_estimate": {
+      "M1, gamma 0.1": 4,
+      "M2, gamma 0.1": 2,
+      "M1, gamma 0.5": 0,
+      "M2, gamma 0.5": 0
+    },
+    "total": {
+      "M1": 4,
+      "M2": 2
+    },
+    "audit": {
+      "M1": 4,
+      "M2": 2
+    },
+    "gamma": [
+      {
+        "value": 0.1,
+        "in_factorial": false
+      },
+      {
+        "value": 0.5,
+        "in_factorial": true
+      }
+    ],
+    "Phi1_of_worst_nodes": [
+      {
+        "value": 0.0006324555320336759,
+        "in_factorial": false
+      }
+    ],
+    "axes": {
+      "Phi1_T": [
+        0.001,
+        0.0014677992676220691,
+        0.0021544346900318843,
+        0.0031622776601683794,
+        0.004641588833612777,
+        0.006812920690579608,
+        0.01,
+        0.01467799267622069,
+        0.021544346900318832,
+        0.03162277660168379,
+        0.046415888336127774,
+        0.06812920690579612,
+        0.1,
+        0.1467799267622069,
+        0.21544346900318823,
+        0.31622776601683794,
+        0.46415888336127775,
+        0.6812920690579608,
+        1.0,
+        1.467799267622069,
+        2.154434690031882,
+        3.1622776601683795,
+        4.6415888336127775,
+        6.812920690579608,
+        10.0,
+        14.677992676220676,
+        21.54434690031882,
+        31.622776601683793,
+        46.41588833612773,
+        68.12920690579608,
+        100.0,
+        146.77992676220674,
+        215.44346900318823,
+        316.22776601683796,
+        464.1588833612773,
+        681.2920690579608,
+        1000.0
+      ],
+      "tau": [
+        5.5,
+        9.945643564713917,
+        17.98469562115188,
+        32.52170404869959,
+        58.80895937917809,
+        106.34417243582638,
+        192.30204258749143,
+        347.739558607568,
+        628.8170369566946,
+        1137.0891121801485,
+        2056.196911101958,
+        3718.2184684883277,
+        5000.0
+      ],
+      "tau_in_factorial_T": [
+        {
+          "value": 5.5,
+          "in_factorial": true
+        },
+        {
+          "value": 9.945643564713917,
+          "in_factorial": true
+        },
+        {
+          "value": 17.98469562115188,
+          "in_factorial": true
+        },
+        {
+          "value": 32.52170404869959,
+          "in_factorial": true
+        },
+        {
+          "value": 58.80895937917809,
+          "in_factorial": true
+        },
+        {
+          "value": 106.34417243582638,
+          "in_factorial": true
+        },
+        {
+          "value": 192.30204258749143,
+          "in_factorial": true
+        },
+        {
+          "value": 347.739558607568,
+          "in_factorial": true
+        },
+        {
+          "value": 628.8170369566946,
+          "in_factorial": true
+        },
+        {
+          "value": 1137.0891121801485,
+          "in_factorial": true
+        },
+        {
+          "value": 2056.196911101958,
+          "in_factorial": true
+        },
+        {
+          "value": 3718.2184684883277,
+          "in_factorial": true
+        },
+        {
+          "value": 5000.0,
+          "in_factorial": true
+        }
+      ],
+      "Phi1_pairs": 481,
+      "Phi1_pairs_in_factorial": 1,
+      "Phi1_values_in_factorial": [
+        0.0002
+      ]
+    },
+    "factorial_gamma": [
+      0.0,
+      0.05,
+      0.2,
+      0.4,
+      0.5
+    ],
+    "factorial_T": [
+      5.5,
+      7.396015116664281,
+      9.945643564713917,
+      13.374205481741622,
+      17.98469562115188,
+      24.184560124117304,
+      32.52170404869959,
+      43.732911775248,
+      58.80895937917809,
+      79.08217319339941,
+      106.34417243582638,
+      143.00420125536792,
+      192.30204258749143,
+      258.5943298077283,
+      347.739558607568,
+      467.6158240224979,
+      628.8170369566946,
+      845.589147445045,
+      1137.0891121801485,
+      1529.0778659415907,
+      2056.196911101958,
+      2765.029715881538,
+      3718.2184684883277,
+      5000.0
+    ],
+    "factorial_u_s": [
+      0.02,
+      0.05,
+      0.15,
+      0.25,
+      0.4,
+      0.55,
+      0.7,
+      0.85,
+      0.95,
+      1.0
+    ],
+    "u_s": [
+      {
+        "value": 0.0,
+        "in_factorial": false
+      },
+      {
+        "value": 0.05,
+        "in_factorial": true
+      },
+      {
+        "value": 0.1,
+        "in_factorial": false
+      },
+      {
+        "value": 0.15,
+        "in_factorial": true
+      },
+      {
+        "value": 0.2,
+        "in_factorial": false
+      },
+      {
+        "value": 0.25,
+        "in_factorial": true
+      },
+      {
+        "value": 0.3,
+        "in_factorial": false
+      },
+      {
+        "value": 0.35,
+        "in_factorial": false
+      },
+      {
+        "value": 0.4,
+        "in_factorial": true
+      },
+      {
+        "value": 0.45,
+        "in_factorial": false
+      },
+      {
+        "value": 0.5,
+        "in_factorial": false
+      },
+      {
+        "value": 0.55,
+        "in_factorial": true
+      },
+      {
+        "value": 0.6,
+        "in_factorial": false
+      },
+      {
+        "value": 0.65,
+        "in_factorial": false
+      },
+      {
+        "value": 0.7,
+        "in_factorial": true
+      },
+      {
+        "value": 0.75,
+        "in_factorial": false
+      },
+      {
+        "value": 0.8,
+        "in_factorial": false
+      },
+      {
+        "value": 0.85,
+        "in_factorial": true
+      },
+      {
+        "value": 0.9,
+        "in_factorial": false
+      },
+      {
+        "value": 0.95,
+        "in_factorial": true
+      },
+      {
+        "value": 1.0,
+        "in_factorial": true
+      },
+      {
+        "value": 1.05,
+        "in_factorial": false
+      },
+      {
+        "value": 1.1,
+        "in_factorial": false
+      },
+      {
+        "value": 1.15,
+        "in_factorial": false
+      },
+      {
+        "value": 1.2,
+        "in_factorial": false
+      },
+      {
+        "value": 1.25,
+        "in_factorial": false
+      },
+      {
+        "value": 1.3,
+        "in_factorial": false
+      }
+    ],
+    "factorial_Phi1": [
+      0.0,
+      3e-06,
+      3e-05,
+      0.0002,
+      0.0005,
+      0.003,
+      0.03,
+      0.3,
+      3.0,
+      30.0
+    ],
+    "note": "on the Fig. 4 grid Phi1 follows from Phi1 tau and tau, so it is not a fixed axis"
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t19_audit_v08",
+      "description": "Series 19: values from an earlier check, recomputed here; written before the runs. The quoted values are expected values only; times in units of t_d, values dimensionless unless a unit is named",
+      "criterion_config": "t14d_confirm.json",
+      "share_f": 0.7,
+      "models": [
+        "M1",
+        "M2"
+      ],
+      "undefined_fraction": 0.01,
+      "growth_cases": {
+        "output": "t19_growth_cases",
+        "method": "exact two-reservoir solution through t14c_criteria.direct_errors with the threshold switched off; defined = u2 of M0 >= undefined_fraction; rates as in t17_growth_sign (scanned_rate for M0 and M1, quadratic_rate for M2); steady error from aquisalt.column_two_reservoir.steady_error_two_reservoir (Eq. 25)",
+        "rate_scan": {
+          "points": 20001
+        },
+        "brent_xtol": 1e-16,
+        "cases": {
+          "a": {
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.01,
+            "Phi1": 0.1,
+            "u_s": 0.0,
+            "gamma": 0.1,
+            "P": [
+              -0.01,
+              0.0,
+              0.01
+            ],
+            "tau": [
+              5.0,
+              20.0,
+              38.13,
+              60.0,
+              100.0
+            ],
+            "audit_M2_percent": {
+              "-0.01": [
+                -2.17,
+                -2.65,
+                0.61,
+                44.9,
+                3275.0
+              ],
+              "0.0": [
+                -3.07,
+                -4.11,
+                -5.21,
+                -6.52,
+                -8.88
+              ],
+              "0.01": [
+                -3.95,
+                -5.55,
+                -10.95,
+                -57.2,
+                -3242.0
+              ]
+            }
+          },
+          "b": {
+            "R": 1.0,
+            "Phi": 1.0,
+            "R1": 0.01,
+            "Phi1": 0.1,
+            "u_s": 0.3,
+            "gamma": 0.0,
+            "P": [
+              0.0
+            ],
+            "tau": [
+              5.0,
+              20.0,
+              50.0,
+              100.0
+            ],
+            "audit_M2_percent": {
+              "0.0": [
+                -1.71,
+                -0.98,
+                -0.08,
+                0.0
+              ]
+            }
+          },
+          "c": {
+            "R": 0.05,
+            "Phi": 0.0,
+            "R1": 0.0,
+            "Phi1": 1.0,
+            "u_s": 0.3,
+            "gamma": 0.0,
+            "P": [
+              0.0
+            ],
+            "tau": [
+              5.0,
+              50.0,
+              100.0
+            ],
+            "audit_M2_percent": {
+              "0.0": [
+                3.35,
+                0.41,
+                0.06
+              ]
+            },
+            "alternative": {
+              "R": 0.025,
+              "Phi": 0.025,
+              "reason": "the check gives R + Phi = 0.05 only"
+            }
+          }
+        },
+        "audit_digits": "the digits of the quoted value; equal if the computed percentage rounded to them is the quoted one"
+      },
+      "limit_background": {
+        "output": "t19_limit_background",
+        "source": "t14d_excess.json, search_both_models, f = 0.7, both models and both levels",
+        "formulas": "experiments.t17_overshoot_limit.limit_error and maximum (called, not written again); g = gamma/(1 - gamma)",
+        "maximum_grid": "the maximum block of overshoot_limit in t17_audit_checks.json",
+        "tau_for_storage_term": 5000.0,
+        "levels": [
+          0.05,
+          0.01
+        ],
+        "u_s_ratio": 0.7,
+        "audit_percent": {
+          "0.05": 5.018,
+          "0.01": 1.0043
+        },
+        "audit_Pe_prime": {
+          "plain": 0.00995,
+          "with_storage_term": 0.00989
+        }
+      },
+      "gamma_high": {
+        "output": "t19_gamma_high",
+        "status": "search after the results (post hoc), outside the tested range gamma <= 0.5",
+        "search_settings_from": "t14d_excess.json, block search; only the seed is replaced",
+        "seed": 1901,
+        "gamma": [
+          0.5,
+          0.95
+        ],
+        "other_ranges": "the random block of t14d_confirm.json",
+        "f": 0.7,
+        "audit_M2_percent": {
+          "0.05": 4.994,
+          "0.01": 0.995
+        }
+      },
+      "ulb_check": {
+        "output": "t19_ulb_check",
+        "existing_check": "experiments/t14c_factorial.py, u_lb against u1 of M0 at the node time (u_lb_against_u1_of_M0)",
+        "points": 250000,
+        "batch": 50000,
+        "seed": 1904,
+        "domain": {
+          "u_lb_min": 0.7,
+          "u_s": [
+            0.7,
+            1.0
+          ],
+          "T": [
+            5.0,
+            5000.0
+          ]
+        },
+        "draw": {
+          "Pe_prime": [
+            0.0005,
+            0.045
+          ],
+          "P_zero_share": 0.1,
+          "T": [
+            5.0,
+            5000.0
+          ],
+          "T_late": [
+            1000.0,
+            5000.0
+          ],
+          "T_late_share": 0.25,
+          "R": [
+            0.001,
+            10.0
+          ],
+          "Phi": [
+            0.0001,
+            100.0
+          ],
+          "Phi_zero_share": 0.25,
+          "R1": [
+            0.0001,
+            0.77
+          ],
+          "R1_zero_share": 0.1,
+          "Phi1": [
+            1e-06,
+            100.0
+          ],
+          "Phi1_zero_share": 0.15,
+          "gamma": [
+            0.0,
+            0.5
+          ],
+          "u_s": [
+            0.7,
+            1.0
+          ],
+          "rule": "log-uniform except gamma and u_s (uniform); direction with probability 1/2; T from T_late for the share T_late_share; points with u_lb(T) < u_lb_min are drawn again until the count is reached"
+        },
+        "times": {
+          "fractions_of_T": {
+            "min": 0.0001,
+            "max": 1.0,
+            "points": 41
+          },
+          "note": "u1 of M0 at these times t in (0, T]; u1(0) = 1"
+        },
+        "tests": {
+          "at_T": "u1(T) - u_lb(T), as in t14c_factorial",
+          "minimum_over_time": "min over t of u1(t) - u_lb(T)",
+          "pointwise": "min over t of u1(t) - u_lb(t)"
+        },
+        "tolerance": 1e-09,
+        "audit": {
+          "violations": 0,
+          "smallest_margin": 3e-07
+        }
+      },
+      "base_checks": {
+        "output": "t19_base_checks",
+        "years": 20.0,
+        "day_per_year": 365.0,
+        "masses": {
+          "file": "t14c_base_masses.json",
+          "region": "whole",
+          "model": "M0",
+          "time_day": 7300.0,
+          "key": "gross_upper_kg"
+        },
+        "semi_infinite": "M = 2 n' (c1 - c_b) sqrt(D t / pi) A; n' = nprime, D = Dprime_star (no leakage), c1 - c_b = initial c1 minus initial cprime, A = length_x_m * length_y_m of the base config",
+        "audit_kg": 2180000000.0,
+        "peclet": {
+          "heads": "t10_mf6_maps.npz, keys aquisalt|Na10|7300.0|h_m and aquisalt|Na10|7300.0|H_m (run of t10_mf6.json on base_wide10.json; the water problem is the one of t5_reduced_models.json)",
+          "velocity": "Darcy flux from the head gradient between neighbouring cell centres, K1 for the upper and T2/b2 for the lower aquifer, pore velocity v = q/n; |v| at a cell from the mean of its two faces in x and in y",
+          "D_xx": "alpha_L |v| + D* (diagonal tensor, the larger of the two directions taken as the flow direction)",
+          "central_half_width_m": 1012.5,
+          "audit": {
+            "grid_peclet": 4.5,
+            "numerical_dispersivity_m": 22.0
+          }
+        },
+        "arrival_files": [
+          "t16_gci_v10.json",
+          "t16_window_check_v10.json",
+          "t16_window_gci.json"
+        ],
+        "covariance": {
+          "script": "experiments/t9_window.py",
+          "function": "lognormal_field",
+          "config": "t9_window_v10.json"
+        },
+        "storage": {
+          "file": "t17_storage_table.json",
+          "key": "supremum_below_level",
+          "audit": {
+            "tau": 6.108,
+            "R": 0.205,
+            "Phi": 0.0
+          }
+        },
+        "first_violation": {
+          "file": "t17_first_violation.json",
+          "level_5": 0.05,
+          "audit_excess_pp": 0.003
+        },
+        "fig3_grid": {
+          "file": "t18_applicability.json",
+          "npz": "t18_applicability.npz",
+          "factorial": "factorial block of t14d_confirm.json",
+          "audit": {
+            "M1": 4,
+            "M2": 2
+          },
+          "relative_tolerance": 1e-09
+        }
+      },
+      "fig03": {
+        "output": "fig04_applicability",
+        "source": "t18_applicability",
+        "width_mm": 170.0,
+        "height_mm": 82.0,
+        "panels": {
+          "a": "max_ratio, gamma 0.1",
+          "b": "max_ratio, gamma 0.5"
+        },
+        "ratio_class_limits": [
+          0.85,
+          0.95,
+          0.99,
+          1.0
+        ],
+        "x_axis": {
+          "limits": [
+            0.5,
+            1.325
+          ]
+        },
+        "edge_of_domain_u_s": 1.0,
+        "removed": "panels c, d (share of nodes meeting the criterion), after an earlier check"
+      },
+      "fig04": {
+        "figure": "results/figures/fig03_growth_en.png",
+        "rule": "redraw with four Okabe-Ito colours only if the figure does not already have four distinguishable series"
+      },
+      "figure_dir": "results/figures"
+    },
+    "git_commit": "2e5bdf8516f37d81c1ebafe0bb45473e2417ce8e-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-22T19:53:40.382718+00:00",
+    "wall_time_s": 0.15979690000131086
+  }
+}

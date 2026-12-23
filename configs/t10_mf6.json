@@ -1,0 +1,157 @@
+{
+  "name": "t10_mf6",
+  "description": "T10: code-to-code comparison with MODFLOW 6 GWF + GWT (Langevin et al. 2022, USGS TM 6-A61); base scenario, the aquitard as N_a model layers",
+  "base_config": "base_wide10.json",
+  "transport": {
+    "fields": {
+      "n1": 0.15,
+      "n2": 0.25,
+      "b2_m": 20.0,
+      "nprime": 0.45,
+      "alpha_L1_m": 10.0,
+      "alpha_T1_m": 1.0,
+      "alpha_L2_m": 10.0,
+      "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-05,
+      "Dstar2_m2_per_day": 8.64e-05,
+      "alphaprime_z_m": 0.05,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": 5.0,
+      "c2_g_per_l": 0.5,
+      "cprime_g_per_l": 0.5
+    },
+    "recharge_concentration_g_per_l": 1.0,
+    "boundary_inflow_concentration_g_per_l": {
+      "upper": 5.0,
+      "lower": 0.5
+    },
+    "injection_concentration_g_per_l": 0.0,
+    "aquitard": {
+      "M_min": 10,
+      "M_rule": "peclet_only"
+    },
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal"
+  },
+  "time": {
+    "output_days": [
+      365.0,
+      1825.0,
+      7300.0
+    ],
+    "max_step_day": 5.0,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    },
+    "max_picard_iterations": 100
+  },
+  "mf6": {
+    "aquitard_Ss_per_m": 0.0,
+    "upper_Ss_per_m": 0.0,
+    "horizon_k33_equals_kh": true,
+    "cell_averaging": "AMT-HMK",
+    "boundary": "GHB on the edge cells, conductance T dy / (dx / 2) with the initial saturated thickness of the upper layer (the package uses the current one)",
+    "ims": {
+      "gwf_outer_dvclose": 1e-09,
+      "gwf_inner_dvclose": 1e-10,
+      "gwf_inner_rclose": 1e-06,
+      "gwt_outer_dvclose": 1e-10,
+      "gwt_inner_dvclose": 1e-11,
+      "gwt_inner_rclose": 1e-08,
+      "outer_maximum": 200,
+      "inner_maximum": 500
+    }
+  },
+  "cases": [
+    {
+      "label": "Na5",
+      "Na": 5,
+      "advection": "UPSTREAM",
+      "xt3d": false,
+      "kh_factor": 1.0
+    },
+    {
+      "label": "Na10",
+      "Na": 10,
+      "advection": "UPSTREAM",
+      "xt3d": false,
+      "kh_factor": 1.0
+    },
+    {
+      "label": "Na20",
+      "Na": 20,
+      "advection": "UPSTREAM",
+      "xt3d": false,
+      "kh_factor": 1.0
+    },
+    {
+      "label": "Na10_tvd",
+      "Na": 10,
+      "advection": "TVD",
+      "xt3d": false,
+      "kh_factor": 1.0
+    },
+    {
+      "label": "Na10_xt3d",
+      "Na": 10,
+      "advection": "UPSTREAM",
+      "xt3d": true,
+      "kh_factor": 1.0
+    },
+    {
+      "label": "Na10_kh10",
+      "Na": 10,
+      "advection": "UPSTREAM",
+      "xt3d": false,
+      "kh_factor": 10.0
+    },
+    {
+      "label": "Na10_G10",
+      "Na": 10,
+      "Ng": 10,
+      "horizon_ratio": 1.5,
+      "advection": "UPSTREAM",
+      "xt3d": false,
+      "kh_factor": 1.0,
+      "gwf_ims_override": {
+        "gwf_outer_dvclose": 1e-08,
+        "gwf_inner_dvclose": 1e-09,
+        "gwf_inner_rclose": 0.001,
+        "preconditioner_levels": 7,
+        "preconditioner_drop_tolerance": 1e-08,
+        "gwf_rclose_strict": false,
+        "under_relaxation": "NONE",
+        "backtracking_number": 0
+      },
+      "gwf_ims_override_note": "first run (11.12.2026) failed in the first time step: with STRICT the outer iteration needs the first inner iteration to meet inner_dvclose 1e-10, but the head change stays at 5e-10..8e-10 m and the residual at 1.5e-4..1.8e-4 m3/d (round-off floor with the 0.18 m layers next to the aquitard and 45..2000 m cells; flows ~1e3 m3/d). inner_dvclose 1e-9, inner_rclose 1e-3 m3/d and ILUT (levels 7, drop 1e-8) converge. Second run (16.12.2026) failed in stress period 15 (dt 1.28 d): the outer head change stayed at 1.2e-9..1.8e-9 m for 190 outer iterations (round-off floor above outer_dvclose 1e-9). outer_dvclose 1e-8 m alone did not help (third run 16.12.2026: period 8 with 85+ outer iterations, head change 1e-8..2.5e-7 m, inner iterations at the 500 limit). 25-period tests on copies of the input files: without under-relaxation and backtracking but with STRICT, period 7 failed; without STRICT as well, all 25 periods converged in 2-5 outer iterations, PERCENT DISCREPANCY 0.00. Used for this case only: rclose without STRICT, UNDER_RELAXATION NONE, BACKTRACKING_NUMBER 0, outer_dvclose 1e-8"
+    }
+  ],
+  "cases_note": "Ng = 1 (one MF6 layer per horizon) unless given; Na10_G10: each horizon as 10 layers growing by 1.5 away from the aquitard (thinnest 0.18 m in the upper, 0.18 m in the lower horizon), to show the part of the J+ and J- difference that comes from the horizon vertical resistance (T10c)",
+  "consistency": {
+    "concentration_g_per_l": 2.0,
+    "E0_m_per_day": 0.0,
+    "output_days": [
+      30.0,
+      365.0
+    ],
+    "Na": 10,
+    "note": "evaporation off: with E > 0 the evaporated water leaves its salt and c rises above 2 in both models"
+  },
+  "refinement": {
+    "base_config": "base.json",
+    "dx_values_m": [
+      45.0,
+      15.0
+    ],
+    "Na": 10,
+    "note": "Delta-x refinement on the 2025 m domain (uniform grid; the well stays at a cell centre for 45 and 15 m): does the aquisalt - MF6 difference shrink with the horizontal grid? Same salt and time blocks as the cases"
+  },
+  "central_half_width_m": 1012.5,
+  "parallel_processes": 4,
+  "workspace": "results/mf6/t10"
+}

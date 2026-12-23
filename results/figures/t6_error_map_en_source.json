@@ -1,0 +1,96 @@
+{
+  "figure": "results/figures/t6_error_map_en.png",
+  "script": "experiments/t6_error_map.py --figure-only",
+  "sources": [
+    {
+      "file": "results/json/t6_error_map.json",
+      "sha256": "8f4c2cfe46502070864bbaee409ffcbc4ac650bee24dc55a129b8e12953ff4a8"
+    },
+    {
+      "file": "results/json/t6_eps_check.json",
+      "sha256": "72fa2e01e12b47887c6c17d3daaa5eb5090d0e172b473dbb6519d869bad46b78"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "R": 0.45,
+    "Phi": 1.0,
+    "Pe_range": [
+      0.01,
+      100.0
+    ],
+    "t_over_td_range": [
+      0.001,
+      10.0
+    ],
+    "panels": {
+      "M1|down": {
+        "share_abs_eps_le_1pct": 0.038,
+        "share_abs_eps_le_5pct": 0.117,
+        "share_negative": 0.533,
+        "Pe_max_abs_eps_le_1pct_all_times": 0.014677992676220698,
+        "Pe_max_abs_eps_le_5pct_all_times": 0.06812920690579612,
+        "undefined_nodes": 467,
+        "nodes": 1000,
+        "shares_over": "defined nodes counted, divided by all nodes of the map",
+        "min_abs_eps_defined": 0.005053246556427857
+      },
+      "M2|down": {
+        "share_abs_eps_le_1pct": 0.021,
+        "share_abs_eps_le_5pct": 0.063,
+        "share_negative": 0.382,
+        "Pe_max_abs_eps_le_1pct_all_times": null,
+        "Pe_max_abs_eps_le_5pct_all_times": null,
+        "undefined_nodes": 467,
+        "nodes": 1000,
+        "shares_over": "defined nodes counted, divided by all nodes of the map",
+        "min_abs_eps_defined": 1.998930665644882e-05
+      },
+      "M3_double|down": {
+        "share_abs_eps_le_1pct": 0.001,
+        "share_abs_eps_le_5pct": 0.008,
+        "share_negative": 0.263,
+        "Pe_max_abs_eps_le_1pct_all_times": null,
+        "Pe_max_abs_eps_le_5pct_all_times": null,
+        "undefined_nodes": 467,
+        "nodes": 1000,
+        "shares_over": "defined nodes counted, divided by all nodes of the map",
+        "min_abs_eps_defined": 0.004685750092987251
+      },
+      "M1|up": {
+        "share_abs_eps_le_1pct": 0.038,
+        "share_abs_eps_le_5pct": 0.112,
+        "share_negative": 0.0,
+        "Pe_max_abs_eps_le_1pct_all_times": 0.014677992676220698,
+        "Pe_max_abs_eps_le_5pct_all_times": 0.06812920690579612,
+        "undefined_nodes": 715,
+        "nodes": 1000,
+        "shares_over": "defined nodes counted, divided by all nodes of the map",
+        "min_abs_eps_defined": 0.005082909946371315
+      },
+      "M2|up": {
+        "share_abs_eps_le_1pct": 0.006,
+        "share_abs_eps_le_5pct": 0.037,
+        "share_negative": 0.0,
+        "Pe_max_abs_eps_le_1pct_all_times": null,
+        "Pe_max_abs_eps_le_5pct_all_times": null,
+        "undefined_nodes": 715,
+        "nodes": 1000,
+        "shares_over": "defined nodes counted, divided by all nodes of the map",
+        "min_abs_eps_defined": 0.0065834049098889924
+      },
+      "M3_double|up": {
+        "share_abs_eps_le_1pct": 0.0,
+        "share_abs_eps_le_5pct": 0.0,
+        "share_negative": 0.0,
+        "Pe_max_abs_eps_le_1pct_all_times": null,
+        "Pe_max_abs_eps_le_5pct_all_times": null,
+        "undefined_nodes": 715,
+        "nodes": 1000,
+        "shares_over": "defined nodes counted, divided by all nodes of the map",
+        "min_abs_eps_defined": 0.5363650089052845
+      }
+    }
+  }
+}

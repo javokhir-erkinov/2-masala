@@ -1,0 +1,14 @@
+{
+  "name": "t3_m_jplus",
+  "purpose": "Supplement to T3. In the base scenario the T3 indicators (J-, lower-layer salt mass, c2 in the well cell) hardly depend on M, because leakage is upward in most cells and the salt of the upper layer does not reach the aquitard bottom within 1000 days. This run records the aquitard top flux J+ and the mean c', which do depend on M, on a coarser grid.",
+  "base_config": "t3_convergence.json",
+  "dx_m": 50.0,
+  "tau_day": 2.5,
+  "M": [5, 10, 20, 40, 80, 160],
+  "schemes": ["exponential", "upwind"],
+  "well_xy_m": [1025.0, 1025.0],
+  "M_rule": "peclet_only",
+  "M_rule_note": "The M family needs the given M; the default rule (auto) adds the time term, which raises M = 5-40 to 55 for the exponential scheme (README, number of sublayers).",
+  "well_note": "The base well (1000, 1000) lies on a cell face for dx = 50 m, which aquisalt now rejects (grid.well_cell); the well is moved to the centre of the adjacent cell. The earlier result with the well on the face stays in results/json/t3_m_jplus.json; this run writes t3_m_jplus_centre.json.",
+  "parallel_processes": 6
+}

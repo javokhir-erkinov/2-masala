@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aquisalt"
+version = "1.2.0"
+description = "Coupled two-layer groundwater flow and salt transport through an aquitard"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Javokhir Erkinov"}]
+requires-python = ">=3.15"
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+    "pillow==13.0.0",
+    "fonttools==4.68.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+# MODFLOW 6 comparison only; the mf6 executable (6.8.2) is installed separately with get-modflow.
+modflow = ["flopy==3.12.0"]
+# Control of the numerical Laplace inversion (experiments t14_formula_map, t14a_column_settings, t14b_two_reservoir).
+control = ["mpmath==1.4.1"]
+
+[tool.setuptools]
+packages = ["aquisalt", "aquisalt.reference"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

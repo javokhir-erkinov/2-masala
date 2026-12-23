@@ -1,0 +1,25 @@
+{
+  "name": "t6b_column",
+  "description": "One vertical column, MODFLOW 6 BUY against the aquisalt density leakage. (1) hydrostatic equilibrium (no flow, three different concentrations); (2) steady leakage with fixed h and H for several h - H and two contrasts. Geometry and K from the T10 model (t10_mf6.json -> base_wide10.json).",
+  "t10_config": "t10_mf6.json",
+  "epsilon_m3_per_kg": 7.143e-4,
+  "rho0_kg_per_m3": 1000.0,
+  "Na": 10,
+  "Ng": 10,
+  "column_area_m2": 1.0,
+  "water_table_m": 20.0,
+  "z_H_definition": "mid",
+  "z_H_definition_note": "aquisalt H is the head of the lower horizon (horizontal flow T2 grad H, Dupuit); with uniform c2 in hydrostatic state the freshwater head is linear in z, so its depth average equals its value at mid-depth: z_H = z_b - b2/2. 'top' (z_H = z_b) and 'bottom' are reported too.",
+  "z_H_alternatives": ["top", "mid", "bottom"],
+  "hydrostatic": {"c1_g_per_l": 20.0, "cprime_g_per_l": 10.0, "c2_g_per_l": 0.5},
+  "column_cases": {
+    "head_differences_m": [0.0, 0.05, 0.5],
+    "contrasts": [
+      {"label": "dc4.5", "c1_g_per_l": 5.0, "cprime_g_per_l": 0.5, "c2_g_per_l": 0.5},
+      {"label": "dc20", "c1_g_per_l": 20.5, "cprime_g_per_l": 0.5, "c2_g_per_l": 0.5}
+    ],
+    "note": "h - H is the aquisalt head difference (h: water table; H: freshwater head at z_H). MF6: CHD in every upper layer (hydraulic head = h, uniform c1) and in every lower layer (hydraulic head (H + eps c2 z_H)/(1 + eps c2), uniform c2); GWT concentrations fixed with CNC in all cells; steady GWF."
+  },
+  "mf6_ims": {"outer_dvclose": 1e-11, "inner_dvclose": 1e-12, "inner_rclose": 1e-10, "outer_maximum": 200, "inner_maximum": 500},
+  "workspace": "results/mf6/t6b"
+}

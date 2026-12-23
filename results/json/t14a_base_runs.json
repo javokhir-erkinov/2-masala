@@ -1,0 +1,267 @@
+{
+  "description": "Series 14a: M0, M1, M2 and M2a in the base scenario (base_wide10, 20 years) with the single indicator",
+  "derived": {},
+  "geometry": {
+    "base": {
+      "leakage_factor_B_m": 1732.0508075688772,
+      "half_width_over_B": 10.002593413710267
+    }
+  },
+  "conditions_hold": {
+    "base": {
+      "confined_every_step": true,
+      "h_below_surface_every_step": true,
+      "balances_within_limit": true
+    }
+  },
+  "runs": {
+    "base": {
+      "M0": {
+        "steps": 1482,
+        "max_water_relative_residual": 9.98377799987793e-11,
+        "max_salt_relative_residual": 1.2408879732660958e-12,
+        "max_water_cell_consistency_residual": 1.994592144779074e-12,
+        "max_salt_relative_linear_residual": 2.409412406028739e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 23.05050689840907,
+        "min_surface_margin_m": 2.000333048356893,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.4999999999999037,
+        "M_final": 545,
+        "wall_time_s": 4737.347067699999,
+        "M_initial": 545
+      },
+      "M1": {
+        "steps": 1482,
+        "max_water_relative_residual": 9.98377799987793e-11,
+        "max_salt_relative_residual": 1.2311115350113555e-12,
+        "max_water_cell_consistency_residual": 1.994592144779074e-12,
+        "max_salt_relative_linear_residual": 2.572899994480203e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 23.05050689840907,
+        "min_surface_margin_m": 2.000333048356893,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.4489088230997116,
+        "M_final": 545,
+        "wall_time_s": 4737.375753599999,
+        "M_initial": 545
+      },
+      "M2": {
+        "steps": 1482,
+        "max_water_relative_residual": 9.98377799987793e-11,
+        "max_salt_relative_residual": 2.886409324124982e-11,
+        "max_water_cell_consistency_residual": 1.994592144779074e-12,
+        "max_salt_relative_linear_residual": 2.9651264853671703e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 23.05050689840907,
+        "min_surface_margin_m": 2.000333048356893,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.49585721459845333,
+        "M_final": 545,
+        "wall_time_s": 1812.3390503,
+        "M_initial": 545
+      },
+      "M2a": {
+        "steps": 1482,
+        "max_water_relative_residual": 9.98377799987793e-11,
+        "max_salt_relative_residual": 5.091540429379798e-11,
+        "max_water_cell_consistency_residual": 1.994592144779074e-12,
+        "max_salt_relative_linear_residual": 2.954615269829265e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 23.05050689840907,
+        "min_surface_margin_m": 2.000333048356893,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.5000006973098456,
+        "M_final": 545,
+        "wall_time_s": 4725.099774099999,
+        "M_initial": 545
+      }
+    }
+  },
+  "configs_used": {
+    "base": {
+      "name": "t5_reduced_models",
+      "grid_note": "domain widened to 34650 m (half-width 17325 m = 10.0 B, B = sqrt(T2 b'/K') = 1732 m); the central 2025 m keeps the 45 m cells of configs/base.json, outside cells grow geometrically (ratio <= 1.2); well at the centre cell",
+      "domain": {
+        "length_x_m": 34650.0,
+        "length_y_m": 34650.0,
+        "dx_m": {
+          "type": "symmetric_geometric",
+          "central_spacing_m": 45.0,
+          "central_width_m": 2025.0,
+          "max_growth_ratio": 1.2
+        },
+        "dy_m": {
+          "type": "symmetric_geometric",
+          "central_spacing_m": 45.0,
+          "central_width_m": 2025.0,
+          "max_growth_ratio": 1.2
+        }
+      },
+      "fields": {
+        "K1_m_per_day": 10.0,
+        "Sy": 0.15,
+        "z1_m": 0.0,
+        "zs_m": 22.0,
+        "Kprime_m_per_day": 0.001,
+        "bprime_m": 5.0,
+        "T2_m2_per_day": 600.0,
+        "S2": 0.0001
+      },
+      "initial": {
+        "h_m": 20.0,
+        "H_m": 20.0
+      },
+      "boundaries": {
+        "upper": {
+          "west": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "east": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "south": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "north": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          }
+        },
+        "lower": {
+          "west": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "east": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "south": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "north": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          }
+        }
+      },
+      "forcing": {
+        "recharge_m_per_day": 0.0005,
+        "evaporation": {
+          "E0_m_per_day": 0.003,
+          "delta_critical_m": 3.0,
+          "nu": 1.0
+        },
+        "wells": [
+          {
+            "layer": "lower",
+            "x_m": 17325.0,
+            "y_m": 17325.0,
+            "rate_m3_per_day": 1000.0
+          }
+        ]
+      },
+      "time": {
+        "output_days": [
+          10.0,
+          30.0,
+          100.0,
+          365.0,
+          1000.0,
+          1825.0,
+          3650.0,
+          5475.0,
+          7300.0
+        ],
+        "max_step_day": 5.0,
+        "step_schedule": {
+          "type": "geometric",
+          "first_step_day": 0.1,
+          "growth_ratio": 1.2
+        },
+        "max_picard_iterations": 100
+      },
+      "transport": {
+        "fields": {
+          "n1": 0.15,
+          "n2": 0.25,
+          "b2_m": 20.0,
+          "nprime": 0.45,
+          "alpha_L1_m": 10.0,
+          "alpha_T1_m": 1.0,
+          "alpha_L2_m": 10.0,
+          "alpha_T2_m": 1.0,
+          "Dstar1_m2_per_day": 8.64e-05,
+          "Dstar2_m2_per_day": 8.64e-05,
+          "alphaprime_z_m": 0.05,
+          "Dprime_star_m2_per_day": 8.64e-05,
+          "H_reference_m": 20.0
+        },
+        "initial": {
+          "c1_g_per_l": 5.0,
+          "c2_g_per_l": 0.5,
+          "cprime_g_per_l": 0.5
+        },
+        "recharge_concentration_g_per_l": 1.0,
+        "boundary_inflow_concentration_g_per_l": {
+          "upper": 5.0,
+          "lower": 0.5
+        },
+        "injection_concentration_g_per_l": 0.0,
+        "aquitard": {
+          "M_min": 20,
+          "M_rule": "auto"
+        },
+        "advection": "upwind",
+        "dispersion_tensor": "diagonal",
+        "t_min_report_days": 10.0
+      }
+    }
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t14a_base_models",
+      "description": "Series 14a: M0, M1, M2 and M2a in the base scenario (base_wide10, 20 years) with the single indicator",
+      "base_salt_config": "t5_reduced_models.json",
+      "models": [
+        "M0",
+        "M1",
+        "M2",
+        "M2a"
+      ],
+      "report_days": [
+        365.0,
+        1825.0,
+        7300.0
+      ],
+      "central_width_m": 2025.0,
+      "indicators": {
+        "eps_Delta": "(sum dm2_Mk - sum dm2_M0) / sum dm2_M0 over the region, dm2 = n2 b2 (c2 - c2(0)) A; denominator dm2 of M0",
+        "gross_lower_kg": "time integral of the sum over columns with q_L > 0 of max(J-, 0) A; denominator the M0 value",
+        "gross_upper_kg": "time integral of the sum over all columns of max(J+, 0) A; denominator the M0 value",
+        "c2_well": "c2 of the well cell at 20 years and its smallest value over the steps; denominator the M0 value"
+      },
+      "constant_concentration_source": "t18_rule.json, self_checks (base.json grid, 2 g/l, no evaporation, 1 year)",
+      "earlier_result": "t5_reduced_models.json"
+    },
+    "git_commit": "ae267640583d805bfc6d591982a53544e928c92c",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-19T18:36:45.402953+00:00",
+    "wall_time_s": 4738.9448178
+  }
+}

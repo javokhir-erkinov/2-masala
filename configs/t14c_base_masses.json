@@ -1,0 +1,17 @@
+{
+  "name": "t14c_base_masses",
+  "description": "Series 14c: salt masses of the base scenario from the stored runs of series 14a",
+  "source": "t14a_base_models.json",
+  "source_runs": "t14a_base_runs.json",
+  "days": [365.0, 1825.0, 7300.0],
+  "models": ["M0", "M1", "M2", "M2a"],
+  "regions": {"whole": "whole area", "central": "central square 2025 x 2025 m"},
+  "quantities": {
+    "dm2_kg": "change of the salt of the lower layer, n2 b2 (c2 - c2(0)) A",
+    "gross_lower_kg": "gross salt delivered to the lower layer where the leakage is downward",
+    "gross_upper_kg": "gross salt that entered the aquitard from above",
+    "aquitard_change_kg": "net salt through the upper face minus net salt through the lower face",
+    "c2_well_g_per_l": "c2 of the well cell; values at 1 and 5 years from the stored runs"
+  },
+  "ratio_rule": "ratio to M0 only if dm2 of M0 is positive"
+}

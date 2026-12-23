@@ -1,0 +1,262 @@
+{
+  "name": "t7_evap_pumping",
+  "description": "T7 (E0 = 0.5, 1, 1.5 mm/day added; E0 = 0 kept but outside the model applicability when h > zs): evaporation, depth to the surface and pumping, base scenario, 20 years (one parameter changed at a time)",
+  "base_config": "base_wide10.json",
+  "transport": {
+    "fields": {
+      "n1": 0.15,
+      "n2": 0.25,
+      "b2_m": 20.0,
+      "nprime": 0.45,
+      "alpha_L1_m": 10.0,
+      "alpha_T1_m": 1.0,
+      "alpha_L2_m": 10.0,
+      "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-05,
+      "Dstar2_m2_per_day": 8.64e-05,
+      "alphaprime_z_m": 0.05,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": 5.0,
+      "c2_g_per_l": 0.5,
+      "cprime_g_per_l": 0.5
+    },
+    "recharge_concentration_g_per_l": 1.0,
+    "boundary_inflow_concentration_g_per_l": {
+      "upper": 5.0,
+      "lower": 0.5
+    },
+    "injection_concentration_g_per_l": 0.0,
+    "aquitard": {
+      "M_min": 20,
+      "M_rule": "auto"
+    },
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal"
+  },
+  "time": {
+    "output_days": [
+      30.0,
+      100.0,
+      365.0,
+      1000.0,
+      1825.0,
+      3650.0,
+      5475.0,
+      7300.0
+    ],
+    "max_step_day": 5.0,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    },
+    "max_picard_iterations": 100
+  },
+  "central_half_width_m": 1012.5,
+  "c2_limit_g_per_l": 1.0,
+  "c2_limit_note": "1 g/l, an approximate drinking-water limit (assumed)",
+  "variants": [
+    {
+      "label": "base",
+      "group": "base",
+      "overrides": []
+    },
+    {
+      "label": "E0_0",
+      "group": "E0_mm_per_day",
+      "overrides": [
+        {
+          "path": [
+            "forcing",
+            "evaporation",
+            "E0_m_per_day"
+          ],
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "label": "E0_6",
+      "group": "E0_mm_per_day",
+      "overrides": [
+        {
+          "path": [
+            "forcing",
+            "evaporation",
+            "E0_m_per_day"
+          ],
+          "value": 0.006
+        }
+      ]
+    },
+    {
+      "label": "E0_0.5",
+      "group": "E0_mm_per_day",
+      "overrides": [
+        {
+          "path": [
+            "forcing",
+            "evaporation",
+            "E0_m_per_day"
+          ],
+          "value": 0.0005
+        }
+      ]
+    },
+    {
+      "label": "E0_1",
+      "group": "E0_mm_per_day",
+      "overrides": [
+        {
+          "path": [
+            "forcing",
+            "evaporation",
+            "E0_m_per_day"
+          ],
+          "value": 0.001
+        }
+      ]
+    },
+    {
+      "label": "E0_1.5",
+      "group": "E0_mm_per_day",
+      "overrides": [
+        {
+          "path": [
+            "forcing",
+            "evaporation",
+            "E0_m_per_day"
+          ],
+          "value": 0.0015
+        }
+      ]
+    },
+    {
+      "label": "zs_minus_h0_1",
+      "group": "zs_minus_h0_m",
+      "overrides": [
+        {
+          "path": [
+            "fields",
+            "zs_m"
+          ],
+          "value": 21.0
+        }
+      ]
+    },
+    {
+      "label": "zs_minus_h0_4",
+      "group": "zs_minus_h0_m",
+      "overrides": [
+        {
+          "path": [
+            "fields",
+            "zs_m"
+          ],
+          "value": 24.0
+        }
+      ]
+    },
+    {
+      "label": "Q2_0",
+      "group": "Q2_m3_per_day",
+      "overrides": [
+        {
+          "path": [
+            "forcing",
+            "wells",
+            0,
+            "rate_m3_per_day"
+          ],
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "label": "Q2_500",
+      "group": "Q2_m3_per_day",
+      "overrides": [
+        {
+          "path": [
+            "forcing",
+            "wells",
+            0,
+            "rate_m3_per_day"
+          ],
+          "value": 500.0
+        }
+      ]
+    },
+    {
+      "label": "Q2_2000",
+      "group": "Q2_m3_per_day",
+      "overrides": [
+        {
+          "path": [
+            "forcing",
+            "wells",
+            0,
+            "rate_m3_per_day"
+          ],
+          "value": 2000.0
+        }
+      ]
+    },
+    {
+      "label": "Kprime_x0.1",
+      "group": "Kprime_factor",
+      "overrides": [
+        {
+          "path": [
+            "fields",
+            "Kprime_m_per_day"
+          ],
+          "value": 0.0001
+        }
+      ]
+    },
+    {
+      "label": "Kprime_x10",
+      "group": "Kprime_factor",
+      "overrides": [
+        {
+          "path": [
+            "fields",
+            "Kprime_m_per_day"
+          ],
+          "value": 0.01
+        }
+      ]
+    }
+  ],
+  "base_values": {
+    "E0_mm_per_day": 3.0,
+    "zs_minus_h0_m": 2.0,
+    "Q2_m3_per_day": 1000.0,
+    "Kprime_factor": 1.0
+  },
+  "variant_values": {
+    "E0_0": 0.0,
+    "E0_6": 6.0,
+    "E0_0.5": 0.5,
+    "E0_1": 1.0,
+    "E0_1.5": 1.5,
+    "zs_minus_h0_1": 1.0,
+    "zs_minus_h0_4": 4.0,
+    "Q2_0": 0.0,
+    "Q2_500": 500.0,
+    "Q2_2000": 2000.0,
+    "Kprime_x0.1": 0.1,
+    "Kprime_x10": 10.0
+  },
+  "parallel_processes": 6,
+  "notes": [
+    "salt as configs/t5_reduced_models.json (T3): c1 = 5, c2 = c' = 0.5, c_R = 1 g/l",
+    "t_min_report_days = first output time (30 days)",
+    "the base value of each parameter is the base run (E0 = 3 mm/day, zs - h0 = 2 m, Q2 = 1000 m3/day, K' = 0.001 m/day)",
+    "a variant with h > zs in any cell at any step is marked outside the model applicability (no surface drainage in the model)"
+  ]
+}

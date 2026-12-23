@@ -1,0 +1,56 @@
+{
+  "name": "t11b_sudicky",
+  "source": "Sudicky, Gillham, Frind 1985 laboratory conditions (T11b)",
+  "laboratory": {
+    "sand_layer_thickness_m": 0.03,
+    "silt_layer_thickness_m": 0.085,
+    "length_m": 1.0,
+    "K_sand_m_per_s": 2.3e-04,
+    "K_silt_m_per_s": 6e-08,
+    "silt_porosity": 0.36,
+    "sand_velocity_m_per_day": [0.1, 0.5],
+    "chloride_g_per_l": 0.1
+  },
+  "assumed_values": {
+    "sand_porosity": 0.36,
+    "sand_alpha_L_m": 0.1,
+    "chloride_Dstar_m2_per_s": 1.57e-09,
+    "silt_tortuosity": 0.74,
+    "note": "Assumed values, taken from the T1 parameter set (configs/t1_liu.json); they are NOT the laboratory values of Sudicky et al. (1985). Verification only: the reference and the model use the same values."
+  },
+  "representation": {
+    "lower_layer": "sand half-thickness b2 = 0.015 m (symmetry plane at the sand centre)",
+    "aquitard": "silt, b' = 0.085 m, no advection (K' tiny, qL ~ 0), D'_z = tortuosity * D*",
+    "upper_layer": "near-zero capacity W1 = Sy (h - z1) and no horizontal transport, i.e. a no-flux boundary at the outer side of the silt",
+    "upper_Sy": 1e-06,
+    "upper_saturated_thickness_m": 0.001,
+    "upper_n1": 1e-06,
+    "upper_K1_m_per_day": 1e-06,
+    "Kprime_m_per_day": 1e-12,
+    "base_head_m": 0.0,
+    "base_head_note": "heads are relative; level 0 m avoids rounding of the small head drop (20 m gave relative water balance residuals ~1e-10)",
+    "numerical_length_m": 3.0,
+    "width_m": 0.01,
+    "aquitard_M": 32,
+    "aquitard_scheme": "exponential"
+  },
+  "cases": [
+    {
+      "v_m_per_day": 0.1,
+      "output_days": [1.0, 2.0, 5.0, 10.0, 15.0, 20.0, 30.0, 50.0],
+      "max_step_day": 0.02,
+      "first_step_day": 0.001
+    },
+    {
+      "v_m_per_day": 0.5,
+      "output_days": [0.5, 1.0, 2.0, 3.0, 5.0, 10.0, 20.0],
+      "max_step_day": 0.004,
+      "first_step_day": 0.0002
+    }
+  ],
+  "observation_x_m": 1.0,
+  "dx_family_m": [0.02, 0.01, 0.005],
+  "tau_factor_family": [4.0, 2.0, 1.0],
+  "fine": {"dx_m": 0.005, "tau_factor": 1.0},
+  "laplace": {"primary": "dehoog", "dehoog_terms": 20, "check": "euler", "euler_terms": 20, "talbot_terms": 32}
+}

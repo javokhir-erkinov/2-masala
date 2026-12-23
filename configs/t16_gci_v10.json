@@ -1,0 +1,61 @@
+{
+  "name": "t16_gci",
+  "description": "T16 heterogeneous case with the area-fraction window (configs/t9_window_v10.json) on L1, L2, L3; homogeneous runs as in t16_gci.json (same inputs, read from the cache)",
+  "scenario_config": "t9_window.json",
+  "output_days": [
+    365.0,
+    1825.0,
+    7300.0
+  ],
+  "first_step_day": 0.1,
+  "growth_ratio": 1.2,
+  "central_width_m": 2025.0,
+  "max_growth_ratio": 1.2,
+  "levels": [
+    {
+      "label": "L1",
+      "central_spacing_m": 50.0,
+      "M": 10,
+      "max_step_day": 10.0
+    },
+    {
+      "label": "L2",
+      "central_spacing_m": 25.0,
+      "M": 20,
+      "max_step_day": 5.0
+    },
+    {
+      "label": "L3",
+      "central_spacing_m": 12.5,
+      "M": 40,
+      "max_step_day": 2.5
+    }
+  ],
+  "levels_note": "the grid generator makes the central cell count odd (well at a cell centre): 41 x 50 m, 81 x 25 m, 163 x 12.5 m; the actual cell ratios r21, r32 are used in the GCI formulas (Celik et al. 2008 procedure for non-constant r)",
+  "M_rule": "peclet_only",
+  "M_rule_note": "M = M_min of the level unless ceil(max Pe'/4) is larger (recorded per run)",
+  "finest_limit_hours": 8.0,
+  "finest_fallback": {
+    "rule": "if the L3 run is estimated above finest_limit_hours, L3 keeps the L2 cell widths outside the central uniform region and only the central region is refined (163 cells over the L2 central width)",
+    "estimate": "wall time of the first trial_days of the L3 run scaled by the number of steps"
+  },
+  "trial_days": 30.0,
+  "metrics": [
+    "cum_J_minus_net_kg",
+    "lower_mass_kg",
+    "c2_well_g_per_l"
+  ],
+  "metrics_note": "at 20 years: cumulative net salt flux into the lower layer J- (kg), salt mass of the lower layer (kg), c2 of the well cell (g/l, a cell mean, its size changes with the grid: see T17)",
+  "Fs": 1.25,
+  "heterogeneous_case": {
+    "label": "d_heterogeneous_K1_and_window",
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ]
+  },
+  "central_half_width_m": 1012.5,
+  "parallel_processes": 4,
+  "window_config": "t9_window_v10.json"
+}

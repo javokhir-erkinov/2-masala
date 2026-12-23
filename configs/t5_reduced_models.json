@@ -1,0 +1,77 @@
+{
+  "name": "t5_reduced_models",
+  "description": "T5: reduced aquitard salt-exchange models on configs/base.json (water) with the salt of T3; 20 years",
+  "base_config": "base_wide10.json",
+  "transport": {
+    "fields": {
+      "n1": 0.15,
+      "n2": 0.25,
+      "b2_m": 20.0,
+      "nprime": 0.45,
+      "alpha_L1_m": 10.0,
+      "alpha_T1_m": 1.0,
+      "alpha_L2_m": 10.0,
+      "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-05,
+      "Dstar2_m2_per_day": 8.64e-05,
+      "alphaprime_z_m": 0.05,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": 5.0,
+      "c2_g_per_l": 0.5,
+      "cprime_g_per_l": 0.5
+    },
+    "recharge_concentration_g_per_l": 1.0,
+    "boundary_inflow_concentration_g_per_l": {
+      "upper": 5.0,
+      "lower": 0.5
+    },
+    "injection_concentration_g_per_l": 0.0,
+    "aquitard": {
+      "M_min": 20,
+      "M_rule": "auto"
+    },
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal",
+    "t_min_report_days": 10.0
+  },
+  "time": {
+    "output_days": [
+      10.0,
+      30.0,
+      100.0,
+      365.0,
+      1000.0,
+      1825.0,
+      3650.0,
+      5475.0,
+      7300.0
+    ],
+    "max_step_day": 5.0,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    },
+    "max_picard_iterations": 100
+  },
+  "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M2a",
+    "M3_equal",
+    "M3_double"
+  ],
+  "comparison_upwind_M0": true,
+  "parallel_processes": 7,
+  "notes": [
+    "aquitard scheme: package default (exponential); M from the automatic rule with t_min_report_days = 10 (first output)",
+    "salt fields, initial and boundary concentrations as configs/t3_convergence_3a.json (T3)",
+    "geometric steps 0.1 day x 1.2 up to 5 days (the same plan in every model)",
+    "M2a is a diagnostic model (no storage, steady advective-dispersive flux)",
+    "comparison_upwind_M0: M0 repeated with the upwind aquitard scheme (comparison row only)"
+  ]
+}

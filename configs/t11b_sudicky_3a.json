@@ -1,0 +1,97 @@
+{
+  "name": "t11b_sudicky_3a",
+  "source": "Sudicky, Gillham, Frind 1985 (Water Resour. Res.), values taken from the original paper",
+  "laboratory": {
+    "sand_layer_thickness_m": 0.03,
+    "silt_layer_thickness_m": 0.085,
+    "length_m": 1.0,
+    "K_sand_m_per_s": 0.00023,
+    "K_silt_m_per_s": 6e-08,
+    "sand_porosity": 0.33,
+    "sand_porosity_note": "not measured by the authors, assumed by them",
+    "silt_porosity": 0.36,
+    "effective_diffusion_m2_per_s": 1.21e-09,
+    "effective_diffusion_note": "D* = tau D_d, D_d = 1.61e-9 m2/s, tau = 0.75; the same value in sand and silt",
+    "sand_alpha_L_m": 0.001,
+    "sand_alpha_L_sensitivity_m": 0.01,
+    "chloride_g_per_l": 0.1
+  },
+  "measured_values_from_text": {
+    "note": "values quoted in the paper text (no digitised curves); used only for a qualitative comparison",
+    "low_velocity": {
+      "first_arrival_day": 13.0,
+      "C_over_C0_at_38_day": 0.35,
+      "finite_silt_effect_at_38_day": "about 2%"
+    },
+    "high_velocity": {
+      "first_arrival_day": 2.0,
+      "peak_C_over_C0": 0.72,
+      "decline_after_day": 9.0
+    }
+  },
+  "first_arrival_thresholds_C_over_C0": [
+    0.01,
+    0.05
+  ],
+  "representation": {
+    "lower_layer": "sand half-thickness b2 = 0.015 m (symmetry plane at the sand centre)",
+    "aquitard": "silt, b' = 0.085 m, no advection (K' tiny, qL ~ 0), D'_z = D* (effective diffusion coefficient, tortuosity already included)",
+    "upper_layer": "near-zero capacity W1 = Sy (h - z1) and no horizontal transport, i.e. a no-flux boundary at the outer side of the silt",
+    "upper_Sy": 1e-06,
+    "upper_saturated_thickness_m": 0.001,
+    "upper_n1": 1e-06,
+    "upper_K1_m_per_day": 1e-06,
+    "Kprime_m_per_day": 1e-12,
+    "base_head_m": 0.0,
+    "base_head_note": "heads are relative; level 0 m avoids rounding of the small head drop (20 m gave relative water balance residuals ~1e-10)",
+    "numerical_length_m": 3.0,
+    "width_m": 0.01,
+    "aquitard_scheme": "exponential",
+    "aquitard_M_min": 32,
+    "t_min_report_days": 1.0
+  },
+  "cases": [
+    {
+      "name": "low",
+      "v_m_per_day": 0.1,
+      "input": "continuous",
+      "end_day": 38.0,
+      "output_step_day": 0.25,
+      "max_step_day": 0.02
+    },
+    {
+      "name": "high",
+      "v_m_per_day": 0.5,
+      "input": "pulse",
+      "pulse_day": 7.0,
+      "end_day": 20.0,
+      "output_step_day": 0.1,
+      "max_step_day": 0.004,
+      "pulse_method": "superposition C(t) = C_cont(t) - C_cont(t - 7 d); the model is linear with constant coefficients (steady flow, zero initial state) and uses a uniform step that divides 7 d, so the superposition is exact for the discrete solution as well"
+    }
+  ],
+  "observation_x_m": 1.0,
+  "dx_family_m": [
+    0.02,
+    0.01,
+    0.005,
+    0.0025
+  ],
+  "tau_factor_family": [
+    4.0,
+    2.0,
+    1.0
+  ],
+  "fine": {
+    "dx_m": 0.0025,
+    "tau_factor": 1.0
+  },
+  "comparison_tvd": true,
+  "laplace": {
+    "primary": "dehoog",
+    "dehoog_terms": 20,
+    "check": "euler",
+    "euler_terms": 20,
+    "talbot_terms": 32
+  }
+}

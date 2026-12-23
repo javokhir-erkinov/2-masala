@@ -1,0 +1,27 @@
+{
+  "name": "m_rule_laplace",
+  "purpose": "check the sublayer rule M >= max(M_min, ceil(Pe'/4), ceil(C / sqrt(t_min / t_d))), C = 3.2, against the exact Laplace solution",
+  "column": {
+    "bprime_m": 5.0,
+    "nprime": 0.45,
+    "alphaprime_z_m": 0.01,
+    "Dprime_star_m2_per_day": 8.64e-05,
+    "c1_g_per_l": 1.0,
+    "c2_g_per_l": 0.0,
+    "initial_cprime_g_per_l": 0.0,
+    "source": "same column as configs/salt_column_2a.json (transient part)"
+  },
+  "peclet_values": [0.0, 1.0, 10.0, 50.0],
+  "t_over_td": [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0],
+  "td_definition": "t_d = b'^2 / D'_z = n' b'^2 / (n' D'_z)",
+  "schemes": ["upwind", "samarskii", "exponential"],
+  "tolerance_J_top_relative": 0.01,
+  "M_scan": {"all_integers_up_to": 256, "then_ratio": 1.05, "limit": 2048},
+  "coefficient_2a": 3.2,
+  "laplace": {"primary": "dehoog", "dehoog_terms": 20, "check": "euler", "euler_terms": 20},
+  "time_discrete_check": {
+    "scheme": "exponential",
+    "time_steps_t_over_td": {"first": 5e-07, "growth_ratio": 1.01, "max": 0.005},
+    "fine_time_steps_t_over_td": {"first": 2.5e-07, "growth_ratio": 1.005, "max": 0.0025}
+  }
+}

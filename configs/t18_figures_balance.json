@@ -1,0 +1,61 @@
+{
+ "name": "t18_figures_balance",
+ "description": "Series 18: Fig. 4 (ratio of error to estimate), Fig. 3 (signed error), salt balance of the aquitard in the base scenario, statistics of the ln K1 fields; written before the runs",
+ "figure_dir": "results/figures",
+ "applicability": {
+  "source_config": "t14d_applicability.json",
+  "compare_with": ["t14d_applicability.json", "t14d_applicability.npz"],
+  "output": "t18_applicability",
+  "why_run_again": "t14d_applicability.npz holds met, undefined and the largest |eps| of a cell, not the estimate at the nodes, so |eps|/estimate cannot be formed from it",
+  "added": {
+   "max_ratio": "largest |eps|/estimate of a cell over the nodes where the criterion is met and eps is defined, for each model",
+   "ratio_at": "P, tau, R, Phi, R1, Phi1, |eps| and estimate of that node",
+   "mean_ratio": "mean of |eps|/estimate over the same nodes, for each model",
+   "above_estimate": "number of these nodes with |eps| >= estimate, for each model",
+   "met_share": "nodes where the criterion is met (eps defined or not) over all nodes of the cell"
+  }
+ },
+ "fig04": {
+  "output": "fig03_growth",
+  "width_mm": 170.0,
+  "height_mm": 82.0,
+  "curves": "t14c_growth.npz",
+  "beyond": "t17_growth_sign.json",
+  "beyond_key": "signed_error",
+  "beyond_tau": [60.0, 100.0, 200.0],
+  "undefined_below_u2": 0.01,
+  "levels_percent": [-5.0, 5.0],
+  "x_axis_a": {"quantity": "tau", "scale": "log", "limits": [4.5, 1000.0]},
+  "x_axis_b": {"quantity": "u2 of M0", "scale": "log", "limits": [0.7, 0.007], "note": "time runs from left to right"},
+  "y_axis": {"quantity": "signed eps of M2, per cent", "scale": "linear", "limits": [-16.0, 6.0]},
+  "expected_percent": {"tau_5": -3.0674, "tau_38.13": -5.2132}
+ },
+ "aquitard_balance": {
+  "source_config": "t5_reduced_models.json",
+  "model": "M0",
+  "central_half_width_m": 1012.5,
+  "output": "t18_aquitard_balance",
+  "compare_c2_well": {"file": "t14a_base_models.json", "key": "well/M0/c2_end_g_per_l", "tolerance": 1e-12},
+  "compare_masses": {"file": "t14c_base_masses.json", "region": "whole", "model": "M0"},
+  "quantities": {
+   "top_in_kg": "(i) time integral of the sum over cells of max(J+, 0) A",
+   "top_out_kg": "(ii) time integral of the sum over cells of max(-J+, 0) A",
+   "bottom_in_kg": "(iii) time integral of the sum over cells of max(-J-, 0) A, from the lower aquifer into the aquitard",
+   "bottom_out_kg": "(iv) time integral of the sum over cells of max(J-, 0) A, from the aquitard into the lower aquifer",
+   "mass_change_kg": "(v) salt mass of the aquitard (sum over sublayers) minus its initial value",
+   "residual_kg": "(vi) (i) - (ii) + (iii) - (iv) - (v)",
+   "relative_residual": "|residual| / ((i) + (ii) + (iii) + (iv))"
+  },
+  "bottom_parts": "bottom_in and bottom_out are also split by the sign of q_L; the advective share of bottom_in is the time integral of max(-q_L, 0) c2 A with c2 at the end of the step",
+  "why_run_again": "t14a_runs stored J- only as a net sum and as the positive part where q_L > 0"
+ },
+ "k1_stats": {
+  "seeds_config": "t0_5a_crossing_v10.json",
+  "field_config": "t9_window_v10.json",
+  "output": "t18_k1_stats",
+  "central_half_width_m": 1012.5,
+  "compare": {"file": "t9_window_v10.json", "run": "d_heterogeneous_K1_and_window", "keys": ["K1_ln_mean", "K1_ln_std"], "seed": 12345},
+  "statistics": "mean and standard deviation (divisor N) of ln K1 over the cells, each cell with weight 1, as in t9_window.py"
+ },
+ "test": {"output_days": [10.0, 30.0], "t_min_report_days": 7300.0, "max_relative_residual": 1e-12}
+}

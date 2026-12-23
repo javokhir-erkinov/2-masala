@@ -1,0 +1,25 @@
+{
+  "name": "t10d_density_mf6",
+  "description": "T10d: density leakage option of aquisalt (flow.density_leakage) against MODFLOW 6 GWF + GWT with the BUY package; T10 model (configs/t10_mf6.json, Na = 10), two concentration contrasts, density off and on in both programs",
+  "t10_config": "t10_mf6.json",
+  "Na": 10,
+  "density_leakage": {
+    "enabled": true,
+    "epsilon": 7.143e-4,
+    "viscosity": false,
+    "xi": 1.556e-3,
+    "c_mean": "aquifers"
+  },
+  "density_note": "epsilon in m3/kg (c in g/l = kg/m3): rho = rho_0 (1 + epsilon c); MF6 BUY drhodc = epsilon rho_0 = 0.7143 kg/m3 per g/l, denseref = rho_0, crhoref = 0; h and H are freshwater-equivalent heads in both programs",
+  "rho0_kg_per_m3": 1000.0,
+  "c_mean_variants": ["aquifers", "aquitard"],
+  "delta_c_cases": [
+    {"label": "dc4.5", "c1_g_per_l": 5.0, "c2_g_per_l": 0.5, "cprime_g_per_l": 0.5},
+    {"label": "dc20", "c1_g_per_l": 20.5, "c2_g_per_l": 0.5, "cprime_g_per_l": 0.5}
+  ],
+  "delta_c_note": "c1 initial and the upper boundary inflow concentration are set to the case value, c2 and c' initial and the lower inflow stay 0.5 g/l; recharge concentration as in T10 (1 g/l)",
+  "head_zones_m": {"small_max": 0.05, "large_min": 0.5},
+  "head_zones_note": "the T10 run itself has both head-difference ranges: |h - H| of the density-off aquisalt run at each output time; small: |h - H| <= 0.05 m (a few cm, far from the well), large: |h - H| >= 0.5 m (around the well, up to 1.38 m)",
+  "parallel_processes": 6,
+  "workspace": "results/mf6/t10d"
+}

@@ -1,0 +1,85 @@
+{
+  "name": "test_nowell_dirichlet",
+  "description": "No wells, near-steady leakage between Dirichlet boundaries (first sign-test variant); checks the water-balance normaliser.",
+  "domain": {
+    "length_x_m": 150.0,
+    "length_y_m": 150.0,
+    "dx_m": 50.0,
+    "dy_m": 50.0
+  },
+  "fields": {
+    "K1_m_per_day": 10.0,
+    "Sy": 0.15,
+    "z1_m": 0.0,
+    "zs_m": 25.0,
+    "Kprime_m_per_day": 0.001,
+    "bprime_m": 5.0,
+    "T2_m2_per_day": 600.0,
+    "S2": 0.0001
+  },
+  "initial": {
+    "h_m": 20.0,
+    "H_m": 19.5
+  },
+  "boundaries": {
+    "upper": {
+      "west": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "east": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "south": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      },
+      "north": {
+        "type": "dirichlet",
+        "head_m": 20.0
+      }
+    },
+    "lower": {
+      "west": {
+        "type": "dirichlet",
+        "head_m": 19.5
+      },
+      "east": {
+        "type": "dirichlet",
+        "head_m": 19.5
+      },
+      "south": {
+        "type": "dirichlet",
+        "head_m": 19.5
+      },
+      "north": {
+        "type": "dirichlet",
+        "head_m": 19.5
+      }
+    }
+  },
+  "forcing": {
+    "recharge_m_per_day": 0.0,
+    "evaporation": {
+      "E0_m_per_day": 0.0,
+      "delta_critical_m": 3.0,
+      "nu": 1.0
+    },
+    "wells": []
+  },
+  "time": {
+    "output_days": [
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "max_step_day": 500.0,
+    "max_picard_iterations": 100,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    }
+  }
+}

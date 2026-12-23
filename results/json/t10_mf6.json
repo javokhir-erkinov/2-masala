@@ -1,0 +1,2276 @@
+{
+  "description": "T10: code-to-code comparison with MODFLOW 6 GWF + GWT (Langevin et al. 2022, USGS TM 6-A61); base scenario, the aquitard as N_a model layers",
+  "versions": {
+    "flopy": "3.12.0",
+    "mf6": "mf6.exe: 6.8.2"
+  },
+  "relative_definition": "(aquisalt - MF6) / |MF6|; '+' aquisalt gives more",
+  "model_notes": [
+    "GHB conductance of the upper horizon uses the initial saturated thickness (aquisalt: the current one)",
+    "MF6 adds the vertical resistance of half of each horizon cell (K33 of the horizon) to the aquitard",
+    "MF6 has horizontal flow and diffusion (diffc) in the aquitard layers; aquisalt has none",
+    "MF6 vertical dispersion/diffusion between a horizon cell centre and the aquitard uses half the horizon thickness; aquisalt takes c' = c1 (c2) at the aquitard faces (fully mixed horizon)",
+    "GWT storage has no elastic (S2 (H - H_r)) term; aquisalt W2 = n2 b2 + S2 (H - H_r)"
+  ],
+  "grid_shape": [
+    93,
+    93
+  ],
+  "aquisalt_M_rule": {
+    "5": {
+      "rule": "peclet_only",
+      "scheme": "exponential",
+      "M_min": 5,
+      "t_min_report_days": 365.0,
+      "time_coefficient": 3.2,
+      "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+      "t_d_day": 289351.85185185185,
+      "M_time_term": 91,
+      "time_term_applied": false,
+      "M_initial": 5,
+      "M_peclet_term_max": 7,
+      "max_peclet_prime": 26.795881571951472,
+      "M_used": 10,
+      "determined_by": [
+        "peclet"
+      ],
+      "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+    },
+    "10": {
+      "rule": "peclet_only",
+      "scheme": "exponential",
+      "M_min": 10,
+      "t_min_report_days": 365.0,
+      "time_coefficient": 3.2,
+      "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+      "t_d_day": 289351.85185185185,
+      "M_time_term": 91,
+      "time_term_applied": false,
+      "M_initial": 10,
+      "M_peclet_term_max": 7,
+      "max_peclet_prime": 26.795881571951472,
+      "M_used": 10,
+      "determined_by": [
+        "M_min"
+      ],
+      "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+    },
+    "20": {
+      "rule": "peclet_only",
+      "scheme": "exponential",
+      "M_min": 20,
+      "t_min_report_days": 365.0,
+      "time_coefficient": 3.2,
+      "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+      "t_d_day": 289351.85185185185,
+      "M_time_term": 91,
+      "time_term_applied": false,
+      "M_initial": 20,
+      "M_peclet_term_max": 7,
+      "max_peclet_prime": 26.795881571951472,
+      "M_used": 20,
+      "determined_by": [
+        "M_min"
+      ],
+      "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+    }
+  },
+  "comparisons": {
+    "Na5": {
+      "case": {
+        "label": "Na5",
+        "Na": 5,
+        "advection": "UPSTREAM",
+        "xt3d": false,
+        "kh_factor": 1.0
+      },
+      "rows": [
+        {
+          "time_day": 365.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.00050198326977835,
+            "max_abs_diff_central": 1.7800128706113583e-05,
+            "aquisalt_central_mean": 19.50236549089775,
+            "mf6_central_mean": 19.50237245971077
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002028927848272133,
+            "max_abs_diff_central": 3.064976000999309e-05,
+            "aquisalt_central_mean": 19.22959133028912,
+            "mf6_central_mean": 19.22956409670533
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.07766559255661498,
+            "max_abs_diff_central": 0.06322972755382938,
+            "aquisalt_central_mean": 5.089974532994413,
+            "mf6_central_mean": 5.14355985347899
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 5.2160105012966085e-08,
+            "max_abs_diff_central": 5.2160105012966085e-08,
+            "aquisalt_central_mean": 0.5000000000000014,
+            "mf6_central_mean": 0.5000000005363515
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000000000007523,
+            "mf6": 0.5000000521608573,
+            "relative": -1.0432019914307013e-07
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -6983.506714814427,
+            "mf6": -6978.30482938452,
+            "relative": -0.0007454368298734129
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.85445423612221,
+            "mf6": 111.83777733650604,
+            "relative": 0.00014911687278971406
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 649539.6959206135,
+            "mf6": 45072.57897766716,
+            "relative": 13.410972494883229
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 3103.959006999163,
+            "mf6": 1656.161520040264,
+            "relative": 0.874188579700669
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 457.30596096170564,
+            "mf6": 457.2748124465131,
+            "relative": 6.81177146536056e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556249.999998,
+            "mf6": 3001556250.0121155,
+            "relative": -4.037034409802882e-12
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 1621936570.194339,
+            "mf6": 1365485185.7305317,
+            "relative": 0.18780971565546967
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001533318.8479524
+        },
+        {
+          "time_day": 1825.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007316915980766225,
+            "max_abs_diff_central": 1.812441291448863e-05,
+            "aquisalt_central_mean": 19.45439928897186,
+            "mf6_central_mean": 19.45440652505306
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002895224660051099,
+            "max_abs_diff_central": 3.0236301736152882e-05,
+            "aquisalt_central_mean": 19.182602697572413,
+            "mf6_central_mean": 19.18257586532751
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.2747482470682492,
+            "max_abs_diff_central": 0.1931225500887095,
+            "aquisalt_central_mean": 5.08498617391486,
+            "mf6_central_mean": 5.232796147259722
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 0.00011473484873425477,
+            "max_abs_diff_central": 0.00011473484873425477,
+            "aquisalt_central_mean": 0.5000000071168347,
+            "mf6_central_mean": 0.5000033836054181
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000010858164239,
+            "mf6": 0.5001158206651581,
+            "relative": -0.0002294165551124867
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7547.5050864340055,
+            "mf6": -7539.466053027172,
+            "relative": -0.0010662603094559481
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.45538993269645,
+            "mf6": 111.74945505048808,
+            "relative": -0.0026314680251351068
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 324896.54391605395,
+            "mf6": 48302.4177880666,
+            "relative": 5.726299816741711
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1932.3546424360597,
+            "mf6": 1568.470002509404,
+            "relative": 0.23199974455646252
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 455.739900495526,
+            "mf6": 456.03433668511786,
+            "relative": -0.0006456447813383957
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556250.346615,
+            "mf6": 3001556337.375655,
+            "relative": -2.8994638299110127e-08
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 2289051717.5732665,
+            "mf6": 1447846339.879121,
+            "relative": 0.58100459594654
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001531204.3197856
+        },
+        {
+          "time_day": 7300.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007317042687375874,
+            "max_abs_diff_central": 1.812452336480419e-05,
+            "aquisalt_central_mean": 19.454396070363828,
+            "mf6_central_mean": 19.454403306564114
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002895279783423632,
+            "max_abs_diff_central": 3.0236816943585154e-05,
+            "aquisalt_central_mean": 19.18259950538906,
+            "mf6_central_mean": 19.182572672746772
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.640979931868336,
+            "max_abs_diff_central": 0.3150198483330948,
+            "aquisalt_central_mean": 5.388652357162324,
+            "mf6_central_mean": 5.5766382495801725
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 0.014623694035977075,
+            "max_abs_diff_central": 0.014623694035977075,
+            "aquisalt_central_mean": 0.5004061036267645,
+            "mf6_central_mean": 0.5024308769488441
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.507185352810192,
+            "mf6": 0.521809046846169,
+            "relative": -0.028024991372539745
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7495.556101059481,
+            "mf6": -7463.911440753607,
+            "relative": -0.0042396886079182705
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 125.82125038866768,
+            "mf6": 160.90613017867472,
+            "relative": -0.2180456378575993
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 170478.3024401165,
+            "mf6": 44328.59674291492,
+            "relative": 2.845786128282173
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1456.7430933793728,
+            "mf6": 1462.6033995227808,
+            "relative": -0.004006763655356011
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 482.7029684890768,
+            "mf6": 515.7091308813639,
+            "relative": -0.06400150863312903
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001601936.081005,
+            "mf6": 3001643796.6572485,
+            "relative": -1.3945884015291287e-05
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 3501313720.0327964,
+            "mf6": 1739145170.328257,
+            "relative": 1.013238330973795
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001576889.4067435
+        }
+      ],
+      "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+      "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+      "mf6_budget_tables": 2958,
+      "mf6_wall_time_s": 584.7296068
+    },
+    "Na10": {
+      "case": {
+        "label": "Na10",
+        "Na": 10,
+        "advection": "UPSTREAM",
+        "xt3d": false,
+        "kh_factor": 1.0
+      },
+      "rows": [
+        {
+          "time_day": 365.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.000501983349536772,
+            "max_abs_diff_central": 1.773741388078065e-05,
+            "aquisalt_central_mean": 19.50236549089775,
+            "mf6_central_mean": 19.5023724577492
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.00020289252965710602,
+            "max_abs_diff_central": 3.0639700849377505e-05,
+            "aquisalt_central_mean": 19.22959133028912,
+            "mf6_central_mean": 19.22956410028831
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.07765784543227561,
+            "max_abs_diff_central": 0.062193432211891775,
+            "aquisalt_central_mean": 5.089974532994413,
+            "mf6_central_mean": 5.141149015549718
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 9.155565194873816e-12,
+            "max_abs_diff_central": 8.512635041313388e-12,
+            "aquisalt_central_mean": 0.5000000000000014,
+            "mf6_central_mean": 0.49999999999317934
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000000000007523,
+            "mf6": 0.49999999999924843,
+            "relative": 3.0077051960165324e-12
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -6983.506714814427,
+            "mf6": -6978.305072743025,
+            "relative": -0.0007454019302938036
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.85445423612221,
+            "mf6": 111.8375677505698,
+            "relative": 0.00015099117310979674
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 649539.6959206135,
+            "mf6": 48396.493548111444,
+            "relative": 12.421213982680367
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 3103.959006999163,
+            "mf6": 1720.4412009572366,
+            "relative": 0.8041645394635696
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 457.30596096170564,
+            "mf6": 457.2745847537319,
+            "relative": 6.861568304877364e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556249.999998,
+            "mf6": 3001556249.9996743,
+            "relative": 1.0786818685138984e-13
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 1621936570.194339,
+            "mf6": 1366327069.75897,
+            "relative": 0.1870778279174842
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001533318.8479524
+        },
+        {
+          "time_day": 1825.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007316916903086224,
+            "max_abs_diff_central": 1.806148711835931e-05,
+            "aquisalt_central_mean": 19.45439928897186,
+            "mf6_central_mean": 19.454406523041275
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.000289522209552473,
+            "max_abs_diff_central": 3.022841799094067e-05,
+            "aquisalt_central_mean": 19.182602697572413,
+            "mf6_central_mean": 19.182575867051334
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.27470716397083716,
+            "max_abs_diff_central": 0.19029041541708835,
+            "aquisalt_central_mean": 5.08498617391486,
+            "mf6_central_mean": 5.228835890048354
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 3.7469928482192216e-06,
+            "max_abs_diff_central": 3.7469928482192216e-06,
+            "aquisalt_central_mean": 0.5000000071168347,
+            "mf6_central_mean": 0.5000000294814895
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000010858164239,
+            "mf6": 0.5000048328092721,
+            "relative": -7.493913263131438e-06
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7547.5050864340055,
+            "mf6": -7539.82857949876,
+            "relative": -0.0010181275150099303
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.45538993269645,
+            "mf6": 111.44438797782037,
+            "relative": 9.872147961608007e-05
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 324896.54391605395,
+            "mf6": 48348.40282457667,
+            "relative": 5.719902311869156
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1932.3546424360597,
+            "mf6": 1549.5781674965435,
+            "relative": 0.24701979091375525
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 455.739900495526,
+            "mf6": 455.7037274692776,
+            "relative": 7.937838570964109e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556250.346615,
+            "mf6": 3001556250.6204042,
+            "relative": -9.12158170502929e-11
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 2289051717.5732665,
+            "mf6": 1451266693.4723155,
+            "relative": 0.5772784753272728
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001531204.3197856
+        },
+        {
+          "time_day": 7300.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007317043609660345,
+            "max_abs_diff_central": 1.8061591429585633e-05,
+            "aquisalt_central_mean": 19.454396070363828,
+            "mf6_central_mean": 19.454403304547807
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002895277219110426,
+            "max_abs_diff_central": 3.022728156309995e-05,
+            "aquisalt_central_mean": 19.18259950538906,
+            "mf6_central_mean": 19.182572675890256
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.6408593070726329,
+            "max_abs_diff_central": 0.31913859008465284,
+            "aquisalt_central_mean": 5.388652357162324,
+            "mf6_central_mean": 5.588673042161891
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 0.0044410023270158305,
+            "max_abs_diff_central": 0.0044410023270158305,
+            "aquisalt_central_mean": 0.5004061036267645,
+            "mf6_central_mean": 0.5006653981173776
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.507185352810192,
+            "mf6": 0.5116263551372078,
+            "relative": -0.008680167240064957
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7495.556101059481,
+            "mf6": -7513.984429401817,
+            "relative": 0.0024525374673690474
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 125.82125038866768,
+            "mf6": 133.63786163043451,
+            "relative": -0.058490993094330465
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 170478.3024401165,
+            "mf6": 41595.008487917046,
+            "relative": 3.0985278916252375
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1456.7430933793728,
+            "mf6": 1429.06365695359,
+            "relative": 0.01936893174149324
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 482.7029684890768,
+            "mf6": 479.7179640359384,
+            "relative": 0.0062224154126418706
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001601936.081005,
+            "mf6": 3001573429.1239533,
+            "relative": 9.497337887907047e-06
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 3501313720.0327964,
+            "mf6": 1731960138.6268191,
+            "relative": 1.021590244454936
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001576889.4067435
+        }
+      ],
+      "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+      "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+      "mf6_budget_tables": 2958,
+      "mf6_wall_time_s": 987.6178322000001
+    },
+    "Na20": {
+      "case": {
+        "label": "Na20",
+        "Na": 20,
+        "advection": "UPSTREAM",
+        "xt3d": false,
+        "kh_factor": 1.0
+      },
+      "rows": [
+        {
+          "time_day": 365.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0005019833693111764,
+            "max_abs_diff_central": 1.772170118741201e-05,
+            "aquisalt_central_mean": 19.50236549089775,
+            "mf6_central_mean": 19.502372457232223
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002028924655483877,
+            "max_abs_diff_central": 3.063693519678168e-05,
+            "aquisalt_central_mean": 19.22959133028912,
+            "mf6_central_mean": 19.229564101438967
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.11712726299594678,
+            "max_abs_diff_central": 0.10156528982323643,
+            "aquisalt_central_mean": 5.050168221981639,
+            "mf6_central_mean": 5.1403099546175115
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 9.130307621063594e-12,
+            "max_abs_diff_central": 8.135214724092066e-12,
+            "aquisalt_central_mean": 0.49999999999999994,
+            "mf6_central_mean": 0.49999999999628564
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.49999999999999906,
+            "mf6": 0.49999999999691946,
+            "relative": 6.159184273750928e-12
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -6983.506714816485,
+            "mf6": -6978.305075756027,
+            "relative": -0.0007454014984999783
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.85445423457374,
+            "mf6": 111.83756879454779,
+            "relative": 0.00015098182308455202
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 761712.8049581316,
+            "mf6": 49145.694055106505,
+            "relative": 14.499075139808419
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 3439.5392058465736,
+            "mf6": 1722.6663428223521,
+            "relative": 0.9966369112496627
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 457.3059609600084,
+            "mf6": 457.2745836980072,
+            "relative": 6.861798822816455e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556249.999999,
+            "mf6": 3001556249.9997225,
+            "relative": 9.214071925449942e-14
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 1760803122.7191558,
+            "mf6": 1366619536.090546,
+            "relative": 0.2884369615820369
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001533318.847953
+        },
+        {
+          "time_day": 1825.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007316917132165202,
+            "max_abs_diff_central": 1.8045798071852914e-05,
+            "aquisalt_central_mean": 19.45439928897186,
+            "mf6_central_mean": 19.454406522569442
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002895221453229624,
+            "max_abs_diff_central": 3.0225147959583865e-05,
+            "aquisalt_central_mean": 19.182602697572413,
+            "mf6_central_mean": 19.18257586859702
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.30320009712422724,
+            "max_abs_diff_central": 0.2180461600701049,
+            "aquisalt_central_mean": 5.058752934855357,
+            "mf6_central_mean": 5.231258119351271
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 1.1362760277133788e-07,
+            "max_abs_diff_central": 1.1362760277133788e-07,
+            "aquisalt_central_mean": 0.5000000000325129,
+            "mf6_central_mean": 0.5000000001815575
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000000171393109,
+            "mf6": 0.5000001307669136,
+            "relative": -2.2725514610776764e-07
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7547.507921894847,
+            "mf6": -7539.836130635209,
+            "relative": -0.0010175010605955213
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.45361201795302,
+            "mf6": 111.43692805570946,
+            "relative": 0.00014971663823343273
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 290740.257471689,
+            "mf6": 46605.19304306578,
+            "relative": 5.23836612377142
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1811.0381869196976,
+            "mf6": 1515.3402463459847,
+            "relative": 0.19513633409179493
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 455.7377808686623,
+            "mf6": 455.6962144609424,
+            "relative": 9.121517010865875e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556250.000813,
+            "mf6": 3001556250.0035176,
+            "relative": -9.010726889842412e-13
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 2388738745.7413445,
+            "mf6": 1450269260.0909495,
+            "relative": 0.6471001706204139
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001531203.9739895
+        },
+        {
+          "time_day": 7300.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007317043837495874,
+            "max_abs_diff_central": 1.804585704334727e-05,
+            "aquisalt_central_mean": 19.454396070363828,
+            "mf6_central_mean": 19.454403304044313
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.00028952765748258,
+            "max_abs_diff_central": 3.022489789827887e-05,
+            "aquisalt_central_mean": 19.18259950538906,
+            "mf6_central_mean": 19.182572676675722
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.6540679794389179,
+            "max_abs_diff_central": 0.33786630525991246,
+            "aquisalt_central_mean": 5.3775614221988315,
+            "mf6_central_mean": 5.603154667714509
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 0.0019080289789078497,
+            "max_abs_diff_central": 0.0019080289789078497,
+            "aquisalt_central_mean": 0.5001995984645723,
+            "mf6_central_mean": 0.5002517140615651
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5053506407168812,
+            "mf6": 0.507258669695789,
+            "relative": -0.003761451687069488
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7521.205855359107,
+            "mf6": -7526.672424192429,
+            "relative": 0.0007262929120911036
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 121.19154335598162,
+            "mf6": 123.70224754530034,
+            "relative": -0.02029635062531329
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 168706.0306796354,
+            "mf6": 39573.59108813785,
+            "relative": 3.2630963236036696
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1448.1720620106405,
+            "mf6": 1409.9194600715362,
+            "relative": 0.02713105466120987
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 470.9832685728727,
+            "mf6": 468.48579975258167,
+            "relative": 0.005330938144998215
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001573164.537116,
+            "mf6": 3001562084.479122,
+            "relative": 3.6914305558372746e-06
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 3550938748.6148643,
+            "mf6": 1720034072.0399745,
+            "relative": 1.0644583769223954
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001548118.182106
+        }
+      ],
+      "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+      "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+      "mf6_budget_tables": 2958,
+      "mf6_wall_time_s": 1857.7470638
+    },
+    "Na10_tvd": {
+      "case": {
+        "label": "Na10_tvd",
+        "Na": 10,
+        "advection": "TVD",
+        "xt3d": false,
+        "kh_factor": 1.0
+      },
+      "rows": [
+        {
+          "time_day": 365.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.000501983349536772,
+            "max_abs_diff_central": 1.773741388078065e-05,
+            "aquisalt_central_mean": 19.50236549089775,
+            "mf6_central_mean": 19.5023724577492
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.00020289252965710602,
+            "max_abs_diff_central": 3.0639700849377505e-05,
+            "aquisalt_central_mean": 19.22959133028912,
+            "mf6_central_mean": 19.22956410028831
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.07765784581563562,
+            "max_abs_diff_central": 0.06219716866098679,
+            "aquisalt_central_mean": 5.089974532994413,
+            "mf6_central_mean": 5.1411671033812425
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 9.168332759657005e-12,
+            "max_abs_diff_central": 8.533840301083728e-12,
+            "aquisalt_central_mean": 0.5000000000000014,
+            "mf6_central_mean": 0.49999999999316075
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000000000007523,
+            "mf6": 0.4999999999925695,
+            "relative": 1.6365575561637715e-11
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -6983.506714814427,
+            "mf6": -6978.305072756849,
+            "relative": -0.0007454019283114149
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.85445423612221,
+            "mf6": 111.83756773725779,
+            "relative": 0.00015099129215770184
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 649539.6959206135,
+            "mf6": 33330.56116293468,
+            "relative": 18.487811583650608
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 3103.959006999163,
+            "mf6": 1719.1312422860194,
+            "relative": 0.8055392925508499
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 457.30596096170564,
+            "mf6": 457.27458473990924,
+            "relative": 6.861571327923017e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556249.999998,
+            "mf6": 3001556249.9996743,
+            "relative": 1.0786818685138984e-13
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 1621936570.194339,
+            "mf6": 1363787864.6484668,
+            "relative": 0.18928802069404924
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001533318.8479524
+        },
+        {
+          "time_day": 1825.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007316916903086224,
+            "max_abs_diff_central": 1.806148711835931e-05,
+            "aquisalt_central_mean": 19.45439928897186,
+            "mf6_central_mean": 19.454406523041275
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.000289522209552473,
+            "max_abs_diff_central": 3.022841799094067e-05,
+            "aquisalt_central_mean": 19.182602697572413,
+            "mf6_central_mean": 19.182575867051334
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.27470899459094156,
+            "max_abs_diff_central": 0.19041849714822856,
+            "aquisalt_central_mean": 5.08498617391486,
+            "mf6_central_mean": 5.229254517206384
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 1.0735165064668095e-06,
+            "max_abs_diff_central": 1.0735165064668095e-06,
+            "aquisalt_central_mean": 0.5000000071168347,
+            "mf6_central_mean": 0.500000000191456
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000010858164239,
+            "mf6": 0.5000000122999174,
+            "relative": 2.1470329601169626e-06
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7547.5050864340055,
+            "mf6": -7539.836216743903,
+            "relative": -0.0010171135644926063
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.45538993269645,
+            "mf6": 111.43680428113859,
+            "relative": 0.00016678198623650006
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 324896.54391605395,
+            "mf6": 22264.941321148177,
+            "relative": 13.592292844151965
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1932.3546424360597,
+            "mf6": 1544.6309439668555,
+            "relative": 0.25101381011665397
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 455.739900495526,
+            "mf6": 455.6961019741179,
+            "relative": 9.611344318808442e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556250.346615,
+            "mf6": 3001556250.0099373,
+            "relative": 1.121676634473922e-10
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 2289051717.5732665,
+            "mf6": 1413667782.6755426,
+            "relative": 0.6192288921241104
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001531204.3197856
+        },
+        {
+          "time_day": 7300.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007317043609660345,
+            "max_abs_diff_central": 1.8061591429585633e-05,
+            "aquisalt_central_mean": 19.454396070363828,
+            "mf6_central_mean": 19.454403304547807
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002895277219110426,
+            "max_abs_diff_central": 3.022728156309995e-05,
+            "aquisalt_central_mean": 19.18259950538906,
+            "mf6_central_mean": 19.182572675890256
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.6408797363947363,
+            "max_abs_diff_central": 0.32080399989822883,
+            "aquisalt_central_mean": 5.388652357162324,
+            "mf6_central_mean": 5.593145979067524
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 0.0037142269364163205,
+            "max_abs_diff_central": 0.0037142269364163205,
+            "aquisalt_central_mean": 0.5004061036267645,
+            "mf6_central_mean": 0.5001192622527662
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.507185352810192,
+            "mf6": 0.5041278205378253,
+            "relative": 0.006064994130069425
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7495.556101059481,
+            "mf6": -7531.646751732165,
+            "relative": 0.004791867152344061
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 125.82125038866768,
+            "mf6": 118.12146960389875,
+            "relative": 0.06518527758407429
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 170478.3024401165,
+            "mf6": 19115.207240629607,
+            "relative": 7.91846477488158
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1456.7430933793728,
+            "mf6": 1417.7148509499698,
+            "relative": 0.02752897904910237
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 482.7029684890768,
+            "mf6": 463.09748776501226,
+            "relative": 0.042335536775817854
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001601936.081005,
+            "mf6": 3001560138.808072,
+            "relative": 1.3925182571755534e-05
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 3501313720.0327964,
+            "mf6": 1562757513.1533241,
+            "relative": 1.2404715322518998
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001576889.4067435
+        }
+      ],
+      "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+      "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+      "mf6_budget_tables": 2958,
+      "mf6_wall_time_s": 2368.0066277
+    },
+    "Na10_xt3d": {
+      "case": {
+        "label": "Na10_xt3d",
+        "Na": 10,
+        "advection": "UPSTREAM",
+        "xt3d": true,
+        "kh_factor": 1.0
+      },
+      "rows": [
+        {
+          "time_day": 365.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.000501983349536772,
+            "max_abs_diff_central": 1.773741388078065e-05,
+            "aquisalt_central_mean": 19.50236549089775,
+            "mf6_central_mean": 19.5023724577492
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.00020289252965710602,
+            "max_abs_diff_central": 3.0639700849377505e-05,
+            "aquisalt_central_mean": 19.22959133028912,
+            "mf6_central_mean": 19.22956410028831
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.07774494316079483,
+            "max_abs_diff_central": 0.06319177674395604,
+            "aquisalt_central_mean": 5.089974532994413,
+            "mf6_central_mean": 5.143116537612749
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 9.153677815731953e-12,
+            "max_abs_diff_central": 8.511968907498613e-12,
+            "aquisalt_central_mean": 0.5000000000000014,
+            "mf6_central_mean": 0.4999999999931791
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000000000007523,
+            "mf6": 0.49999999999924827,
+            "relative": 3.0080382629239216e-12
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -6983.506714814427,
+            "mf6": -6978.305072743229,
+            "relative": -0.0007454019302645876
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.85445423612221,
+            "mf6": 111.8375677503902,
+            "relative": 0.00015099117471591088
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 649539.6959206135,
+            "mf6": 43316.4609058011,
+            "relative": 13.99521619121069
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 3103.959006999163,
+            "mf6": 1671.3319723463042,
+            "relative": 0.8571768256438376
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 457.30596096170564,
+            "mf6": 457.27458475355627,
+            "relative": 6.86156834329153e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556249.999998,
+            "mf6": 3001556249.999674,
+            "relative": 1.0802705016044934e-13
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 1621936570.194339,
+            "mf6": 1364951129.7408273,
+            "relative": 0.18827446261926412
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001533318.8479524
+        },
+        {
+          "time_day": 1825.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007316916903086224,
+            "max_abs_diff_central": 1.806148711835931e-05,
+            "aquisalt_central_mean": 19.45439928897186,
+            "mf6_central_mean": 19.454406523041275
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.000289522209552473,
+            "max_abs_diff_central": 3.022841799094067e-05,
+            "aquisalt_central_mean": 19.182602697572413,
+            "mf6_central_mean": 19.182575867051334
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.27523969829304473,
+            "max_abs_diff_central": 0.19532208251293515,
+            "aquisalt_central_mean": 5.08498617391486,
+            "mf6_central_mean": 5.2370024055803786
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 3.7759631341671707e-06,
+            "max_abs_diff_central": 3.7759631341671707e-06,
+            "aquisalt_central_mean": 0.5000000071168347,
+            "mf6_central_mean": 0.5000000281133684
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000010858164239,
+            "mf6": 0.500004861779558,
+            "relative": -7.55185283744684e-06
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7547.5050864340055,
+            "mf6": -7539.828686817486,
+            "relative": -0.0010181132669420476
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.45538993269645,
+            "mf6": 111.4442860717939,
+            "relative": 9.963598219291456e-05
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 324896.54391605395,
+            "mf6": 43569.00953345424,
+            "relative": 6.457055999094581
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1932.3546424360597,
+            "mf6": 1522.9926066212452,
+            "relative": 0.2687879337267323
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 455.739900495526,
+            "mf6": 455.7036236190014,
+            "relative": 7.9606293749654e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556250.346615,
+            "mf6": 3001556250.591277,
+            "relative": -8.151181068250117e-11
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 2289051717.5732665,
+            "mf6": 1442344907.4932926,
+            "relative": 0.5870349080037304
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001531204.3197856
+        },
+        {
+          "time_day": 7300.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007317043609660345,
+            "max_abs_diff_central": 1.8061591429585633e-05,
+            "aquisalt_central_mean": 19.454396070363828,
+            "mf6_central_mean": 19.454403304547807
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002895277219110426,
+            "max_abs_diff_central": 3.022728156309995e-05,
+            "aquisalt_central_mean": 19.18259950538906,
+            "mf6_central_mean": 19.182572675890256
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.6432309409029235,
+            "max_abs_diff_central": 0.3338407439802822,
+            "aquisalt_central_mean": 5.388652357162324,
+            "mf6_central_mean": 5.60740882075478
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 0.00455415277464033,
+            "max_abs_diff_central": 0.00455415277464033,
+            "aquisalt_central_mean": 0.5004061036267645,
+            "mf6_central_mean": 0.5006419362462884
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.507185352810192,
+            "mf6": 0.5117395055848323,
+            "relative": -0.008899357436623343
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7495.556101059481,
+            "mf6": -7514.47447463856,
+            "relative": 0.002517591036196753
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 125.82125038866768,
+            "mf6": 133.39623320140456,
+            "relative": -0.056785582553144524
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 170478.3024401165,
+            "mf6": 37936.04296387792,
+            "relative": 3.4938345995243405
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1456.7430933793728,
+            "mf6": 1423.4743042196937,
+            "relative": 0.023371541770060966
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 482.7029684890768,
+            "mf6": 479.403370871227,
+            "relative": 0.0068827167649100195
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001601936.081005,
+            "mf6": 3001572696.40221,
+            "relative": 9.741452815688436e-06
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 3501313720.0327964,
+            "mf6": 1700882025.5109174,
+            "relative": 1.0585282621121581
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001576889.4067435
+        }
+      ],
+      "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+      "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+      "mf6_budget_tables": 2958,
+      "mf6_wall_time_s": 4143.084676500001
+    },
+    "Na10_kh10": {
+      "case": {
+        "label": "Na10_kh10",
+        "Na": 10,
+        "advection": "UPSTREAM",
+        "xt3d": false,
+        "kh_factor": 10.0
+      },
+      "rows": [
+        {
+          "time_day": 365.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0005017558097399899,
+            "max_abs_diff_central": 5.8980829816590585e-05,
+            "aquisalt_central_mean": 19.50236549089775,
+            "mf6_central_mean": 19.502375233608433
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.00020226203651318997,
+            "max_abs_diff_central": 2.2351476470561238e-05,
+            "aquisalt_central_mean": 19.22959133028912,
+            "mf6_central_mean": 19.229569867321807
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.07765783902736167,
+            "max_abs_diff_central": 0.06219364453892684,
+            "aquisalt_central_mean": 5.089974532994413,
+            "mf6_central_mean": 5.141151026261744
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 6.113776152005812e-12,
+            "max_abs_diff_central": 5.438927086487411e-12,
+            "aquisalt_central_mean": 0.5000000000000014,
+            "mf6_central_mean": 0.49999999999648226
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000000000007523,
+            "mf6": 0.500000000003298,
+            "relative": -5.091482790897384e-12
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -6983.506714814427,
+            "mf6": -6978.323155062588,
+            "relative": -0.0007428087861019702
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.85445423612221,
+            "mf6": 111.84669508456366,
+            "relative": 6.937309638589588e-05
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 649539.6959206135,
+            "mf6": 48396.31680247779,
+            "relative": 12.42126299758742
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 3103.959006999163,
+            "mf6": 1720.326175911446,
+            "relative": 0.804285170139119
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 457.30596096170564,
+            "mf6": 457.27330548669204,
+            "relative": 7.141347334684663e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556249.999998,
+            "mf6": 3001556249.999798,
+            "relative": 6.672258980498067e-14
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 1621936570.194339,
+            "mf6": 1366327056.7244468,
+            "relative": 0.1870778392420009
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001533318.8479524
+        },
+        {
+          "time_day": 1825.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007313605345480312,
+            "max_abs_diff_central": 5.9611192892106146e-05,
+            "aquisalt_central_mean": 19.45439928897186,
+            "mf6_central_mean": 19.454409460523056
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.0002887883476780928,
+            "max_abs_diff_central": 2.186459090935955e-05,
+            "aquisalt_central_mean": 19.182602697572413,
+            "mf6_central_mean": 19.18258171941185
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.27470711694238314,
+            "max_abs_diff_central": 0.19029267659373073,
+            "aquisalt_central_mean": 5.08498617391486,
+            "mf6_central_mean": 5.2288484828116015
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 3.7191018397164655e-06,
+            "max_abs_diff_central": 3.7191018397164655e-06,
+            "aquisalt_central_mean": 0.5000000071168347,
+            "mf6_central_mean": 0.5000000292546674
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000010858164239,
+            "mf6": 0.5000048049182636,
+            "relative": -7.438132200198419e-06
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7547.5050864340055,
+            "mf6": -7539.849872631488,
+            "relative": -0.0010153005605992866
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.45538993269645,
+            "mf6": 111.45353084596962,
+            "relative": 1.6680375334126724e-05
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 324896.54391605395,
+            "mf6": 48348.23496607214,
+            "relative": 5.719925642457199
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1932.3546424360597,
+            "mf6": 1549.4849949888355,
+            "relative": 0.24709477580322287
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 455.739900495526,
+            "mf6": 455.70225018259293,
+            "relative": 8.262042357258779e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556250.346615,
+            "mf6": 3001556250.6157684,
+            "relative": -8.967134796007449e-11
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 2289051717.5732665,
+            "mf6": 1451266409.8193734,
+            "relative": 0.577278783609527
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001531204.3197856
+        },
+        {
+          "time_day": 7300.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007313731926075207,
+            "max_abs_diff_central": 5.9611276185478346e-05,
+            "aquisalt_central_mean": 19.454396070363828,
+            "mf6_central_mean": 19.4544062420086
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.00028879385214963804,
+            "max_abs_diff_central": 2.1864155836937016e-05,
+            "aquisalt_central_mean": 19.18259950538906,
+            "mf6_central_mean": 19.182578527653916
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.6408590845325568,
+            "max_abs_diff_central": 0.31914676624379545,
+            "aquisalt_central_mean": 5.388652357162324,
+            "mf6_central_mean": 5.588715711573201
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 0.00440547396756541,
+            "max_abs_diff_central": 0.00440547396756541,
+            "aquisalt_central_mean": 0.5004061036267645,
+            "mf6_central_mean": 0.5006644521701431
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.507185352810192,
+            "mf6": 0.5115908267777574,
+            "relative": -0.008611323223508879
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7495.556101059481,
+            "mf6": -7514.052682619666,
+            "relative": 0.002461598599510475
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 125.82125038866768,
+            "mf6": 133.60056053272143,
+            "relative": -0.058228125039553595
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 170478.3024401165,
+            "mf6": 41594.95617801929,
+            "relative": 3.098533045941882
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1456.7430933793728,
+            "mf6": 1428.9897354971617,
+            "relative": 0.019421663566082468
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 482.7029684890768,
+            "mf6": 479.66965044129034,
+            "relative": 0.006323764793115085
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001601936.081005,
+            "mf6": 3001573409.2109795,
+            "relative": 9.503972129448467e-06
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 3501313720.0327964,
+            "mf6": 1731959547.25035,
+            "relative": 1.0215909347256198
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001576889.4067435
+        }
+      ],
+      "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+      "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+      "mf6_budget_tables": 2958,
+      "mf6_wall_time_s": 1054.5282903000002
+    },
+    "Na10_G10": {
+      "case": {
+        "label": "Na10_G10",
+        "Na": 10,
+        "Ng": 10,
+        "horizon_ratio": 1.5,
+        "advection": "UPSTREAM",
+        "xt3d": false,
+        "kh_factor": 1.0,
+        "gwf_ims_override": {
+          "gwf_outer_dvclose": 1e-08,
+          "gwf_inner_dvclose": 1e-09,
+          "gwf_inner_rclose": 0.001,
+          "preconditioner_levels": 7,
+          "preconditioner_drop_tolerance": 1e-08,
+          "gwf_rclose_strict": false,
+          "under_relaxation": "NONE",
+          "backtracking_number": 0
+        },
+        "gwf_ims_override_note": "first run (11.12.2026) failed in the first time step: with STRICT the outer iteration needs the first inner iteration to meet inner_dvclose 1e-10, but the head change stays at 5e-10..8e-10 m and the residual at 1.5e-4..1.8e-4 m3/d (round-off floor with the 0.18 m layers next to the aquitard and 45..2000 m cells; flows ~1e3 m3/d). inner_dvclose 1e-9, inner_rclose 1e-3 m3/d and ILUT (levels 7, drop 1e-8) converge. Second run (16.12.2026) failed in stress period 15 (dt 1.28 d): the outer head change stayed at 1.2e-9..1.8e-9 m for 190 outer iterations (round-off floor above outer_dvclose 1e-9). outer_dvclose 1e-8 m alone did not help (third run 16.12.2026: period 8 with 85+ outer iterations, head change 1e-8..2.5e-7 m, inner iterations at the 500 limit). 25-period tests on copies of the input files: without under-relaxation and backtracking but with STRICT, period 7 failed; without STRICT as well, all 25 periods converged in 2-5 outer iterations, PERCENT DISCREPANCY 0.00. Used for this case only: rclose without STRICT, UNDER_RELAXATION NONE, BACKTRACKING_NUMBER 0, outer_dvclose 1e-8"
+      },
+      "rows": [
+        {
+          "time_day": 365.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0004933372277413639,
+            "max_abs_diff_central": 2.780990040918141e-05,
+            "aquisalt_central_mean": 19.50236549089775,
+            "mf6_central_mean": 19.502376511361074
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.05193535515268266,
+            "max_abs_diff_central": 0.05193535515268266,
+            "aquisalt_central_mean": 19.22959133028912,
+            "mf6_central_mean": 19.22954647700343
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.04960917563771883,
+            "max_abs_diff_central": 0.020355539341978535,
+            "aquisalt_central_mean": 5.089974532994413,
+            "mf6_central_mean": 5.103472895210517
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 6.299827326472496e-11,
+            "max_abs_diff_central": 3.698175099486889e-11,
+            "aquisalt_central_mean": 0.5000000000000014,
+            "mf6_central_mean": 0.49999999998401684
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000000000007523,
+            "mf6": 0.49999999999429995,
+            "relative": 1.2904677326877622e-11
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -6983.506714814427,
+            "mf6": -6977.84000794982,
+            "relative": -0.0008121004290943078
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.85445423612221,
+            "mf6": 111.84167084799029,
+            "relative": 0.00011429897313762844
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 649539.6959206135,
+            "mf6": 301119.85549233056,
+            "relative": 1.1570802591500216
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 3103.959006999163,
+            "mf6": 2449.7560340067594,
+            "relative": 0.2670482137449442
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 457.30596096170564,
+            "mf6": 457.2666423052295,
+            "relative": 8.598627767364978e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556249.999998,
+            "mf6": 3001556249.998724,
+            "relative": 4.2448276180707645e-13
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 1621936570.194339,
+            "mf6": 1495818318.795844,
+            "relative": 0.08431388345345445
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001533318.8479524
+        },
+        {
+          "time_day": 1825.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007209879313201384,
+            "max_abs_diff_central": 2.7792540567617152e-05,
+            "aquisalt_central_mean": 19.45439928897186,
+            "mf6_central_mean": 19.45441051156669
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.05193486845800521,
+            "max_abs_diff_central": 0.05193486845800521,
+            "aquisalt_central_mean": 19.182602697572413,
+            "mf6_central_mean": 19.182558321997078
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.1995841236970053,
+            "max_abs_diff_central": 0.10415021252545209,
+            "aquisalt_central_mean": 5.08498617391486,
+            "mf6_central_mean": 5.167896839128097
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 2.9217364331257656e-06,
+            "max_abs_diff_central": 2.9217364331257656e-06,
+            "aquisalt_central_mean": 0.5000000071168347,
+            "mf6_central_mean": 0.500000038745737
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.5000010858164239,
+            "mf6": 0.500004007552857,
+            "relative": -5.843426030574164e-06
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7547.5050864340055,
+            "mf6": -7539.342798991348,
+            "relative": -0.0010826258548357207
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 111.45538993269645,
+            "mf6": 111.4512948485459,
+            "relative": 3.674326221255727e-05
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 324896.54391605395,
+            "mf6": 113986.1639987074,
+            "relative": 1.850315621812997
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1932.3546424360597,
+            "mf6": 1496.9366763083508,
+            "relative": 0.29087266884362056
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 455.739900495526,
+            "mf6": 455.69827693848634,
+            "relative": 9.13401677076678e-05
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001556250.346615,
+            "mf6": 3001556250.9763365,
+            "relative": -2.09798380868489e-10
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 2289051717.5732665,
+            "mf6": 1766560682.392977,
+            "relative": 0.2957673859652106
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001531204.3197856
+        },
+        {
+          "time_day": 7300.0,
+          "h_m": {
+            "max_abs_diff_domain": 0.0007210006093743004,
+            "max_abs_diff_central": 2.7792698144679662e-05,
+            "aquisalt_central_mean": 19.454396070363828,
+            "mf6_central_mean": 19.454407293115388
+          },
+          "H_m": {
+            "max_abs_diff_domain": 0.051934868498566544,
+            "max_abs_diff_central": 0.051934868498566544,
+            "aquisalt_central_mean": 19.18259950538906,
+            "mf6_central_mean": 19.182555129830753
+          },
+          "c1_g_per_l": {
+            "max_abs_diff_domain": 0.49600058806681524,
+            "max_abs_diff_central": 0.27845931305003635,
+            "aquisalt_central_mean": 5.388652357162324,
+            "mf6_central_mean": 5.612018278597638
+          },
+          "c2_g_per_l": {
+            "max_abs_diff_domain": 0.004112086070092391,
+            "max_abs_diff_central": 0.004112086070092391,
+            "aquisalt_central_mean": 0.5004061036267645,
+            "mf6_central_mean": 0.500799634063079
+          },
+          "c2_well_g_per_l": {
+            "aquisalt": 0.507185352810192,
+            "mf6": 0.5102208814188123,
+            "relative": -0.005949440172223433
+          },
+          "J_minus_kg_per_day_domain": {
+            "aquisalt": -7495.556101059481,
+            "mf6": -7495.386985049716,
+            "relative": -2.2562678898713832e-05
+          },
+          "J_minus_kg_per_day_central": {
+            "aquisalt": 125.82125038866768,
+            "mf6": 135.76458350931142,
+            "relative": -0.07323952140995431
+          },
+          "J_plus_kg_per_day_domain": {
+            "aquisalt": 170478.3024401165,
+            "mf6": 38431.27698357438,
+            "relative": 3.435926043076303
+          },
+          "J_plus_kg_per_day_central": {
+            "aquisalt": 1456.7430933793728,
+            "mf6": 1199.9324946874654,
+            "relative": 0.21402087186479302
+          },
+          "J_minus_down_kg_per_day_domain": {
+            "aquisalt": 482.7029684890768,
+            "mf6": 486.3404077981399,
+            "relative": -0.0074792043818264235
+          },
+          "lower_mass_kg": {
+            "aquisalt": 3001601936.081005,
+            "mf6": 3001593298.1080675,
+            "relative": 2.8777959169313574e-06
+          },
+          "aquitard_mass_kg": {
+            "aquisalt": 3501313720.0327964,
+            "mf6": 2146953537.5031104,
+            "relative": 0.6308288273926952
+          },
+          "lower_mass_with_elastic_kg_aquisalt": 3001576889.4067435
+        }
+      ],
+      "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+      "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+      "mf6_budget_tables": 2958,
+      "mf6_wall_time_s": 8573.6417912
+    }
+  },
+  "consistency": {
+    "settings": {
+      "concentration_g_per_l": 2.0,
+      "E0_m_per_day": 0.0,
+      "output_days": [
+        30.0,
+        365.0
+      ],
+      "Na": 10,
+      "note": "evaporation off: with E > 0 the evaporated water leaves its salt and c rises above 2 in both models"
+    },
+    "aquisalt_max_abs_deviation_g_per_l": 1.8118839761882555e-13,
+    "mf6": {
+      "on": {
+        "max_abs_deviation_g_per_l": 3.086420008457935e-14,
+        "saved_steps_checked": 91,
+        "gwt_max_abs_percent_discrepancy": 0.0,
+        "gwf_max_abs_percent_discrepancy": 0.0
+      },
+      "off": {
+        "max_abs_deviation_g_per_l": 1.0722089882619912e-11,
+        "saved_steps_checked": 91,
+        "gwt_max_abs_percent_discrepancy": 0.0,
+        "gwf_max_abs_percent_discrepancy": 0.0
+      }
+    },
+    "aquisalt_scope": "every step, c1, c2 and every aquitard sublayer",
+    "mf6_scope": "every step (saved), every cell of every layer"
+  },
+  "refinement": {
+    "settings": {
+      "base_config": "base.json",
+      "dx_values_m": [
+        45.0,
+        15.0
+      ],
+      "Na": 10,
+      "note": "Delta-x refinement on the 2025 m domain (uniform grid; the well stays at a cell centre for 45 and 15 m): does the aquisalt - MF6 difference shrink with the horizontal grid? Same salt and time blocks as the cases"
+    },
+    "results": {
+      "dx45": {
+        "dx_m": 45.0,
+        "grid_shape": [
+          45,
+          45
+        ],
+        "rows": [
+          {
+            "time_day": 365.0,
+            "h_m": {
+              "max_abs_diff_domain": 2.2571202311638672e-05,
+              "max_abs_diff_central": 2.2571202311638672e-05,
+              "aquisalt_central_mean": 19.82028869937946,
+              "mf6_central_mean": 19.820299792698094
+            },
+            "H_m": {
+              "max_abs_diff_domain": 4.715582832659493e-06,
+              "max_abs_diff_central": 4.715582832659493e-06,
+              "aquisalt_central_mean": 19.87499084361834,
+              "mf6_central_mean": 19.87499237551545
+            },
+            "c1_g_per_l": {
+              "max_abs_diff_domain": 0.04328047020308734,
+              "max_abs_diff_central": 0.04328047020308734,
+              "aquisalt_central_mean": 5.196534678195686,
+              "mf6_central_mean": 5.221000096408573
+            },
+            "c2_g_per_l": {
+              "max_abs_diff_domain": 8.477663016037695e-13,
+              "max_abs_diff_central": 8.477663016037695e-13,
+              "aquisalt_central_mean": 0.5000000000000002,
+              "mf6_central_mean": 0.5000000000003656
+            },
+            "c2_well_g_per_l": {
+              "aquisalt": 0.5000000000000452,
+              "mf6": 0.500000000000893,
+              "relative": -1.695532603204511e-12
+            },
+            "J_minus_kg_per_day_domain": {
+              "aquisalt": -22.431298021887024,
+              "mf6": -22.420949902806253,
+              "relative": -0.0004615379422205216
+            },
+            "J_minus_kg_per_day_central": {
+              "aquisalt": -22.431298021887024,
+              "mf6": -22.420949902806253,
+              "relative": -0.0004615379422205216
+            },
+            "J_plus_kg_per_day_domain": {
+              "aquisalt": 2279.3595451963392,
+              "mf6": 1800.8860486641283,
+              "relative": 0.2656878245501073
+            },
+            "J_plus_kg_per_day_central": {
+              "aquisalt": 2279.3595451963392,
+              "mf6": 1800.8860486641283,
+              "relative": 0.2656878245501073
+            },
+            "J_minus_down_kg_per_day_domain": {
+              "aquisalt": 4.164599258517002,
+              "mf6": 4.165111675034608,
+              "relative": -0.00012302587723570446
+            },
+            "lower_mass_kg": {
+              "aquisalt": 10251562.500000006,
+              "mf6": 10251562.500007497,
+              "relative": -7.30772386180295e-13
+            },
+            "aquitard_mass_kg": {
+              "aquisalt": 5560544.533232386,
+              "mf6": 5262878.328577365,
+              "relative": 0.05655958319209046
+            },
+            "lower_mass_with_elastic_kg_aquisalt": 10251536.86921641
+          },
+          {
+            "time_day": 1825.0,
+            "h_m": {
+              "max_abs_diff_domain": 2.2775780749384467e-05,
+              "max_abs_diff_central": 2.2775780749384467e-05,
+              "aquisalt_central_mean": 19.819209810549882,
+              "mf6_central_mean": 19.819221097767944
+            },
+            "H_m": {
+              "max_abs_diff_domain": 4.787217239510255e-06,
+              "max_abs_diff_central": 4.787217239510255e-06,
+              "aquisalt_central_mean": 19.874920813613738,
+              "mf6_central_mean": 19.874922375674522
+            },
+            "c1_g_per_l": {
+              "max_abs_diff_domain": 0.12969393824964648,
+              "max_abs_diff_central": 0.12969393824964648,
+              "aquisalt_central_mean": 5.988775951233704,
+              "mf6_central_mean": 6.043399433601908
+            },
+            "c2_g_per_l": {
+              "max_abs_diff_domain": 1.9908122950162976e-07,
+              "max_abs_diff_central": 1.9908122950162976e-07,
+              "aquisalt_central_mean": 0.5000000001182097,
+              "mf6_central_mean": 0.5000000003030685
+            },
+            "c2_well_g_per_l": {
+              "aquisalt": 0.5000000555148926,
+              "mf6": 0.5000002545961221,
+              "relative": -3.981622562621267e-07
+            },
+            "J_minus_kg_per_day_domain": {
+              "aquisalt": -22.844926084899157,
+              "mf6": -22.83417672280904,
+              "relative": -0.0004707575937861227
+            },
+            "J_minus_kg_per_day_central": {
+              "aquisalt": -22.844926084899157,
+              "mf6": -22.83417672280904,
+              "relative": -0.0004707575937861227
+            },
+            "J_plus_kg_per_day_domain": {
+              "aquisalt": 1436.717439389059,
+              "mf6": 1308.3297628520854,
+              "relative": 0.09813097598352861
+            },
+            "J_plus_kg_per_day_central": {
+              "aquisalt": 1436.717439389059,
+              "mf6": 1308.3297628520854,
+              "relative": 0.09813097598352861
+            },
+            "J_minus_down_kg_per_day_domain": {
+              "aquisalt": 4.081016072747451,
+              "mf6": 4.0817759953688935,
+              "relative": -0.00018617450401613134
+            },
+            "lower_mass_kg": {
+              "aquisalt": 10251562.502423666,
+              "mf6": 10251562.506213851,
+              "relative": -3.6971777259942074e-10
+            },
+            "aquitard_mass_kg": {
+              "aquisalt": 8146439.368606307,
+              "mf6": 7482656.9269122295,
+              "relative": 0.0887094581747705
+            },
+            "lower_mass_with_elastic_kg_aquisalt": 10251536.857281698
+          },
+          {
+            "time_day": 7300.0,
+            "h_m": {
+              "max_abs_diff_domain": 2.2775779001449337e-05,
+              "max_abs_diff_central": 2.2775779001449337e-05,
+              "aquisalt_central_mean": 19.81920981054815,
+              "mf6_central_mean": 19.819221097744446
+            },
+            "H_m": {
+              "max_abs_diff_domain": 4.787209839207662e-06,
+              "max_abs_diff_central": 4.787209839207662e-06,
+              "aquisalt_central_mean": 19.874920813613624,
+              "mf6_central_mean": 19.874922375671566
+            },
+            "c1_g_per_l": {
+              "max_abs_diff_domain": 0.2824636661857802,
+              "max_abs_diff_central": 0.2824636661857802,
+              "aquisalt_central_mean": 9.183090513456305,
+              "mf6_central_mean": 9.268979964485435
+            },
+            "c2_g_per_l": {
+              "max_abs_diff_domain": 0.00029104098188426075,
+              "max_abs_diff_central": 0.00029104098188426075,
+              "aquisalt_central_mean": 0.5000073113017284,
+              "mf6_central_mean": 0.500009192177011
+            },
+            "c2_well_g_per_l": {
+              "aquisalt": 0.5005358912436454,
+              "mf6": 0.5008269322255297,
+              "relative": -0.0005811208686221386
+            },
+            "J_minus_kg_per_day_domain": {
+              "aquisalt": -22.169389384095282,
+              "mf6": -21.838165274609743,
+              "relative": -0.015167213239778843
+            },
+            "J_minus_kg_per_day_central": {
+              "aquisalt": -22.169389384095282,
+              "mf6": -21.838165274609743,
+              "relative": -0.015167213239778843
+            },
+            "J_plus_kg_per_day_domain": {
+              "aquisalt": 1254.9920162537635,
+              "mf6": 1196.7396312622457,
+              "relative": 0.048675905326271245
+            },
+            "J_plus_kg_per_day_central": {
+              "aquisalt": 1254.9920162537635,
+              "mf6": 1196.7396312622457,
+              "relative": 0.048675905326271245
+            },
+            "J_minus_down_kg_per_day_domain": {
+              "aquisalt": 4.665663959298623,
+              "mf6": 4.968532252493418,
+              "relative": -0.06095729640132713
+            },
+            "lower_mass_kg": {
+              "aquisalt": 10251712.404533252,
+              "mf6": 10251750.968354277,
+              "relative": -3.761681408788983e-06
+            },
+            "aquitard_mass_kg": {
+              "aquisalt": 15178538.691479955,
+              "mf6": 14137396.288242714,
+              "relative": 0.07364456523745469
+            },
+            "lower_mass_with_elastic_kg_aquisalt": 10251686.758382935
+          }
+        ],
+        "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+        "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+        "wall_time_s": {
+          "aquisalt": 122.42469419999998,
+          "mf6": 183.91766160000043
+        }
+      },
+      "dx15": {
+        "dx_m": 15.0,
+        "grid_shape": [
+          135,
+          135
+        ],
+        "rows": [
+          {
+            "time_day": 365.0,
+            "h_m": {
+              "max_abs_diff_domain": 8.920570891746138e-06,
+              "max_abs_diff_central": 8.920570891746138e-06,
+              "aquisalt_central_mean": 19.820638852585205,
+              "mf6_central_mean": 19.82064020760728
+            },
+            "H_m": {
+              "max_abs_diff_domain": 4.877748821741079e-06,
+              "max_abs_diff_central": 4.877748821741079e-06,
+              "aquisalt_central_mean": 19.875046924675,
+              "mf6_central_mean": 19.87504811838966
+            },
+            "c1_g_per_l": {
+              "max_abs_diff_domain": 0.050864548618443806,
+              "max_abs_diff_central": 0.050864548618443806,
+              "aquisalt_central_mean": 5.1967393539033,
+              "mf6_central_mean": 5.221132936528699
+            },
+            "c2_g_per_l": {
+              "max_abs_diff_domain": 5.777478495616606e-11,
+              "max_abs_diff_central": 5.777478495616606e-11,
+              "aquisalt_central_mean": 0.4999999999999996,
+              "mf6_central_mean": 0.4999999999769561
+            },
+            "c2_well_g_per_l": {
+              "aquisalt": 0.5000000000000587,
+              "mf6": 0.4999999999451076,
+              "relative": 1.099023094873394e-10
+            },
+            "J_minus_kg_per_day_domain": {
+              "aquisalt": -22.310710061245985,
+              "mf6": -22.30425001670121,
+              "relative": -0.0002896328968665864
+            },
+            "J_minus_kg_per_day_central": {
+              "aquisalt": -22.310710061245985,
+              "mf6": -22.30425001670121,
+              "relative": -0.0002896328968665864
+            },
+            "J_plus_kg_per_day_domain": {
+              "aquisalt": 2279.937895458487,
+              "mf6": 1802.6105191118206,
+              "relative": 0.2647978425100141
+            },
+            "J_plus_kg_per_day_central": {
+              "aquisalt": 2279.937895458487,
+              "mf6": 1802.6105191118206,
+              "relative": 0.2647978425100141
+            },
+            "J_minus_down_kg_per_day_domain": {
+              "aquisalt": 4.146643224767196,
+              "mf6": 4.147004609599126,
+              "relative": -8.714358095797863e-05
+            },
+            "lower_mass_kg": {
+              "aquisalt": 10251562.499999993,
+              "mf6": 10251562.499527529,
+              "relative": 4.608699087719608e-11
+            },
+            "aquitard_mass_kg": {
+              "aquisalt": 5560660.277681263,
+              "mf6": 5263819.104878559,
+              "relative": 0.05639273821693248
+            },
+            "lower_mass_with_elastic_kg_aquisalt": 10251536.880714767
+          },
+          {
+            "time_day": 1825.0,
+            "h_m": {
+              "max_abs_diff_domain": 8.727614648762483e-06,
+              "max_abs_diff_central": 8.727614648762483e-06,
+              "aquisalt_central_mean": 19.819561906830938,
+              "mf6_central_mean": 19.819563194188323
+            },
+            "H_m": {
+              "max_abs_diff_domain": 4.915681884654077e-06,
+              "max_abs_diff_central": 4.915681884654077e-06,
+              "aquisalt_central_mean": 19.874977043352757,
+              "mf6_central_mean": 19.874978252542746
+            },
+            "c1_g_per_l": {
+              "max_abs_diff_domain": 0.12948970958385253,
+              "max_abs_diff_central": 0.12948970958385253,
+              "aquisalt_central_mean": 5.989912090108547,
+              "mf6_central_mean": 6.044369709896048
+            },
+            "c2_g_per_l": {
+              "max_abs_diff_domain": 2.07034498211911e-07,
+              "max_abs_diff_central": 2.07034498211911e-07,
+              "aquisalt_central_mean": 0.5000000000904166,
+              "mf6_central_mean": 0.5000000001722372
+            },
+            "c2_well_g_per_l": {
+              "aquisalt": 0.5000000581383397,
+              "mf6": 0.5000002651728379,
+              "relative": -4.140687768242367e-07
+            },
+            "J_minus_kg_per_day_domain": {
+              "aquisalt": -22.723602291462033,
+              "mf6": -22.716837593890205,
+              "relative": -0.00029778341918717106
+            },
+            "J_minus_kg_per_day_central": {
+              "aquisalt": -22.723602291462033,
+              "mf6": -22.716837593890205,
+              "relative": -0.00029778341918717106
+            },
+            "J_plus_kg_per_day_domain": {
+              "aquisalt": 1437.6195466831286,
+              "mf6": 1309.4042875694872,
+              "relative": 0.0979187714068313
+            },
+            "J_plus_kg_per_day_central": {
+              "aquisalt": 1437.6195466831286,
+              "mf6": 1309.4042875694872,
+              "relative": 0.0979187714068313
+            },
+            "J_minus_down_kg_per_day_domain": {
+              "aquisalt": 4.065103140776681,
+              "mf6": 4.065700411810301,
+              "relative": -0.00014690483142471694
+            },
+            "lower_mass_kg": {
+              "aquisalt": 10251562.501853822,
+              "mf6": 10251562.5035314,
+              "relative": -1.6364123172062154e-10
+            },
+            "aquitard_mass_kg": {
+              "aquisalt": 8147546.533653079,
+              "mf6": 7485414.215814781,
+              "relative": 0.08845633638274547
+            },
+            "lower_mass_with_elastic_kg_aquisalt": 10251536.868240718
+          },
+          {
+            "time_day": 7300.0,
+            "h_m": {
+              "max_abs_diff_domain": 8.72738148061103e-06,
+              "max_abs_diff_central": 8.72738148061103e-06,
+              "aquisalt_central_mean": 19.819561906829215,
+              "mf6_central_mean": 19.819563194092513
+            },
+            "H_m": {
+              "max_abs_diff_domain": 4.915577751063438e-06,
+              "max_abs_diff_central": 4.915577751063438e-06,
+              "aquisalt_central_mean": 19.874977043352647,
+              "mf6_central_mean": 19.874978252500455
+            },
+            "c1_g_per_l": {
+              "max_abs_diff_domain": 0.28318687010569654,
+              "max_abs_diff_central": 0.28318687010569654,
+              "aquisalt_central_mean": 9.188086617022341,
+              "mf6_central_mean": 9.273821639400389
+            },
+            "c2_g_per_l": {
+              "max_abs_diff_domain": 0.00027973252966106976,
+              "max_abs_diff_central": 0.00027973252966106976,
+              "aquisalt_central_mean": 0.5000068806596479,
+              "mf6_central_mean": 0.5000086919340941
+            },
+            "c2_well_g_per_l": {
+              "aquisalt": 0.5004595354314227,
+              "mf6": 0.5007392679610838,
+              "relative": -0.0005586390913580396
+            },
+            "J_minus_kg_per_day_domain": {
+              "aquisalt": -22.130705709516334,
+              "mf6": -21.815661167262682,
+              "relative": -0.014441209910539798
+            },
+            "J_minus_kg_per_day_central": {
+              "aquisalt": -22.130705709516334,
+              "mf6": -21.815661167262682,
+              "relative": -0.014441209910539798
+            },
+            "J_plus_kg_per_day_domain": {
+              "aquisalt": 1255.0782510284325,
+              "mf6": 1196.3265112473293,
+              "relative": 0.04911012104868152
+            },
+            "J_plus_kg_per_day_central": {
+              "aquisalt": 1255.0782510284325,
+              "mf6": 1196.3265112473293,
+              "relative": 0.04911012104868152
+            },
+            "J_minus_down_kg_per_day_domain": {
+              "aquisalt": 4.566091184512359,
+              "mf6": 4.8570518151173045,
+              "relative": -0.05990478209422152
+            },
+            "lower_mass_kg": {
+              "aquisalt": 10251703.575024843,
+              "mf6": 10251740.711811222,
+              "relative": -3.622485919501855e-06
+            },
+            "aquitard_mass_kg": {
+              "aquisalt": 15182323.772229573,
+              "mf6": 14141484.889458114,
+              "relative": 0.07360180991653574
+            },
+            "lower_mass_with_elastic_kg_aquisalt": 10251677.940548291
+          }
+        ],
+        "mf6_gwf_max_abs_percent_discrepancy": 0.0,
+        "mf6_gwt_max_abs_percent_discrepancy": 0.0,
+        "wall_time_s": {
+          "aquisalt": 1369.8214898000006,
+          "mf6": 1498.7143349000007
+        }
+      }
+    }
+  },
+  "wall_time_aquisalt_s": {
+    "5": 906.7088611999998,
+    "10": 904.5945633000001,
+    "20": 967.3283755000002
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t10_mf6",
+      "description": "T10: code-to-code comparison with MODFLOW 6 GWF + GWT (Langevin et al. 2022, USGS TM 6-A61); base scenario, the aquitard as N_a model layers",
+      "base_config": "base_wide10.json",
+      "transport": {
+        "fields": {
+          "n1": 0.15,
+          "n2": 0.25,
+          "b2_m": 20.0,
+          "nprime": 0.45,
+          "alpha_L1_m": 10.0,
+          "alpha_T1_m": 1.0,
+          "alpha_L2_m": 10.0,
+          "alpha_T2_m": 1.0,
+          "Dstar1_m2_per_day": 8.64e-05,
+          "Dstar2_m2_per_day": 8.64e-05,
+          "alphaprime_z_m": 0.05,
+          "Dprime_star_m2_per_day": 8.64e-05,
+          "H_reference_m": 20.0
+        },
+        "initial": {
+          "c1_g_per_l": 5.0,
+          "c2_g_per_l": 0.5,
+          "cprime_g_per_l": 0.5
+        },
+        "recharge_concentration_g_per_l": 1.0,
+        "boundary_inflow_concentration_g_per_l": {
+          "upper": 5.0,
+          "lower": 0.5
+        },
+        "injection_concentration_g_per_l": 0.0,
+        "aquitard": {
+          "M_min": 10,
+          "M_rule": "peclet_only"
+        },
+        "advection": "upwind",
+        "dispersion_tensor": "diagonal"
+      },
+      "time": {
+        "output_days": [
+          365.0,
+          1825.0,
+          7300.0
+        ],
+        "max_step_day": 5.0,
+        "step_schedule": {
+          "type": "geometric",
+          "first_step_day": 0.1,
+          "growth_ratio": 1.2
+        },
+        "max_picard_iterations": 100
+      },
+      "mf6": {
+        "aquitard_Ss_per_m": 0.0,
+        "upper_Ss_per_m": 0.0,
+        "horizon_k33_equals_kh": true,
+        "cell_averaging": "AMT-HMK",
+        "boundary": "GHB on the edge cells, conductance T dy / (dx / 2) with the initial saturated thickness of the upper layer (the package uses the current one)",
+        "ims": {
+          "gwf_outer_dvclose": 1e-09,
+          "gwf_inner_dvclose": 1e-10,
+          "gwf_inner_rclose": 1e-06,
+          "gwt_outer_dvclose": 1e-10,
+          "gwt_inner_dvclose": 1e-11,
+          "gwt_inner_rclose": 1e-08,
+          "outer_maximum": 200,
+          "inner_maximum": 500
+        }
+      },
+      "cases": [
+        {
+          "label": "Na5",
+          "Na": 5,
+          "advection": "UPSTREAM",
+          "xt3d": false,
+          "kh_factor": 1.0
+        },
+        {
+          "label": "Na10",
+          "Na": 10,
+          "advection": "UPSTREAM",
+          "xt3d": false,
+          "kh_factor": 1.0
+        },
+        {
+          "label": "Na20",
+          "Na": 20,
+          "advection": "UPSTREAM",
+          "xt3d": false,
+          "kh_factor": 1.0
+        },
+        {
+          "label": "Na10_tvd",
+          "Na": 10,
+          "advection": "TVD",
+          "xt3d": false,
+          "kh_factor": 1.0
+        },
+        {
+          "label": "Na10_xt3d",
+          "Na": 10,
+          "advection": "UPSTREAM",
+          "xt3d": true,
+          "kh_factor": 1.0
+        },
+        {
+          "label": "Na10_kh10",
+          "Na": 10,
+          "advection": "UPSTREAM",
+          "xt3d": false,
+          "kh_factor": 10.0
+        },
+        {
+          "label": "Na10_G10",
+          "Na": 10,
+          "Ng": 10,
+          "horizon_ratio": 1.5,
+          "advection": "UPSTREAM",
+          "xt3d": false,
+          "kh_factor": 1.0,
+          "gwf_ims_override": {
+            "gwf_outer_dvclose": 1e-08,
+            "gwf_inner_dvclose": 1e-09,
+            "gwf_inner_rclose": 0.001,
+            "preconditioner_levels": 7,
+            "preconditioner_drop_tolerance": 1e-08,
+            "gwf_rclose_strict": false,
+            "under_relaxation": "NONE",
+            "backtracking_number": 0
+          },
+          "gwf_ims_override_note": "first run (11.12.2026) failed in the first time step: with STRICT the outer iteration needs the first inner iteration to meet inner_dvclose 1e-10, but the head change stays at 5e-10..8e-10 m and the residual at 1.5e-4..1.8e-4 m3/d (round-off floor with the 0.18 m layers next to the aquitard and 45..2000 m cells; flows ~1e3 m3/d). inner_dvclose 1e-9, inner_rclose 1e-3 m3/d and ILUT (levels 7, drop 1e-8) converge. Second run (16.12.2026) failed in stress period 15 (dt 1.28 d): the outer head change stayed at 1.2e-9..1.8e-9 m for 190 outer iterations (round-off floor above outer_dvclose 1e-9). outer_dvclose 1e-8 m alone did not help (third run 16.12.2026: period 8 with 85+ outer iterations, head change 1e-8..2.5e-7 m, inner iterations at the 500 limit). 25-period tests on copies of the input files: without under-relaxation and backtracking but with STRICT, period 7 failed; without STRICT as well, all 25 periods converged in 2-5 outer iterations, PERCENT DISCREPANCY 0.00. Used for this case only: rclose without STRICT, UNDER_RELAXATION NONE, BACKTRACKING_NUMBER 0, outer_dvclose 1e-8"
+        }
+      ],
+      "cases_note": "Ng = 1 (one MF6 layer per horizon) unless given; Na10_G10: each horizon as 10 layers growing by 1.5 away from the aquitard (thinnest 0.18 m in the upper, 0.18 m in the lower horizon), to show the part of the J+ and J- difference that comes from the horizon vertical resistance (T10c)",
+      "consistency": {
+        "concentration_g_per_l": 2.0,
+        "E0_m_per_day": 0.0,
+        "output_days": [
+          30.0,
+          365.0
+        ],
+        "Na": 10,
+        "note": "evaporation off: with E > 0 the evaporated water leaves its salt and c rises above 2 in both models"
+      },
+      "refinement": {
+        "base_config": "base.json",
+        "dx_values_m": [
+          45.0,
+          15.0
+        ],
+        "Na": 10,
+        "note": "Delta-x refinement on the 2025 m domain (uniform grid; the well stays at a cell centre for 45 and 15 m): does the aquisalt - MF6 difference shrink with the horizontal grid? Same salt and time blocks as the cases"
+      },
+      "central_half_width_m": 1012.5,
+      "parallel_processes": 4,
+      "workspace": "results/mf6/t10"
+    },
+    "git_commit": "6dda44bee380f1733e768b95b9e7e1b811016326-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-16T18:52:59.798139+00:00",
+    "wall_time_s": 11204.1542604
+  }
+}

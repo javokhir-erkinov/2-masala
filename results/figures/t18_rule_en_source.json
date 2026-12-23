@@ -1,0 +1,90 @@
+{
+  "figure": "results/figures/t18_rule_en.png",
+  "script": "experiments/t18_rule.py --figure-only",
+  "sources": [
+    {
+      "file": "results/json/t18_rule.json",
+      "sha256": "6fc69bec71fd2939a3dd7165e85adbdef96f86b6cb8439a80334c84ebc58cf9e"
+    },
+    {
+      "file": "results/json/t6_error_map.json",
+      "sha256": "8f4c2cfe46502070864bbaee409ffcbc4ac650bee24dc55a129b8e12953ff4a8"
+    },
+    {
+      "file": "results/json/t6_eps_check.json",
+      "sha256": "72fa2e01e12b47887c6c17d3daaa5eb5090d0e172b473dbb6519d869bad46b78"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "rule_5pct_all_R_Phi": {
+      "M1": {
+        "t_over_td_from": 0.001,
+        "Pe_prime_up_to": 0.046415888336127774
+      },
+      "M2": {
+        "t_over_td_from": 6.235507341273912,
+        "Pe_prime_up_to": 0.021544346900318832
+      }
+    },
+    "field_points_total": 7,
+    "field_points_outside_t_axis_drawn_at_edge": [
+      {
+        "source": "Johnson-Cherry-Pankow 1989",
+        "Pe_prime": 2.9707582325652138,
+        "t_over_td": 0.00010098432,
+        "drawn_at_t_over_td": 0.001
+      },
+      {
+        "source": "Johnson-Cherry-Pankow 1989",
+        "Pe_prime": 2.376606586052171,
+        "t_over_td": 0.00012623040000000002,
+        "drawn_at_t_over_td": 0.001
+      },
+      {
+        "source": "Johnson-Cherry-Pankow 1989",
+        "Pe_prime": 1.9805054883768094,
+        "t_over_td": 0.00015147648,
+        "drawn_at_t_over_td": 0.001
+      }
+    ],
+    "rowe_booker_points_drawn": 54,
+    "field_points_min_abs_error_base_down": {
+      "M1": 0.31138698979229384,
+      "M2": 30620.46642268039
+    },
+    "field_points_inside_map": 4,
+    "field_points_reading": [
+      "A_pore"
+    ],
+    "eps_check": {
+      "undefined_threshold": "m2_M0 < 0.01 n2 b2 c1 (t6_eps_check.json)",
+      "field_points_eps_defined": 0,
+      "field_points_m2_M0_over_M_in_range": [
+        6.285387199782988e-151,
+        9.065345358241117e-06
+      ],
+      "field_points_abs_dm2_over_M_in": {
+        "M1": [
+          4.8567301661509796e-151,
+          4.714419173947318e-06
+        ],
+        "M2": [
+          0.009420133088181036,
+          0.1304943073733899
+        ]
+      },
+      "hendry_abs_dm2_over_M_in": {
+        "M1": [
+          1.2464683948603941e-08,
+          4.714419173947318e-06
+        ],
+        "M2": [
+          0.10360802642584206,
+          0.1304943073733899
+        ]
+      }
+    }
+  }
+}

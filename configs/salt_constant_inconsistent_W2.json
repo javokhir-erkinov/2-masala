@@ -1,0 +1,208 @@
+{
+  "name": "salt_constant_concentration_inconsistent_W2",
+  "domain": {
+    "length_x_m": 400.0,
+    "length_y_m": 400.0,
+    "dx_m": 50.0,
+    "dy_m": 50.0
+  },
+  "fields": {
+    "K1_m_per_day": [
+      [
+        10.0,
+        12.0,
+        8.0,
+        15.0,
+        9.0,
+        11.0,
+        7.0,
+        10.0
+      ],
+      [
+        6.0,
+        10.0,
+        20.0,
+        11.0,
+        7.0,
+        9.0,
+        13.0,
+        8.0
+      ],
+      [
+        14.0,
+        9.0,
+        10.0,
+        5.0,
+        12.0,
+        10.0,
+        6.0,
+        15.0
+      ],
+      [
+        8.0,
+        16.0,
+        7.0,
+        10.0,
+        13.0,
+        4.0,
+        11.0,
+        9.0
+      ],
+      [
+        11.0,
+        6.0,
+        12.0,
+        9.0,
+        10.0,
+        18.0,
+        8.0,
+        12.0
+      ],
+      [
+        9.0,
+        13.0,
+        5.0,
+        14.0,
+        8.0,
+        10.0,
+        16.0,
+        7.0
+      ],
+      [
+        12.0,
+        7.0,
+        11.0,
+        6.0,
+        15.0,
+        9.0,
+        10.0,
+        13.0
+      ],
+      [
+        10.0,
+        11.0,
+        9.0,
+        12.0,
+        7.0,
+        14.0,
+        8.0,
+        10.0
+      ]
+    ],
+    "Sy": 0.15,
+    "z1_m": 0.0,
+    "zs_m": 22.0,
+    "Kprime_m_per_day": 0.001,
+    "bprime_m": 5.0,
+    "T2_m2_per_day": 600.0,
+    "S2": 0.0001
+  },
+  "initial": {
+    "h_m": 20.0,
+    "H_m": 20.0
+  },
+  "boundaries": {
+    "upper": {
+      "west": {
+        "type": "dirichlet",
+        "head_m": 20.3
+      },
+      "east": {
+        "type": "dirichlet",
+        "head_m": 19.8
+      },
+      "south": {
+        "type": "no_flow"
+      },
+      "north": {
+        "type": "no_flow"
+      }
+    },
+    "lower": {
+      "west": {
+        "type": "robin",
+        "chi_m_per_day": 0.5,
+        "external_head_m": 20.2
+      },
+      "east": {
+        "type": "dirichlet",
+        "head_m": 19.9
+      },
+      "south": {
+        "type": "no_flow"
+      },
+      "north": {
+        "type": "no_flow"
+      }
+    }
+  },
+  "forcing": {
+    "recharge_m_per_day": 0.0005,
+    "evaporation": {
+      "E0_m_per_day": 0.0,
+      "delta_critical_m": 3.0,
+      "nu": 1.0
+    },
+    "wells": [
+      {
+        "layer": "lower",
+        "x_m": 175.0,
+        "y_m": 175.0,
+        "rate_m3_per_day": 300.0
+      },
+      {
+        "layer": "upper",
+        "x_m": 325.0,
+        "y_m": 125.0,
+        "rate_m3_per_day": 30.0
+      },
+      {
+        "layer": "lower",
+        "x_m": 275.0,
+        "y_m": 275.0,
+        "rate_m3_per_day": -100.0
+      }
+    ]
+  },
+  "time": {
+    "output_days": [
+      100.0
+    ],
+    "max_step_day": 1.0,
+    "max_picard_iterations": 100
+  },
+  "transport": {
+    "fields": {
+      "n1": 0.15,
+      "n2": 0.25,
+      "b2_m": 20.0,
+      "nprime": 0.45,
+      "alpha_L1_m": 10.0,
+      "alpha_T1_m": 1.0,
+      "alpha_L2_m": 10.0,
+      "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-05,
+      "Dstar2_m2_per_day": 8.64e-05,
+      "alphaprime_z_m": 0.05,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": 2.0,
+      "c2_g_per_l": 2.0,
+      "cprime_g_per_l": 2.0
+    },
+    "recharge_concentration_g_per_l": 2.0,
+    "boundary_inflow_concentration_g_per_l": {
+      "upper": 2.0,
+      "lower": 2.0
+    },
+    "injection_concentration_g_per_l": 2.0,
+    "aquitard": {
+      "M_min": 8
+    },
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal",
+    "lower_storage_consistent": false
+  }
+}

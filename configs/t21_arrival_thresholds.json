@@ -1,0 +1,50 @@
+{
+  "name": "t21_arrival_thresholds",
+  "description": "Series 21: arrival times at several threshold concentrations from stored series only; no model run",
+  "output": "t21_arrival_thresholds",
+  "inputs": {
+    "refined": {"file": "results/json/t20_arrival_grids.json", "series": "series/<c|d>|<L1|L2|L3>", "keys": ["time_day", "c2_well", "c2_observation"], "observation": "arrival/<case>/<level>/observation"},
+    "grid45": {"file": "results/json/t0_5a_crossing_v10.json", "rows": "runs/<run>/rows", "keys": ["time_day", "c2_well_g_per_l", "c2_observation_g_per_l"],
+               "runs": {"c": "t9_c_window_seed12345", "d": "t9_d_heterogeneous_K1_and_window_seed{seed}"}}
+  },
+  "cases": ["c", "d"],
+  "seed": 12345,
+  "ensemble_seeds": [12345, 20261, 31337, 40961, 52711, 60013, 71719, 80021, 91193, 104729],
+  "ensemble_thresholds": [0.75, 1.0],
+  "grids": {"L1": 50.0, "L2": 25.0, "L3": 12.5, "45m": 45.0},
+  "thresholds_g_per_l": [0.6, 0.7, 0.75, 0.8, 0.9, 1.0],
+  "crossing": "experiments.t0_5a_crossing.crossing (first value >= limit, linear interpolation); slope = difference quotient of the two points around the crossing",
+  "year_days": 365.25,
+  "gci": {"function": "experiments.t16_gci.gci", "order": ["L3", "L2", "L1"], "safety_factor": 1.25, "rule": "Richardson value only for monotone convergence"},
+  "observation_two_grids": {"levels": ["L3", "L2"], "formal_order": 1, "estimate": "2 T_L3 - T_L2", "index": "1.25 |T_L2 - T_L3| / T_L3",
+                            "reason": "on the 50 m grid the point lies half-way between two cell centres in x and the western cell is cut by the window edge"},
+  "concentration_days": [1825.0, 3650.0, 7300.0],
+  "background_g_per_l": 0.5,
+  "share_thresholds_g_per_l": [1.0, 0.75],
+  "expected": {
+    "source": "values from an earlier check; comparison only",
+    "tolerance_relative": 0.01,
+    "tolerance_slope_relative": 0.05,
+    "order": ["L1", "L2", "L3", "45m"],
+    "well_day": {
+      "c": {"0.6": [1317.0, 1260.3, 1224.9, 1236.2], "0.75": [1887.4, 1765.8, 1709.1, 1805.8], "0.9": [2638.5, 2451.1, 2376.7, 2595.5], "1.0": [3655.1, 3341.4, 3174.5, 3958.9]},
+      "d": {"0.6": [1132.0, 1093.4, 1069.5, 1066.2], "0.75": [1607.8, 1506.7, 1456.9, 1543.9], "0.9": [2179.9, 2029.3, 1963.5, 2136.5], "1.0": [2741.8, 2546.9, 2467.9, 2772.0]}
+    },
+    "observation_day": {"c": {"0.75": [678.9, 547.4, 538.2, 536.8]}, "d": {"0.75": [629.7, 491.0, 482.4, 481.2]}},
+    "lead_year": {
+      "c": {"0.75": [3.31, 3.34, 3.21, 3.47], "1.0": [7.75, 7.30, 6.89, 9.04]},
+      "d": {"0.75": [2.68, 2.78, 2.67, 2.91], "1.0": [5.41, 5.30, 5.13, 5.98]}
+    },
+    "inside_series": {"c": {"0.6": true, "0.7": true, "0.75": true, "0.8": true, "0.9": true, "1.0": false},
+                      "d": {"0.6": false, "0.7": true, "0.75": true, "0.8": true, "0.9": true, "1.0": false}},
+    "gci_well_0.75": {"c": {"p": 1.10, "GCI_fine_percent": 3.64}, "d": {"p": 1.02, "GCI_fine_percent": 4.12}},
+    "slope_1.0": {"c": {"L1": 5.7e-5, "L3": 8.0e-5, "45m": 3.5e-5}, "d": {"L3": 1.6e-4, "45m": 1.2e-4}},
+    "c2_well_20yr": {"c": [1.0463, 1.0379, 1.0344, 1.0363], "d": [1.1531, 1.1488, 1.1469, 1.1427]},
+    "c2_45m_when_L1_reaches_1.0": {"c": 0.9878},
+    "observation_1.0_two_grids": {"c": {"index_percent": 3.4, "estimate_day": 639.0}, "d": {"index_percent": 3.5, "estimate_day": 577.5}},
+    "ensemble": {
+      "0.75": {"reached": 10, "well_day": [1436.0, 2028.0], "lead_year": [2.75, 3.98]},
+      "1.0": {"reached": 7, "well_day": [2316.0, 4713.0], "not_reached_c2_20yr": {"31337": 0.9979, "52711": 0.9579, "91193": 0.9977}}
+    }
+  }
+}

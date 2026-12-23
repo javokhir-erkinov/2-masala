@@ -1,0 +1,17 @@
+{
+  "name": "t0_5a_balance",
+  "description": "Salt-balance denominators (gross turnover, legacy, total mass) on T4 and the T7 base run; physical results against the earlier runs; leakage direction of the base scenario",
+  "t4_config": "t4_balance_3a.json",
+  "t4_reference_json": "t4_balance_3a.json",
+  "t7_config": "t7_evap_pumping.json",
+  "t7_label": "base",
+  "t7_reference_json": "t7_evap_pumping.json",
+  "t7_reference_maps": "t7_evap_pumping_maps.npz",
+  "criterion": 1e-10,
+  "direction_times_day": [
+    365.0,
+    1825.0,
+    7300.0
+  ],
+  "parallel_processes": 2
+}

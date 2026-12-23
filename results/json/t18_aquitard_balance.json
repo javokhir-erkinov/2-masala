@@ -1,0 +1,412 @@
+{
+  "description": "Series 18: Fig. 4 (ratio of error to estimate), Fig. 3 (signed error), salt balance of the aquitard in the base scenario, statistics of the ln K1 fields; written before the runs",
+  "quantities": {
+    "top_in_kg": "(i) time integral of the sum over cells of max(J+, 0) A",
+    "top_out_kg": "(ii) time integral of the sum over cells of max(-J+, 0) A",
+    "bottom_in_kg": "(iii) time integral of the sum over cells of max(-J-, 0) A, from the lower aquifer into the aquitard",
+    "bottom_out_kg": "(iv) time integral of the sum over cells of max(J-, 0) A, from the aquitard into the lower aquifer",
+    "mass_change_kg": "(v) salt mass of the aquitard (sum over sublayers) minus its initial value",
+    "residual_kg": "(vi) (i) - (ii) + (iii) - (iv) - (v)",
+    "relative_residual": "|residual| / ((i) + (ii) + (iii) + (iv))"
+  },
+  "bottom_parts": "bottom_in and bottom_out are also split by the sign of q_L; the advective share of bottom_in is the time integral of max(-q_L, 0) c2 A with c2 at the end of the step",
+  "initial_mass_kg": 1350700312.5000002,
+  "rows": [
+    {
+      "time_day": 10.0,
+      "top_in_kg": 79093768.19210413,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 4122.427428629561,
+      "bottom_out_kg": 4319.242780849858,
+      "mass_change_kg": 79093571.37675142,
+      "residual_kg": 4.917383193969727e-07,
+      "relative_residual": 6.21649281673545e-15,
+      "net_top_kg": 79093768.19210413,
+      "net_bottom_in_kg": -196.81535222029652,
+      "share_of_change_from_top": 1.000002488386215,
+      "share_of_change_from_below": -2.4883862088208593e-06,
+      "c2_well_g_per_l": 0.5,
+      "cells_upward_leakage": 1808,
+      "cells_downward_leakage": 6841,
+      "bottom_in_upward_leakage_kg": 4122.427428629561,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 0.0,
+      "bottom_out_downward_leakage_kg": 4319.242780849858,
+      "advective_bottom_in_kg": 4122.427428628246,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 0
+    },
+    {
+      "time_day": 30.0,
+      "top_in_kg": 137788358.85766134,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 29233.16551258015,
+      "bottom_out_kg": 13391.644900944415,
+      "mass_change_kg": 137804200.37827134,
+      "residual_kg": 1.6391277313232422e-06,
+      "relative_residual": 1.1892302352500046e-14,
+      "net_top_kg": 137788358.85766134,
+      "net_bottom_in_kg": 15841.520611635737,
+      "share_of_change_from_top": 0.9998850432674293,
+      "share_of_change_from_below": 0.0001149567325825403,
+      "c2_well_g_per_l": 0.5000000000000004,
+      "cells_upward_leakage": 1800,
+      "cells_downward_leakage": 6849,
+      "bottom_in_upward_leakage_kg": 29233.165512580148,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 0.0,
+      "bottom_out_downward_leakage_kg": 13391.644900944415,
+      "advective_bottom_in_kg": 29233.165512571075,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 0
+    },
+    {
+      "time_day": 100.0,
+      "top_in_kg": 252968054.47462538,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 247896.24608268306,
+      "bottom_out_kg": 45291.825762820685,
+      "mass_change_kg": 253170658.89494777,
+      "residual_kg": -2.5033950805664062e-06,
+      "relative_residual": 9.884635546266258e-15,
+      "net_top_kg": 252968054.47462538,
+      "net_bottom_in_kg": 202604.42031986237,
+      "share_of_change_from_top": 0.9991997318282982,
+      "share_of_change_from_below": 0.000800268171691777,
+      "c2_well_g_per_l": 0.5000000000000001,
+      "cells_upward_leakage": 1800,
+      "cells_downward_leakage": 6849,
+      "bottom_in_upward_leakage_kg": 247896.24608268306,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 0.0,
+      "bottom_out_downward_leakage_kg": 45291.825762820685,
+      "advective_bottom_in_kg": 247896.24608268408,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 0
+    },
+    {
+      "time_day": 365.0,
+      "top_in_kg": 481384048.6760566,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 1927713.127843953,
+      "bottom_out_kg": 166546.51400383454,
+      "mass_change_kg": 483145215.28991675,
+      "residual_kg": -1.996755599975586e-05,
+      "relative_residual": 4.1299797025488206e-14,
+      "net_top_kg": 481384048.6760566,
+      "net_bottom_in_kg": 1761166.6138401185,
+      "share_of_change_from_top": 0.9963547882538725,
+      "share_of_change_from_below": 0.003645211746086134,
+      "c2_well_g_per_l": 0.4999999999999992,
+      "cells_upward_leakage": 1808,
+      "cells_downward_leakage": 6841,
+      "bottom_in_upward_leakage_kg": 1927713.127843953,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 0.0,
+      "bottom_out_downward_leakage_kg": 166546.51400383454,
+      "advective_bottom_in_kg": 1927713.1278441944,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 0
+    },
+    {
+      "time_day": 1000.0,
+      "top_in_kg": 785207684.8885273,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 6933521.427433438,
+      "bottom_out_kg": 456288.35747648304,
+      "mass_change_kg": 791684917.9585545,
+      "residual_kg": -7.021427154541016e-05,
+      "relative_residual": 8.85875517110227e-14,
+      "net_top_kg": 785207684.8885273,
+      "net_bottom_in_kg": 6477233.069956955,
+      "share_of_change_from_top": 0.9918184205318329,
+      "share_of_change_from_below": 0.00818157946807829,
+      "c2_well_g_per_l": 0.49999999999999745,
+      "cells_upward_leakage": 1816,
+      "cells_downward_leakage": 6833,
+      "bottom_in_upward_leakage_kg": 6933521.427433438,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 0.0,
+      "bottom_out_downward_leakage_kg": 456288.357476483,
+      "advective_bottom_in_kg": 6933521.427434647,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 0
+    },
+    {
+      "time_day": 1825.0,
+      "top_in_kg": 1052378107.6346887,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 13535363.989673011,
+      "bottom_out_kg": 832285.4962708892,
+      "mass_change_kg": 1065081186.1282384,
+      "residual_kg": -0.0001475811004638672,
+      "relative_residual": 1.383470236265285e-13,
+      "net_top_kg": 1052378107.6346887,
+      "net_bottom_in_kg": 12703078.493402122,
+      "share_of_change_from_top": 0.9880731359646604,
+      "share_of_change_from_below": 0.011926864035201011,
+      "c2_well_g_per_l": 0.5000000000547357,
+      "cells_upward_leakage": 1816,
+      "cells_downward_leakage": 6833,
+      "bottom_in_upward_leakage_kg": 13535363.989673011,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 0.0,
+      "bottom_out_downward_leakage_kg": 832285.496270889,
+      "advective_bottom_in_kg": 13535363.989676075,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 0
+    },
+    {
+      "time_day": 3650.0,
+      "top_in_kg": 1489220963.7214339,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 28141319.39200933,
+      "bottom_out_kg": 1664010.4048254502,
+      "mass_change_kg": 1515698272.708977,
+      "residual_kg": -0.0003592967987060547,
+      "relative_residual": 2.3653099372880185e-13,
+      "net_top_kg": 1489220963.7214339,
+      "net_bottom_in_kg": 26477308.98718388,
+      "share_of_change_from_top": 0.982531279830371,
+      "share_of_change_from_below": 0.017468720169391973,
+      "c2_well_g_per_l": 0.500014519785819,
+      "cells_upward_leakage": 1816,
+      "cells_downward_leakage": 6833,
+      "bottom_in_upward_leakage_kg": 28141319.39200933,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 0.0,
+      "bottom_out_downward_leakage_kg": 1664010.4048254502,
+      "advective_bottom_in_kg": 28141319.517322082,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 0
+    },
+    {
+      "time_day": 5475.0,
+      "top_in_kg": 1843911877.6401284,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 42747151.89701473,
+      "bottom_out_kg": 2496358.3250433095,
+      "mass_change_kg": 1884162671.2126443,
+      "residual_kg": -0.0005445480346679688,
+      "relative_residual": 2.8824946754866597e-13,
+      "net_top_kg": 1843911877.6401284,
+      "net_bottom_in_kg": 40250793.57197142,
+      "share_of_change_from_top": 0.9786373044177705,
+      "share_of_change_from_below": 0.02136269558194042,
+      "c2_well_g_per_l": 0.50071121495295,
+      "cells_upward_leakage": 1816,
+      "cells_downward_leakage": 6833,
+      "bottom_in_upward_leakage_kg": 42747151.89701473,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 0.0,
+      "bottom_out_downward_leakage_kg": 2496358.3250433095,
+      "advective_bottom_in_kg": 42747277.82495844,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 0
+    },
+    {
+      "time_day": 7300.0,
+      "top_in_kg": 2162445941.252092,
+      "top_out_kg": 0.0,
+      "bottom_in_kg": 57348564.35988175,
+      "bottom_out_kg": 3337167.5009483984,
+      "mass_change_kg": 2216457338.1117773,
+      "residual_kg": -0.0007519721984863281,
+      "relative_residual": 3.382490599098816e-13,
+      "net_top_kg": 2162445941.252092,
+      "net_bottom_in_kg": 54011396.85893335,
+      "share_of_change_from_top": 0.9756316551052148,
+      "share_of_change_from_below": 0.024368344894445934,
+      "c2_well_g_per_l": 0.504689354776422,
+      "cells_upward_leakage": 1816,
+      "cells_downward_leakage": 6833,
+      "bottom_in_upward_leakage_kg": 57348564.35988175,
+      "bottom_in_downward_leakage_kg": 0.0,
+      "bottom_out_upward_leakage_kg": 15.583135711214101,
+      "bottom_out_downward_leakage_kg": 3337151.9178126887,
+      "advective_bottom_in_kg": 57353240.35333838,
+      "cell_steps_top_out": 0,
+      "cell_steps_bottom_out_upward_leakage": 1216
+    }
+  ],
+  "sublayers": 545,
+  "steps": 1482,
+  "balance_summary": {
+    "max_abs_water_residual_m3": 4.991888999938965e-07,
+    "max_water_relative_residual": 9.98377799987793e-11,
+    "max_abs_salt_residual_kg": 9.217765182256699e-06,
+    "max_salt_relative_residual": 1.2408879732660958e-12,
+    "max_salt_relative_residual_to_total_mass": 3.4536162858852743e-16,
+    "steps_with_salt_relative_residual_ge_1e-10": 0,
+    "steps_with_water_relative_residual_ge_1e-10": 0,
+    "salt_relative_residual_denominator": "gross salt turnover of the step (package definition, series 6, 0.1)",
+    "max_salt_relative_residual_legacy": 5.579931894317268e-08,
+    "steps_with_salt_relative_residual_legacy_ge_1e-10": 1394,
+    "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+    "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+    "max_cells_h_above_zs": 0,
+    "steps_with_h_above_zs": 0
+  },
+  "comparison": {
+    "c2_well": {
+      "new": 0.504689354776422,
+      "stored": 0.504689354776422,
+      "difference": 0.0,
+      "within_tolerance": true
+    },
+    "masses": {
+      "gross_upper_kg": {
+        "new": 2162445941.252092,
+        "stored": 2162445941.252096,
+        "relative_difference": -1.9984014443252818e-15
+      },
+      "net_upper_kg": {
+        "new": 2162445941.252092,
+        "stored": 2162445941.252096,
+        "relative_difference": -1.9984014443252818e-15
+      },
+      "net_lower_kg": {
+        "new": -54011396.85893335,
+        "stored": -54011396.85893327,
+        "relative_difference": 1.5543122344752192e-15
+      },
+      "gross_lower_kg": {
+        "new": 3337151.9178126887,
+        "stored": 3337151.9178126887,
+        "relative_difference": 0.0
+      },
+      "aquitard_change_kg": {
+        "new": 2216457338.1117773,
+        "stored": 2216457338.1110296,
+        "relative_difference": 3.3728575488112256e-13
+      }
+    }
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t18_figures_balance",
+      "description": "Series 18: Fig. 4 (ratio of error to estimate), Fig. 3 (signed error), salt balance of the aquitard in the base scenario, statistics of the ln K1 fields; written before the runs",
+      "figure_dir": "results/figures",
+      "applicability": {
+        "source_config": "t14d_applicability.json",
+        "compare_with": [
+          "t14d_applicability.json",
+          "t14d_applicability.npz"
+        ],
+        "output": "t18_applicability",
+        "why_run_again": "t14d_applicability.npz holds met, undefined and the largest |eps| of a cell, not the estimate at the nodes, so |eps|/estimate cannot be formed from it",
+        "added": {
+          "max_ratio": "largest |eps|/estimate of a cell over the nodes where the criterion is met and eps is defined, for each model",
+          "ratio_at": "P, tau, R, Phi, R1, Phi1, |eps| and estimate of that node",
+          "mean_ratio": "mean of |eps|/estimate over the same nodes, for each model",
+          "above_estimate": "number of these nodes with |eps| >= estimate, for each model",
+          "met_share": "nodes where the criterion is met (eps defined or not) over all nodes of the cell"
+        }
+      },
+      "fig04": {
+        "output": "fig03_growth",
+        "width_mm": 170.0,
+        "height_mm": 82.0,
+        "curves": "t14c_growth.npz",
+        "beyond": "t17_growth_sign.json",
+        "beyond_key": "signed_error",
+        "beyond_tau": [
+          60.0,
+          100.0,
+          200.0
+        ],
+        "undefined_below_u2": 0.01,
+        "levels_percent": [
+          -5.0,
+          5.0
+        ],
+        "x_axis_a": {
+          "quantity": "tau",
+          "scale": "log",
+          "limits": [
+            4.5,
+            1000.0
+          ]
+        },
+        "x_axis_b": {
+          "quantity": "u2 of M0",
+          "scale": "log",
+          "limits": [
+            0.7,
+            0.007
+          ],
+          "note": "time runs from left to right"
+        },
+        "y_axis": {
+          "quantity": "signed eps of M2, per cent",
+          "scale": "linear",
+          "limits": [
+            -16.0,
+            6.0
+          ]
+        },
+        "expected_percent": {
+          "tau_5": -3.0674,
+          "tau_38.13": -5.2132
+        }
+      },
+      "aquitard_balance": {
+        "source_config": "t5_reduced_models.json",
+        "model": "M0",
+        "central_half_width_m": 1012.5,
+        "output": "t18_aquitard_balance",
+        "compare_c2_well": {
+          "file": "t14a_base_models.json",
+          "key": "well/M0/c2_end_g_per_l",
+          "tolerance": 1e-12
+        },
+        "compare_masses": {
+          "file": "t14c_base_masses.json",
+          "region": "whole",
+          "model": "M0"
+        },
+        "quantities": {
+          "top_in_kg": "(i) time integral of the sum over cells of max(J+, 0) A",
+          "top_out_kg": "(ii) time integral of the sum over cells of max(-J+, 0) A",
+          "bottom_in_kg": "(iii) time integral of the sum over cells of max(-J-, 0) A, from the lower aquifer into the aquitard",
+          "bottom_out_kg": "(iv) time integral of the sum over cells of max(J-, 0) A, from the aquitard into the lower aquifer",
+          "mass_change_kg": "(v) salt mass of the aquitard (sum over sublayers) minus its initial value",
+          "residual_kg": "(vi) (i) - (ii) + (iii) - (iv) - (v)",
+          "relative_residual": "|residual| / ((i) + (ii) + (iii) + (iv))"
+        },
+        "bottom_parts": "bottom_in and bottom_out are also split by the sign of q_L; the advective share of bottom_in is the time integral of max(-q_L, 0) c2 A with c2 at the end of the step",
+        "why_run_again": "t14a_runs stored J- only as a net sum and as the positive part where q_L > 0"
+      },
+      "k1_stats": {
+        "seeds_config": "t0_5a_crossing_v10.json",
+        "field_config": "t9_window_v10.json",
+        "output": "t18_k1_stats",
+        "central_half_width_m": 1012.5,
+        "compare": {
+          "file": "t9_window_v10.json",
+          "run": "d_heterogeneous_K1_and_window",
+          "keys": [
+            "K1_ln_mean",
+            "K1_ln_std"
+          ],
+          "seed": 12345
+        },
+        "statistics": "mean and standard deviation (divisor N) of ln K1 over the cells, each cell with weight 1, as in t9_window.py"
+      },
+      "test": {
+        "output_days": [
+          10.0,
+          30.0
+        ],
+        "t_min_report_days": 7300.0,
+        "max_relative_residual": 1e-12
+      }
+    },
+    "git_commit": "3b6cfcbb079bc69bddc91313fded6ae46d4e5280-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-20T06:26:09.265337+00:00",
+    "wall_time_s": 3251.1020518000005
+  }
+}

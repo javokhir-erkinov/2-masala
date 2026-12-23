@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# MODFLOW 6 working folders (written by the MF6 comparison scripts)
+results/mf6/
+mf6_*/
+
+# Restart caches of long runs (--cache-dir)
+cache*/
+*.pkl
+
+# Run logs and regenerated outputs
+results/log/
+*.log
+results/csv/*
+!results/csv/.gitkeep
+!results/csv/t14*
+!results/csv/t18_aquitard_balance.csv
+!results/csv/t18_k1_stats.csv
+results/figures/*_grey.png
+
+# Lean build folder
+lean/.lake/

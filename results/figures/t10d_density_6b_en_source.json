@@ -1,0 +1,45 @@
+{
+  "figure": "results/figures/t10d_density_6b_en.png",
+  "script": "experiments/f_t10d_density_6b.py",
+  "sources": [
+    {
+      "file": "results/json/t10d_density_6b.json",
+      "sha256": "58534cfdd6cd65be26ab63e34bfc7e62b9428b09851ee5353e3a361fa5828d3a"
+    },
+    {
+      "file": "results/json/t10d_density_mf6.json",
+      "sha256": "0a81b6607fc1dcf6ca60ca830c9af50153f1867b76ba0a292cf2f8a5127181b2"
+    },
+    {
+      "file": "results/json/t6b_column.json",
+      "sha256": "a60d6ab3f6b3d6e1c531b4df692f017de47114f0612e7a2d10f63516d61c723f"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "density_effect": {
+      "a|6a|t=1": 1278.1026712576931,
+      "a|6a|t=5": 1257.2173932755832,
+      "a|6a|t=20": 1295.0462868628128,
+      "a|6b|t=1": 10000.478637630375,
+      "a|6b|t=5": 9924.073009308036,
+      "a|6b|t=20": 10328.49125179373,
+      "a|mf6|t=1": 10119.901623242753,
+      "a|mf6|t=5": 10259.795869067839,
+      "a|mf6|t=20": 10931.816417105454,
+      "a|mf6_buy_faces|t=1": 8740.08572344788,
+      "a|mf6_buy_center|t=1": 9698.241437906525,
+      "a|mf6_buy_faces|t=5": 9516.532226076148,
+      "a|mf6_buy_center|t=5": 9838.963016184585,
+      "a|mf6_buy_faces|t=20": 10006.430755082247,
+      "a|mf6_buy_center|t=20": 10509.593637254226,
+      "b|dc4.5|mf6_mm_per_day": 0.015357033275510638,
+      "b|dc20|mf6_mm_per_day": 0.05964245233102429,
+      "b|dc4.5|6b_mm_per_day": 0.01535745,
+      "b|dc20|6b_mm_per_day": 0.05964405,
+      "b|dc4.5|6a_mm_per_day": 0.0019643249999999994,
+      "b|dc20|6a_mm_per_day": 0.007500149999999998
+    }
+  }
+}

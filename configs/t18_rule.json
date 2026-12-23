@@ -1,0 +1,99 @@
+{
+  "name": "t18_rule",
+  "description": "T18: practical rule from the T6 error map (1% and 5% contours), comparison with Rowe and Booker (1985) Figure 13 recomputation, field points and self-checks",
+  "thresholds": [
+    0.01,
+    0.05
+  ],
+  "rule_models": [
+    "M2",
+    "M1",
+    "M2a",
+    "M3_double"
+  ],
+  "rowe_booker": {
+    "H_m": 2.0,
+    "n": 0.4,
+    "D_m2_per_year": 0.01,
+    "peclet_definition": "Pe' = v_a H / (n D) (v_a Darcy velocity, as in t2_rowe_booker.py)",
+    "t_d_definition": "t_d = H^2 / D (equation n c_t + v_a c_z = n D c_zz)",
+    "rowe_booker_point": {
+      "Pe_prime": 0.2,
+      "Hf_m": 1.0,
+      "vb_m_per_year": 1.0,
+      "difference_percent": 10.0
+    }
+  },
+  "field_points": {
+    "source_status": "values taken from the original papers",
+    "seconds_per_year": 31557600.0,
+    "accepted_reading": "A with pore velocity: equation dC/dt = D d2C/dz2 - V dC/dz, D = D_e + alpha V (Hendry-Wassenaar 1999), dc/dt = D_e d2c/dz2 and flux -n D_e dc/dz (Johnson, Cherry, Pankow 1989); V = v / n_e is the mean pore velocity",
+    "rejected_reasons": {
+      "B_pore": "D_e is not a porosity-weighted coefficient in either source (flux -n D_e dc/dz), so n D'_z = D_e is wrong",
+      "A_darcy": "V is the mean pore velocity V = v / n_e (Hendry-Wassenaar 1999); for Johnson 1989 0.15 cm/yr follows from Darcy's law divided by n = 0.37 (K ~ 6e-9 cm/s, gradient 7/25, v = 0.053 cm/yr, v/n ~ 0.14 cm/yr)",
+      "B_darcy": "both reasons above"
+    },
+    "sources": {
+      "hendry_wassenaar_1999": {
+        "label": "Hendry-Wassenaar 1999",
+        "bprime_m": 80.0,
+        "V_pore_m_per_year": [
+          5e-05,
+          0.0001
+        ],
+        "De_m2_per_s": [
+          1.7e-10
+        ],
+        "De_central_m2_per_s": 1.7e-10,
+        "n": 0.31,
+        "t_year": [
+          20000.0,
+          30000.0
+        ],
+        "note": "till 80 m; V 0.5-1.0 m per 10 000 years (pore velocity); n not needed in reading A"
+      },
+      "johnson_1989": {
+        "label": "Johnson-Cherry-Pankow 1989",
+        "bprime_m": 25.0,
+        "V_pore_m_per_year": [
+          0.0015
+        ],
+        "De_m2_per_s": [
+          4e-10,
+          5e-10,
+          6e-10
+        ],
+        "De_central_m2_per_s": 5e-10,
+        "n": 0.37,
+        "t_year": [
+          5.0
+        ],
+        "note": "0.15 cm/yr downward pore velocity; D_e = 5e-6 cm2/s (range 4-6e-6)"
+      }
+    }
+  },
+  "self_checks": {
+    "small_peclet": {
+      "Pe_prime_index": 0,
+      "t_over_td_from": 1.0
+    },
+    "prototype_26_11": {
+      "Pe_prime": 0.1,
+      "t_over_td": 1.0,
+      "reported_difference_percent": 14.0,
+      "substeps": 400,
+      "M": 204
+    },
+    "constant_concentration": {
+      "config": "t5_reduced_models.json",
+      "c_g_per_l": 2.0,
+      "end_day": 365.0,
+      "models": [
+        "M0",
+        "M2",
+        "M3_equal",
+        "M3_double"
+      ]
+    }
+  }
+}

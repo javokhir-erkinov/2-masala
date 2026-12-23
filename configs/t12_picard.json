@@ -1,0 +1,76 @@
+{
+  "name": "t12_picard",
+  "description": "T12: Picard iteration of the unconfined upper layer under hard conditions. z_s = h0 + delta_c + initial_extra_depth_m: at the start no cell evaporates (depth just below the extinction depth delta_c); recharge raises the water table so that every cell crosses delta_c into the evaporating regime, and the drawdown of the well (lower layer) acts on the same cells. Coupled water + salt (T7 salt settings), 5 years.",
+  "scenario_config": "t7_evap_pumping.json",
+  "horizon_days": 1825.0,
+  "output_days": [
+    30.0,
+    365.0,
+    1825.0
+  ],
+  "first_step_day": 0.1,
+  "growth_ratio": 1.2,
+  "cases": [
+    {
+      "label": "E5_tau1_nu1",
+      "E0_m_per_day": 0.005,
+      "max_step_day": 1.0,
+      "nu": 1.0
+    },
+    {
+      "label": "E5_tau10_nu1",
+      "E0_m_per_day": 0.005,
+      "max_step_day": 10.0,
+      "nu": 1.0
+    },
+    {
+      "label": "E5_tau30_nu1",
+      "E0_m_per_day": 0.005,
+      "max_step_day": 30.0,
+      "nu": 1.0
+    },
+    {
+      "label": "E10_tau1_nu1",
+      "E0_m_per_day": 0.01,
+      "max_step_day": 1.0,
+      "nu": 1.0
+    },
+    {
+      "label": "E10_tau10_nu1",
+      "E0_m_per_day": 0.01,
+      "max_step_day": 10.0,
+      "nu": 1.0
+    },
+    {
+      "label": "E10_tau30_nu1",
+      "E0_m_per_day": 0.01,
+      "max_step_day": 30.0,
+      "nu": 1.0
+    },
+    {
+      "label": "E10_tau30_nu2",
+      "E0_m_per_day": 0.01,
+      "max_step_day": 30.0,
+      "nu": 2.0
+    }
+  ],
+  "cases_note": "cases: E0 = 5 and 10 mm/day; tau = 1, 10, 30 days; nu = 1 (nu = 2 only at E0 = 10, tau = 30)",
+  "recorder_checks": [
+    {
+      "water_config": "benchmark_theis_S1e-4_dx100.json",
+      "stored_json": "water_1a_convergence.json",
+      "stored_case": "theis_dx100",
+      "note": "no evaporation (Theis, dx = 100 m): per-step Picard counts with and without the recorder, and the stored maximum"
+    },
+    {
+      "water_config": "base.json",
+      "stored_json": "water_base.json",
+      "stored_case": null,
+      "note": "water baseline (with evaporation): per-step counts with and without the recorder, and the stored counts"
+    }
+  ],
+  "parallel_processes": 7,
+  "zs_rule": "z_s = h0 + delta_c + initial_extra_depth_m (same for all cases)",
+  "zs_rule_note": "an equilibrium start (depth delta_c (1 - (R/E0)^(1/nu)), E = R) was rejected before the runs: the evaporation feedback dE/dh = E0/delta_c (1.7-3.3e-3 1/day) is 8-17 times the leakage conductance K'/b' = 2e-4 1/day, so the upper drawdown stays far below the 0.15-0.3 m needed to reach delta_c (estimate, Hantush s2 near the well about 0.8 m)",
+  "initial_extra_depth_m": 0.05
+}

@@ -1,0 +1,1253 @@
+{
+  "description": "T3 convergence at t = 1000 days; orders p = log(|u_{r^2 h} - u_{r h}| / |u_{r h} - u_h|) / log r (r = 3.0 for dx, 2 for M and tau)",
+  "families": {
+    "dx": {
+      "parameter": "dx_m",
+      "rows": [
+        {
+          "J_plus_total_kg_per_day": 1510.1031363900065,
+          "cprime_mean_g_per_l": 0.8050545249815617,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 4,
+            "max_peclet_prime": 14.219467271399683,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx405.0_M80_tau2.5_exponential",
+          "dx_m": 405.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 14.219467271399683,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -31.241305306702284,
+          "lower_layer_salt_mass_kg": 10251535.814991066,
+          "c2_well_cell_g_per_l": 0.500000000000002,
+          "well_cell_row_column": [
+            2,
+            2
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 2.242450136691323e-11,
+          "max_water_relative_residual": 9.879916245125741e-11,
+          "min_concentration_g_per_l": 0.499999999999986,
+          "wall_time_s": 7.4677181000006385
+        },
+        {
+          "J_plus_total_kg_per_day": 1567.849773461418,
+          "cprime_mean_g_per_l": 0.8091175962012837,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 5,
+            "max_peclet_prime": 19.51775662044409,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx135.0_M80_tau2.5_exponential",
+          "dx_m": 135.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 19.51775662044409,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -23.897835399065855,
+          "lower_layer_salt_mass_kg": 10251536.75096312,
+          "c2_well_cell_g_per_l": 0.4999999999999966,
+          "well_cell_row_column": [
+            7,
+            7
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.5817931853234826e-11,
+          "max_water_relative_residual": 9.888836984828232e-11,
+          "min_concentration_g_per_l": 0.4999999999999489,
+          "wall_time_s": 14.77938279999944
+        },
+        {
+          "J_plus_total_kg_per_day": 1575.9722747250244,
+          "cprime_mean_g_per_l": 0.8096971214334183,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 7,
+            "max_peclet_prime": 24.112891316780953,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx45.0_M80_tau2.5_exponential",
+          "dx_m": 45.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 24.112891316780953,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.844940253312107,
+          "lower_layer_salt_mass_kg": 10251536.85485994,
+          "c2_well_cell_g_per_l": 0.5000000000000006,
+          "well_cell_row_column": [
+            22,
+            22
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.2191594578325753e-11,
+          "max_water_relative_residual": 9.931994927603327e-11,
+          "min_concentration_g_per_l": 0.4999999999999699,
+          "wall_time_s": 127.8284679999997
+        },
+        {
+          "J_plus_total_kg_per_day": 1576.8737816916505,
+          "cprime_mean_g_per_l": 0.8097628256117654,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M80_tau2.5_exponential",
+          "dx_m": 15.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723616659314118,
+          "lower_layer_salt_mass_kg": 10251536.866388712,
+          "c2_well_cell_g_per_l": 0.49999999999999956,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.5809200704097794e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.4999999999998216,
+          "wall_time_s": 2558.829069899999
+        }
+      ],
+      "J_minus_total_kg_per_day_orders": [
+        null,
+        null,
+        1.7679283573492237,
+        1.9668791677306987
+      ],
+      "J_minus_total_kg_per_day_differences": [
+        null,
+        7.343469907636429,
+        1.052895145753748,
+        0.12132359399798887
+      ],
+      "lower_layer_salt_mass_kg_orders": [
+        null,
+        null,
+        2.0008763248670722,
+        2.0012087553961138
+      ],
+      "lower_layer_salt_mass_kg_differences": [
+        null,
+        0.9359720535576344,
+        0.10389682091772556,
+        0.011528771370649338
+      ],
+      "c2_well_cell_g_per_l_orders": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "c2_well_cell_g_per_l_differences": [
+        null,
+        5.384581669432009e-15,
+        3.941291737419306e-15,
+        9.992007221626409e-16
+      ],
+      "J_plus_total_kg_per_day_orders": [
+        null,
+        null,
+        1.7853677692107404,
+        2.0010022419715474
+      ],
+      "J_plus_total_kg_per_day_differences": [
+        null,
+        57.74663707141144,
+        8.12250126360641,
+        0.9015069666261297
+      ],
+      "cprime_mean_g_per_l_orders": [
+        null,
+        null,
+        1.7726774420103,
+        1.981633288347041
+      ],
+      "cprime_mean_g_per_l_differences": [
+        null,
+        0.0040630712197219365,
+        0.00057952523213467,
+        6.57041783470591e-05
+      ]
+    },
+    "M": {
+      "parameter": "M_min",
+      "rows": [
+        {
+          "J_plus_total_kg_per_day": 1749.6792582279365,
+          "cprime_mean_g_per_l": 0.7406924760253204,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 5,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 5,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 10,
+            "determined_by": [
+              "peclet"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M5_tau2.5_exponential",
+          "dx_m": 15.0,
+          "M_min": 5,
+          "M_used": 10,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723616232406535,
+          "lower_layer_salt_mass_kg": 10251536.866395678,
+          "c2_well_cell_g_per_l": 0.5000000003624401,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.4371471479535066e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.4999999999998604,
+          "wall_time_s": 1044.3483554999984
+        },
+        {
+          "J_plus_total_kg_per_day": 1749.6792582279365,
+          "cprime_mean_g_per_l": 0.7406924760253204,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 10,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 10,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 10,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M10_tau2.5_exponential",
+          "dx_m": 15.0,
+          "M_min": 10,
+          "M_used": 10,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723616232406535,
+          "lower_layer_salt_mass_kg": 10251536.866395678,
+          "c2_well_cell_g_per_l": 0.5000000003624401,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.4371471479535066e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.4999999999998604,
+          "wall_time_s": 1788.0396187000006
+        },
+        {
+          "J_plus_total_kg_per_day": 1638.3589488535367,
+          "cprime_mean_g_per_l": 0.7945211290568653,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 20,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 20,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 20,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M20_tau2.5_exponential",
+          "dx_m": 15.0,
+          "M_min": 20,
+          "M_used": 20,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.72361665921867,
+          "lower_layer_salt_mass_kg": 10251536.866388712,
+          "c2_well_cell_g_per_l": 0.5000000000000858,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.5299883671104968e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.4999999999998214,
+          "wall_time_s": 2055.470623000001
+        },
+        {
+          "J_plus_total_kg_per_day": 1585.9405249568026,
+          "cprime_mean_g_per_l": 0.8068592909218512,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 40,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 40,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 40,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M40_tau2.5_exponential",
+          "dx_m": 15.0,
+          "M_min": 40,
+          "M_used": 40,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723616659314025,
+          "lower_layer_salt_mass_kg": 10251536.866388712,
+          "c2_well_cell_g_per_l": 0.49999999999999944,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.250009518116717e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.4999999999998202,
+          "wall_time_s": 2207.753970400001
+        },
+        {
+          "J_plus_total_kg_per_day": 1576.8737816916505,
+          "cprime_mean_g_per_l": 0.8097628256117654,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M80_tau2.5_exponential",
+          "dx_m": 15.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723616659314118,
+          "lower_layer_salt_mass_kg": 10251536.866388712,
+          "c2_well_cell_g_per_l": 0.49999999999999956,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.5809200704097794e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.4999999999998216,
+          "wall_time_s": 2558.829069899999
+        }
+      ],
+      "J_minus_total_kg_per_day_orders": [
+        null,
+        null,
+        null,
+        12.128007482632002,
+        null
+      ],
+      "J_minus_total_kg_per_day_differences": [
+        null,
+        0.0,
+        4.2681213585638034e-07,
+        9.535483513900544e-11,
+        9.237055564881302e-14
+      ],
+      "lower_layer_salt_mass_kg_orders": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "lower_layer_salt_mass_kg_differences": [
+        null,
+        0.0,
+        6.966292858123779e-06,
+        0.0,
+        0.0
+      ],
+      "c2_well_cell_g_per_l_orders": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "c2_well_cell_g_per_l_differences": [
+        null,
+        0.0,
+        3.623542577102512e-10,
+        8.637535131583718e-14,
+        1.1102230246251565e-16
+      ],
+      "J_plus_total_kg_per_day_orders": [
+        null,
+        null,
+        null,
+        1.0865709423757322,
+        2.5314176366331833
+      ],
+      "J_plus_total_kg_per_day_differences": [
+        null,
+        0.0,
+        111.32030937439981,
+        52.41842389673411,
+        9.066743265152127
+      ],
+      "cprime_mean_g_per_l_orders": [
+        null,
+        null,
+        null,
+        2.1252468465775642,
+        2.087245302474166
+      ],
+      "cprime_mean_g_per_l_differences": [
+        null,
+        0.0,
+        0.05382865303154494,
+        0.01233816186498582,
+        0.0029035346899142223
+      ]
+    },
+    "tau": {
+      "parameter": "tau_day",
+      "rows": [
+        {
+          "J_plus_total_kg_per_day": 1585.017940837522,
+          "cprime_mean_g_per_l": 0.8093270062554153,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 7,
+            "max_peclet_prime": 27.544852050985792,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M80_tau20.0_exponential",
+          "dx_m": 15.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 27.544852050985792,
+          "tau_day": 20.0,
+          "aquitard_scheme": "exponential",
+          "steps": 50,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.72344152880186,
+          "lower_layer_salt_mass_kg": 10251536.866394818,
+          "c2_well_cell_g_per_l": 0.500000000000002,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.1699739843606912e-12,
+          "max_water_relative_residual": 9.960746027992684e-11,
+          "min_concentration_g_per_l": 0.4999999999996158,
+          "wall_time_s": 418.89921570000297
+        },
+        {
+          "J_plus_total_kg_per_day": 1580.3405587346465,
+          "cprime_mean_g_per_l": 0.8095764177874949,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 7,
+            "max_peclet_prime": 27.913689367389754,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M80_tau10.0_exponential",
+          "dx_m": 15.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 27.913689367389754,
+          "tau_day": 10.0,
+          "aquitard_scheme": "exponential",
+          "steps": 100,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.72356530890069,
+          "lower_layer_salt_mass_kg": 10251536.866390526,
+          "c2_well_cell_g_per_l": 0.49999999999999994,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 3.041350282728692e-12,
+          "max_water_relative_residual": 9.305599633080419e-11,
+          "min_concentration_g_per_l": 0.49999999999976263,
+          "wall_time_s": 821.5772370999985
+        },
+        {
+          "J_plus_total_kg_per_day": 1578.02545570436,
+          "cprime_mean_g_per_l": 0.8097007574782973,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.11356711141365,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M80_tau5.0_exponential",
+          "dx_m": 15.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 28.11356711141365,
+          "tau_day": 5.0,
+          "aquitard_scheme": "exponential",
+          "steps": 200,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723602573909133,
+          "lower_layer_salt_mass_kg": 10251536.866389222,
+          "c2_well_cell_g_per_l": 0.49999999999999917,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 7.1828253567219214e-12,
+          "max_water_relative_residual": 9.984665069184828e-11,
+          "min_concentration_g_per_l": 0.4999999999997809,
+          "wall_time_s": 1431.4078332999998
+        },
+        {
+          "J_plus_total_kg_per_day": 1576.8737816916505,
+          "cprime_mean_g_per_l": 0.8097628256117654,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "exponential",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M80_tau2.5_exponential",
+          "dx_m": 15.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "exponential",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723616659314118,
+          "lower_layer_salt_mass_kg": 10251536.866388712,
+          "c2_well_cell_g_per_l": 0.49999999999999956,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.5809200704097794e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.4999999999998216,
+          "wall_time_s": 2558.829069899999
+        }
+      ],
+      "J_minus_total_kg_per_day_orders": [
+        null,
+        null,
+        1.7318858872442222,
+        1.4036205417955736
+      ],
+      "J_minus_total_kg_per_day_differences": [
+        null,
+        0.0001237800988285187,
+        3.7265008444364867e-05,
+        1.4085404984598426e-05
+      ],
+      "lower_layer_salt_mass_kg_orders": [
+        null,
+        null,
+        1.7187138896099836,
+        1.3531790288718022
+      ],
+      "lower_layer_salt_mass_kg_differences": [
+        null,
+        4.291534423828125e-06,
+        1.30385160446167e-06,
+        5.103647708892822e-07
+      ],
+      "c2_well_cell_g_per_l_orders": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "c2_well_cell_g_per_l_differences": [
+        null,
+        2.0539125955565396e-15,
+        7.771561172376096e-16,
+        3.885780586188048e-16
+      ],
+      "J_plus_total_kg_per_day_orders": [
+        null,
+        null,
+        1.0146248896973986,
+        1.0073439876896473
+      ],
+      "J_plus_total_kg_per_day_differences": [
+        null,
+        4.6773821028755265,
+        2.3151030302865365,
+        1.1516740127094636
+      ],
+      "cprime_mean_g_per_l_orders": [
+        null,
+        null,
+        1.0042412764051905,
+        1.0023622299010226
+      ],
+      "cprime_mean_g_per_l_differences": [
+        null,
+        0.0002494115320795798,
+        0.0001243396908023886,
+        6.206813346809614e-05
+      ]
+    },
+    "M_comparison_upwind": {
+      "parameter": "M_min",
+      "rows": [
+        {
+          "J_plus_total_kg_per_day": 1802.590578349234,
+          "cprime_mean_g_per_l": 0.7491267375524485,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "upwind",
+            "M_min": 10,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 10,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 10,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M10_tau2.5_upwind",
+          "dx_m": 15.0,
+          "M_min": 10,
+          "M_used": 10,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "upwind",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.72361293264512,
+          "lower_layer_salt_mass_kg": 10251536.866438827,
+          "c2_well_cell_g_per_l": 0.500000003289701,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.253210939466892e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.499999999999861,
+          "wall_time_s": 1173.6229408
+        },
+        {
+          "J_plus_total_kg_per_day": 1670.1214528854116,
+          "cprime_mean_g_per_l": 0.7993089936327857,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "upwind",
+            "M_min": 20,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 20,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 20,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M20_tau2.5_upwind",
+          "dx_m": 15.0,
+          "M_min": 20,
+          "M_used": 20,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "upwind",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723616656115784,
+          "lower_layer_salt_mass_kg": 10251536.866388727,
+          "c2_well_cell_g_per_l": 0.5000000000029575,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.3678800314664835e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.4999999999998211,
+          "wall_time_s": 2048.4418525
+        },
+        {
+          "J_plus_total_kg_per_day": 1603.976874616803,
+          "cprime_mean_g_per_l": 0.8097332226217169,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "upwind",
+            "M_min": 40,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 40,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 40,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M40_tau2.5_upwind",
+          "dx_m": 15.0,
+          "M_min": 40,
+          "M_used": 40,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "upwind",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.723616659312867,
+          "lower_layer_salt_mass_kg": 10251536.866388712,
+          "c2_well_cell_g_per_l": 0.5000000000000004,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.2328382581472417e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.49999999999982164,
+          "wall_time_s": 2205.8685748999997
+        },
+        {
+          "J_plus_total_kg_per_day": 1586.209570798036,
+          "cprime_mean_g_per_l": 0.8113561399096412,
+          "aquitard_M_rule": {
+            "rule": "peclet_only",
+            "scheme": "upwind",
+            "M_min": 80,
+            "t_min_report_days": 1000.0,
+            "time_coefficient": 3.2,
+            "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+            "t_d_day": 289351.85185185185,
+            "M_time_term": 55,
+            "time_term_applied": false,
+            "M_initial": 80,
+            "M_peclet_term_max": 8,
+            "max_peclet_prime": 28.199833213799575,
+            "M_used": 80,
+            "determined_by": [
+              "M_min"
+            ],
+            "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+          },
+          "name": "t3_convergence_3a_dx15.0_M80_tau2.5_upwind",
+          "dx_m": 15.0,
+          "M_min": 80,
+          "M_used": 80,
+          "max_peclet_prime": 28.199833213799575,
+          "tau_day": 2.5,
+          "aquitard_scheme": "upwind",
+          "steps": 400,
+          "time_day": 1000.0,
+          "J_minus_total_kg_per_day": -22.72361665931402,
+          "lower_layer_salt_mass_kg": 10251536.866388712,
+          "c2_well_cell_g_per_l": 0.4999999999999985,
+          "well_cell_row_column": [
+            67,
+            67
+          ],
+          "well_cell_centre_m": [
+            1012.5,
+            1012.5
+          ],
+          "max_salt_relative_residual": 1.3899989426135984e-11,
+          "max_water_relative_residual": 9.915958605888342e-11,
+          "min_concentration_g_per_l": 0.49999999999982003,
+          "wall_time_s": 2553.342158499996
+        }
+      ],
+      "J_minus_total_kg_per_day_orders": [
+        null,
+        null,
+        10.185675856805966,
+        11.439553561465816
+      ],
+      "J_minus_total_kg_per_day_differences": [
+        null,
+        3.7234706624644787e-06,
+        3.197083486838892e-09,
+        1.1510792319313623e-12
+      ],
+      "lower_layer_salt_mass_kg_orders": [
+        null,
+        null,
+        11.715157648001101,
+        null
+      ],
+      "lower_layer_salt_mass_kg_differences": [
+        null,
+        5.009956657886505e-05,
+        1.4901161193847656e-08,
+        0.0
+      ],
+      "c2_well_cell_g_per_l_orders": [
+        null,
+        null,
+        10.118270327920747,
+        null
+      ],
+      "c2_well_cell_g_per_l_differences": [
+        null,
+        3.2867434329730827e-09,
+        2.9570790260891044e-12,
+        1.942890293094024e-15
+      ],
+      "J_plus_total_kg_per_day_orders": [
+        null,
+        null,
+        1.001961338591218,
+        1.896398137102679
+      ],
+      "J_plus_total_kg_per_day_differences": [
+        null,
+        132.46912546382237,
+        66.14457826860871,
+        17.767303818766777
+      ],
+      "cprime_mean_g_per_l_orders": [
+        null,
+        null,
+        2.267236651465819,
+        2.6832793012000167
+      ],
+      "cprime_mean_g_per_l_differences": [
+        null,
+        0.05018225608033722,
+        0.010424228988931139,
+        0.001622917287924297
+      ]
+    }
+  },
+  "indicator_definitions": {
+    "J_minus_total_kg_per_day": "sum over cells of J- (aquitard bottom flux, downward > 0) times cell area",
+    "lower_layer_salt_mass_kg": "sum of A W2 c2, W2 = n2 b2 + S2 (H - H_r)",
+    "c2_well_cell_g_per_l": "c2 in the cell that contains the well (grid.nearest_cell; the well lies on a cell face, the lower-index cell is taken)"
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t3_convergence_3a",
+      "description": "T3 repeated on grids that put the well at a cell centre (domain 2025 m as configs/base.json, well at 1012.5 m, refinement ratio 3: 5, 15, 45, 135 cells). Base scenario with salt c1 = 5, c2 = 0.5, c' = 0.5, cR = 1 g/l; t = 1000 days",
+      "domain": {
+        "length_x_m": 2025.0,
+        "length_y_m": 2025.0,
+        "dx_m": 45.0,
+        "dy_m": 45.0
+      },
+      "fields": {
+        "K1_m_per_day": 10.0,
+        "Sy": 0.15,
+        "z1_m": 0.0,
+        "zs_m": 22.0,
+        "Kprime_m_per_day": 0.001,
+        "bprime_m": 5.0,
+        "T2_m2_per_day": 600.0,
+        "S2": 0.0001
+      },
+      "initial": {
+        "h_m": 20.0,
+        "H_m": 20.0
+      },
+      "boundaries": {
+        "upper": {
+          "west": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "east": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "south": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "north": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          }
+        },
+        "lower": {
+          "west": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "east": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "south": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "north": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          }
+        }
+      },
+      "forcing": {
+        "recharge_m_per_day": 0.0005,
+        "evaporation": {
+          "E0_m_per_day": 0.003,
+          "delta_critical_m": 3.0,
+          "nu": 1.0
+        },
+        "wells": [
+          {
+            "layer": "lower",
+            "x_m": 1012.5,
+            "y_m": 1012.5,
+            "rate_m3_per_day": 1000.0
+          }
+        ]
+      },
+      "time": {
+        "output_days": [
+          1000.0
+        ],
+        "max_step_day": 2.5,
+        "max_picard_iterations": 100
+      },
+      "transport": {
+        "fields": {
+          "n1": 0.15,
+          "n2": 0.25,
+          "b2_m": 20.0,
+          "nprime": 0.45,
+          "alpha_L1_m": 10.0,
+          "alpha_T1_m": 1.0,
+          "alpha_L2_m": 10.0,
+          "alpha_T2_m": 1.0,
+          "Dstar1_m2_per_day": 8.64e-05,
+          "Dstar2_m2_per_day": 8.64e-05,
+          "alphaprime_z_m": 0.05,
+          "Dprime_star_m2_per_day": 8.64e-05,
+          "H_reference_m": 20.0
+        },
+        "initial": {
+          "c1_g_per_l": 5.0,
+          "c2_g_per_l": 0.5,
+          "cprime_g_per_l": 0.5
+        },
+        "recharge_concentration_g_per_l": 1.0,
+        "boundary_inflow_concentration_g_per_l": {
+          "upper": 5.0,
+          "lower": 0.5
+        },
+        "injection_concentration_g_per_l": 0.0,
+        "aquitard": {
+          "M_min": 80
+        },
+        "advection": "upwind",
+        "dispersion_tensor": "diagonal",
+        "aquitard_scheme": "exponential"
+      },
+      "convergence": {
+        "dx_m": [
+          405.0,
+          135.0,
+          45.0,
+          15.0
+        ],
+        "M": [
+          5,
+          10,
+          20,
+          40,
+          80
+        ],
+        "tau_day": [
+          20.0,
+          10.0,
+          5.0,
+          2.5
+        ],
+        "fine": {
+          "dx_m": 15.0,
+          "M": 80,
+          "tau_day": 2.5
+        },
+        "notes": [
+          "boundary inflow concentrations equal the initial layer values (assumed)",
+          "transport fields as in configs/salt_front.json (assumed)",
+          "uniform time step tau = max_step_day, no geometric schedule, so that tau halves exactly",
+          "dx refinement ratio 3 keeps the well at a cell centre on every grid (ratio 2 cannot, cell-centred grids are not nested at centres)",
+          "M_rule = peclet_only in the M family so that the given M is used; the automatic rule would give M >= 55 (t_min = 1000 days)",
+          "indicators J+ and mean c' added (T3 supplement)"
+        ],
+        "comparison": {
+          "aquitard_scheme": "upwind",
+          "M": [
+            10,
+            20,
+            40,
+            80
+          ],
+          "note": "M family repeated with the upwind aquitard scheme (comparison row only)"
+        },
+        "parallel_processes": 8,
+        "dx_ratio": 3.0,
+        "M_rule": "peclet_only"
+      }
+    },
+    "git_commit": "1f4de884f9c3340e014189942b5ff23c39715fa7",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-09T17:02:20.546306+00:00",
+    "wall_time_s": 3101.4631784999947
+  }
+}

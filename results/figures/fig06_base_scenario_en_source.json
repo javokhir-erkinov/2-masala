@@ -1,0 +1,43 @@
+{
+  "figure": "results/figures/fig06_base_scenario_en.png",
+  "script": "experiments/fig06_base_scenario.py",
+  "sources": [
+    {
+      "file": "results/json/t7_evap_pumping.json",
+      "sha256": "21aa7322c7c8abb537678595b1acaf3626af917265625b48124574a6eb592d10"
+    },
+    {
+      "file": "results/json/t7_evap_pumping_maps.npz",
+      "sha256": "090e8d82953a74818f5da65637d958a494f3bf9ac1e8f4673a827fa53d69cf23"
+    },
+    {
+      "file": "configs/base_wide10.json",
+      "sha256": "c18b40f6402ec9bc18121bcb52605506c6cf5649d0a1d83c707529dedf018a73"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "time_year": 20.0,
+    "leakage_formula": "q_L = K'/b' (h - H), Eq. (3)",
+    "Kprime_m_per_day": 0.001,
+    "bprime_m": 5.0,
+    "qL_well_cell_m_per_day": 0.0002755491160991426,
+    "qL_min_m_per_day": -4.609449429435415e-05,
+    "qL_max_m_per_day": 0.0002755491160991426,
+    "qL_mean_central_area_m_per_day": 5.435931299495267e-05,
+    "all_central_cells_downward": true,
+    "area_share_downward": 0.15474990146142203,
+    "distance_of_zero_leakage_east_of_well_km": 7.429130862575511,
+    "downward_volume_m3_per_day": 911.4741140781509,
+    "upward_volume_m3_per_day": 16006.529569888331,
+    "c2_well_at_end_g_per_l": {
+      "Q2_0": 0.5000016399658881,
+      "Q2_500": 0.5002980863099499,
+      "base": 0.504691178508764,
+      "Q2_2000": 0.5502323041813786,
+      "Kprime_x0.1": 0.5000064890034156,
+      "Kprime_x10": 0.9910211453981208
+    }
+  }
+}

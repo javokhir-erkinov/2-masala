@@ -1,0 +1,60 @@
+{
+  "figure": "results/figures/fig_background_en.png",
+  "script": "experiments/f_t14a_background.py",
+  "sources": [
+    {
+      "file": "results/json/t14a_background.json",
+      "sha256": "409b010c7cb8bdb4ba69924cb175d4e7462a02a7199658f40929d07e4f990487"
+    },
+    {
+      "file": "results/json/t14a_background.npz",
+      "sha256": "7e6a2f916b2c6ae68fe742044ec50383464f1c4a4c4c51e39eb9f064aaa48a4f"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "gamma_0": {
+      "compared": 17,
+      "ratio_range": [
+        1.0205880262416271,
+        1.769817526887552
+      ],
+      "ratio_with_T_min_range": [
+        1.0205880262416271,
+        1.769817526887552
+      ],
+      "smallest_ratio_at_Pe_prime": 0.001,
+      "T_star_there": 6.198907345153463,
+      "largest_Pe_with_T_star": 0.039810717055349734
+    },
+    "gamma_0.1": {
+      "compared": 17,
+      "ratio_range": [
+        1.0205582689268384,
+        2.166182979690533
+      ],
+      "ratio_with_T_min_range": [
+        1.0205582689268384,
+        2.166182979690533
+      ],
+      "smallest_ratio_at_Pe_prime": 0.001,
+      "T_star_there": 6.213176928718468,
+      "largest_Pe_with_T_star": 0.039810717055349734
+    },
+    "gamma_0.5": {
+      "compared": 14,
+      "ratio_range": [
+        1.020442167386228,
+        1.4450646883465126
+      ],
+      "ratio_with_T_min_range": [
+        1.020442167386228,
+        1.4450646883465126
+      ],
+      "smallest_ratio_at_Pe_prime": 0.001,
+      "T_star_there": 6.328955760301223,
+      "largest_Pe_with_T_star": 0.0199526231496888
+    }
+  }
+}

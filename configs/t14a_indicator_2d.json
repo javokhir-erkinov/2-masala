@@ -1,0 +1,82 @@
+{
+  "name": "t14a_indicator_2d",
+  "description": "Series 14a: the 2D runs classified with the closed criterion, with the background factor f = c1(t)/(c1(t) - c_b), and their range of validity",
+  "indicator": {
+    "name": "eps_Delta",
+    "formula": "(dm2_Mk - dm2_M0) / dm2_M0, dm2 = m2(t) - m2(0)",
+    "meaning": "relative error of the salt mass delivered to the lower layer since t = 0",
+    "undefined": "dm2_M0 < 0.01 n2 b2 (c1(0) - c2(0)) A",
+    "undefined_fraction": 0.01
+  },
+  "source_result": "t18_2d_check.json",
+  "exclude_suffix": "_fine",
+  "thin_config": "t14a_thin_b2.json",
+  "models": [
+    "M1",
+    "M2"
+  ],
+  "criterion": {
+    "formula": "Pe' c1/(c1 - c_b) + A/T < e, T >= T_min",
+    "A": 0.31,
+    "T_min": 5.0
+  },
+  "classes": {
+    "K22_5": "T >= 5 and Pe' f + 0.31/T < 0.05",
+    "K22_1": "T >= 5 and Pe' f + 0.31/T < 0.01 (part of K22_5)",
+    "T3_5": "at least one 5 % row of the rule table holds with Pe' f in place of Pe' (an assumption tested here)",
+    "outside": "neither K22_5 nor T3_5"
+  },
+  "class_levels": {
+    "K22_5": 0.05,
+    "K22_1": 0.01,
+    "T3_5": 0.05,
+    "outside": 0.05
+  },
+  "table_5_percent": [
+    [
+      0.005,
+      7.0
+    ],
+    [
+      0.01,
+      8.0
+    ],
+    [
+      0.02,
+      9.0
+    ],
+    [
+      0.03,
+      12.0
+    ],
+    [
+      0.04,
+      18.0
+    ]
+  ],
+  "background_concentration": "initial concentration of the lower layer; compared with the initial aquitard and the inflow concentration of the lower boundary",
+  "bound": {
+    "formula": "E'_2D = Pe' f + sup over Phi >= 0 of eps_st(T; R_v, Phi) (F4)",
+    "T_min": 1.0,
+    "Phi": {
+      "min": 0.001,
+      "max": 100.0,
+      "points": 300,
+      "with_zero": true
+    }
+  },
+  "upper_layer": {
+    "delta_1": "(m1_M2 - m1_M0) / m1_M0 per column (m1 proportional to c1, the water solution is common)",
+    "quiet_Pe": 0.001,
+    "R_1": "n' b' / (n1 b1), b1 = initial saturated thickness h0 - z1"
+  },
+  "validity": {
+    "specific_storage_1_per_m": [
+      0.001,
+      0.01,
+      0.02
+    ],
+    "t_c": "b'^2 S'_s / K'",
+    "factor": 5.0
+  }
+}

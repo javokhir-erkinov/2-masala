@@ -1,0 +1,8 @@
+{
+  "name": "t14c_audit_check",
+  "description": "Series 14c: follow-up of table (iii), written after its result was seen; the earlier check (F3) gives the values of Phi1 after R1 = 0.045, this file repeats them with R1 = 0.03",
+  "criterion_config": "t14c_criterion.json",
+  "gamma": 0.0,
+  "sigma": 1.0,
+  "R1_Phi1": [[0.045, 0.0], [0.045, 1e-05], [0.045, 0.0001], [0.045, 0.0003], [0.03, 0.0], [0.03, 1e-05], [0.03, 0.0001], [0.03, 0.0003]]
+}

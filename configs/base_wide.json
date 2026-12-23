@@ -1,0 +1,98 @@
+{
+ "name": "baseline_water_flow_wide",
+ "grid_note": "domain widened to 18225 m (half-width 9112.5 m >= 5 B, B = sqrt(T2 b'/K') = 1732 m); the central 2025 m keeps the 45 m cells of configs/base.json, outside cells grow geometrically (ratio <= 1.2); well at the centre cell",
+ "domain": {
+  "length_x_m": 18225.0,
+  "length_y_m": 18225.0,
+  "dx_m": {
+   "type": "symmetric_geometric",
+   "central_spacing_m": 45.0,
+   "central_width_m": 2025.0,
+   "max_growth_ratio": 1.2
+  },
+  "dy_m": {
+   "type": "symmetric_geometric",
+   "central_spacing_m": 45.0,
+   "central_width_m": 2025.0,
+   "max_growth_ratio": 1.2
+  }
+ },
+ "fields": {
+  "K1_m_per_day": 10.0,
+  "Sy": 0.15,
+  "z1_m": 0.0,
+  "zs_m": 22.0,
+  "Kprime_m_per_day": 0.001,
+  "bprime_m": 5.0,
+  "T2_m2_per_day": 600.0,
+  "S2": 0.0001
+ },
+ "initial": {
+  "h_m": 20.0,
+  "H_m": 20.0
+ },
+ "boundaries": {
+  "upper": {
+   "west": {
+    "type": "dirichlet",
+    "head_m": 20.0
+   },
+   "east": {
+    "type": "dirichlet",
+    "head_m": 20.0
+   },
+   "south": {
+    "type": "dirichlet",
+    "head_m": 20.0
+   },
+   "north": {
+    "type": "dirichlet",
+    "head_m": 20.0
+   }
+  },
+  "lower": {
+   "west": {
+    "type": "dirichlet",
+    "head_m": 20.0
+   },
+   "east": {
+    "type": "dirichlet",
+    "head_m": 20.0
+   },
+   "south": {
+    "type": "dirichlet",
+    "head_m": 20.0
+   },
+   "north": {
+    "type": "dirichlet",
+    "head_m": 20.0
+   }
+  }
+ },
+ "forcing": {
+  "recharge_m_per_day": 0.0005,
+  "evaporation": {
+   "E0_m_per_day": 0.003,
+   "delta_critical_m": 3.0,
+   "nu": 1.0
+  },
+  "wells": [
+   {
+    "layer": "lower",
+    "x_m": 9112.5,
+    "y_m": 9112.5,
+    "rate_m3_per_day": 1000.0
+   }
+  ]
+ },
+ "time": {
+  "output_days": [
+   0.1,
+   1.0,
+   10.0,
+   100.0
+  ],
+  "max_step_day": 1.0,
+  "max_picard_iterations": 100
+ }
+}

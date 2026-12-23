@@ -1,0 +1,1376 @@
+{
+  "description": "Rowe and Booker (1985) Figure 13 family; reference (Laplace) only",
+  "conditions": "Rowe and Booker 1985, Figure 13 (taken from the original paper): H = 2 m, n = 0.4, D = 0.01 m2/yr, pK = 0 (no sorption), base h = 1 m, n_b = 0.3, L = 200 m; curves H_f in {1, 10, inf} m and v_b in {1, 10} m/yr; v_a in [1e-4, 1e-2] m/yr (log, 15 points). In the figure the v_b = 1 m/yr curve is cut ('v_a limited by continuity').",
+  "va_grid_m_per_year": [
+    0.0001,
+    0.00013894954943731373,
+    0.00019306977288832496,
+    0.00026826957952797245,
+    0.0003727593720314938,
+    0.0005179474679231213,
+    0.0007196856730011522,
+    0.001,
+    0.0013894954943731374,
+    0.0019306977288832496,
+    0.0026826957952797246,
+    0.003727593720314938,
+    0.005179474679231213,
+    0.007196856730011514,
+    0.01
+  ],
+  "curves": [
+    {
+      "Hf_m": 1.0,
+      "vb_m_per_year": 1.0,
+      "rows": [
+        {
+          "va_m_per_year": 0.0,
+          "peclet_prime": 0.0,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 274.9419280165903,
+          "cB_max_over_c0": 0.16047566967836072,
+          "cB_max_euler_minus_dehoog": 6.422640197456531e-13,
+          "cB_max_talbot_minus_dehoog": -1.3322676295501878e-14,
+          "ratio_to_va0": 1.0
+        },
+        {
+          "va_m_per_year": 0.0001,
+          "peclet_prime": 0.05,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 273.49395030016495,
+          "cB_max_over_c0": 0.16451183338433983,
+          "cB_max_euler_minus_dehoog": 1.2706502516834917e-13,
+          "cB_max_talbot_minus_dehoog": -6.109002192999924e-14,
+          "ratio_to_va0": 1.0251512501182811
+        },
+        {
+          "va_m_per_year": 0.00013894954943731373,
+          "peclet_prime": 0.06947477471865686,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 272.9278113832957,
+          "cB_max_over_c0": 0.16609838891134857,
+          "cB_max_euler_minus_dehoog": 6.503964034010323e-13,
+          "cB_max_talbot_minus_dehoog": 7.924216838262055e-14,
+          "ratio_to_va0": 1.0350378299978893
+        },
+        {
+          "va_m_per_year": 0.00019306977288832496,
+          "peclet_prime": 0.09653488644416247,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 272.1392390573836,
+          "cB_max_over_c0": 0.16831625534372713,
+          "cB_max_euler_minus_dehoog": 1.790234627208065e-13,
+          "cB_max_talbot_minus_dehoog": 7.979727989493313e-14,
+          "ratio_to_va0": 1.0488584075148661
+        },
+        {
+          "va_m_per_year": 0.00026826957952797245,
+          "peclet_prime": 0.1341347897639862,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 271.0399615940235,
+          "cB_max_over_c0": 0.1714235310764215,
+          "cB_max_euler_minus_dehoog": -4.954370247389761e-14,
+          "cB_max_talbot_minus_dehoog": -1.554312234475219e-14,
+          "ratio_to_va0": 1.0682213161658924
+        },
+        {
+          "va_m_per_year": 0.0003727593720314938,
+          "peclet_prime": 0.1863796860157469,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 269.50613582700174,
+          "cB_max_over_c0": 0.17578981033673174,
+          "cB_max_euler_minus_dehoog": 1.0839662500927716e-12,
+          "cB_max_talbot_minus_dehoog": 6.419864639894968e-14,
+          "ratio_to_va0": 1.0954296728536168
+        },
+        {
+          "va_m_per_year": 0.0005179474679231213,
+          "peclet_prime": 0.25897373396156065,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 267.3637721417086,
+          "cB_max_over_c0": 0.18194911717839463,
+          "cB_max_euler_minus_dehoog": 2.2332136140335024e-13,
+          "cB_max_talbot_minus_dehoog": 2.5868196473766147e-14,
+          "ratio_to_va0": 1.1338112347066247
+        },
+        {
+          "va_m_per_year": 0.0007196856730011522,
+          "peclet_prime": 0.3598428365005761,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 264.36874294354743,
+          "cB_max_over_c0": 0.1906810254967287,
+          "cB_max_euler_minus_dehoog": 5.264955138528649e-13,
+          "cB_max_talbot_minus_dehoog": -1.326716514427062e-13,
+          "ratio_to_va0": 1.1882238963632816
+        },
+        {
+          "va_m_per_year": 0.001,
+          "peclet_prime": 0.5,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 260.1804642503491,
+          "cB_max_over_c0": 0.2031356084495906,
+          "cB_max_euler_minus_dehoog": 3.1155633628543455e-13,
+          "cB_max_talbot_minus_dehoog": 8.257283745649602e-14,
+          "ratio_to_va0": 1.2658343090683633
+        },
+        {
+          "va_m_per_year": 0.0013894954943731374,
+          "peclet_prime": 0.6947477471865687,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 254.3312873505137,
+          "cB_max_over_c0": 0.2210238816629368,
+          "cB_max_euler_minus_dehoog": -4.86166662483356e-13,
+          "cB_max_talbot_minus_dehoog": 1.827704654289164e-13,
+          "ratio_to_va0": 1.3773046226006227
+        },
+        {
+          "va_m_per_year": 0.0019306977288832496,
+          "peclet_prime": 0.9653488644416248,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 246.20118621350304,
+          "cB_max_over_c0": 0.2468959958314576,
+          "cB_max_euler_minus_dehoog": 5.837830219235229e-13,
+          "cB_max_talbot_minus_dehoog": 7.480127628411992e-14,
+          "ratio_to_va0": 1.5385260352943722
+        },
+        {
+          "va_m_per_year": 0.0026826957952797246,
+          "peclet_prime": 1.3413478976398623,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 235.0286654062126,
+          "cB_max_over_c0": 0.2845046157358174,
+          "cB_max_euler_minus_dehoog": 1.7391088569240765e-12,
+          "cB_max_talbot_minus_dehoog": 8.665290707199347e-14,
+          "ratio_to_va0": 1.7728831810208132
+        },
+        {
+          "va_m_per_year": 0.003727593720314938,
+          "peclet_prime": 1.8637968601574688,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 220.02240597206313,
+          "cB_max_over_c0": 0.33915355263385166,
+          "cB_max_euler_minus_dehoog": 5.687117443642364e-13,
+          "cB_max_talbot_minus_dehoog": -1.3489209749195652e-14,
+          "ratio_to_va0": 2.1134266229492153
+        },
+        {
+          "va_m_per_year": 0.005179474679231213,
+          "peclet_prime": 2.5897373396156063,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": 200.66594166160823,
+          "cB_max_over_c0": 0.41770180430136344,
+          "cB_max_euler_minus_dehoog": 6.146194664324867e-13,
+          "cB_max_talbot_minus_dehoog": 2.2343238370581275e-13,
+          "ratio_to_va0": 2.602898028957023
+        },
+        {
+          "va_m_per_year": 0.007196856730011514,
+          "peclet_prime": 3.598428365005757,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": 177.2221311715805,
+          "cB_max_over_c0": 0.5276031069884272,
+          "cB_max_euler_minus_dehoog": 2.1683765893953932e-12,
+          "cB_max_talbot_minus_dehoog": 2.7400304247748863e-13,
+          "ratio_to_va0": 3.287745164397165
+        },
+        {
+          "va_m_per_year": 0.01,
+          "peclet_prime": 5.0,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": 151.12989938234972,
+          "cB_max_over_c0": 0.6744927932422441,
+          "cB_max_euler_minus_dehoog": 1.1403100685924983e-12,
+          "cB_max_talbot_minus_dehoog": 5.895284260759581e-14,
+          "ratio_to_va0": 4.203084458809994
+        }
+      ]
+    },
+    {
+      "Hf_m": 1.0,
+      "vb_m_per_year": 10.0,
+      "rows": [
+        {
+          "va_m_per_year": 0.0,
+          "peclet_prime": 0.0,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 152.0750201242176,
+          "cB_max_over_c0": 0.02494717393710191,
+          "cB_max_euler_minus_dehoog": -6.891015535970269e-14,
+          "cB_max_talbot_minus_dehoog": 1.061650767297806e-15,
+          "ratio_to_va0": 1.0
+        },
+        {
+          "va_m_per_year": 0.0001,
+          "peclet_prime": 0.05,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 151.21220735659514,
+          "cB_max_over_c0": 0.025510003886028216,
+          "cB_max_euler_minus_dehoog": -4.597017211338539e-15,
+          "cB_max_talbot_minus_dehoog": -7.008282842946301e-16,
+          "ratio_to_va0": 1.0225608700346316
+        },
+        {
+          "va_m_per_year": 0.00013894954943731373,
+          "peclet_prime": 0.06947477471865686,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 150.8761174556495,
+          "cB_max_over_c0": 0.025731229055738863,
+          "cB_max_euler_minus_dehoog": 1.2538928229055557e-13,
+          "cB_max_talbot_minus_dehoog": -1.0696304952872993e-14,
+          "ratio_to_va0": 1.03142861474465
+        },
+        {
+          "va_m_per_year": 0.00019306977288832496,
+          "peclet_prime": 0.09653488644416247,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 150.40913909910012,
+          "cB_max_over_c0": 0.026040481254995106,
+          "cB_max_euler_minus_dehoog": -3.714042962066344e-14,
+          "cB_max_talbot_minus_dehoog": 4.930084118726086e-15,
+          "ratio_to_va0": 1.0438248965854688
+        },
+        {
+          "va_m_per_year": 0.00026826957952797245,
+          "peclet_prime": 0.1341347897639862,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 149.76036515285912,
+          "cB_max_over_c0": 0.02647376858736446,
+          "cB_max_euler_minus_dehoog": 1.8041124150158794e-14,
+          "cB_max_talbot_minus_dehoog": 1.9213797219919115e-14,
+          "ratio_to_va0": 1.0611930896105297
+        },
+        {
+          "va_m_per_year": 0.0003727593720314938,
+          "peclet_prime": 0.1863796860157469,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 148.8592027911724,
+          "cB_max_over_c0": 0.02708270906094926,
+          "cB_max_euler_minus_dehoog": -1.3752193828153736e-13,
+          "cB_max_talbot_minus_dehoog": -5.8772431366094224e-15,
+          "ratio_to_va0": 1.085602286224146
+        },
+        {
+          "va_m_per_year": 0.0005179474679231213,
+          "peclet_prime": 0.25897373396156065,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 147.60810584436427,
+          "cB_max_over_c0": 0.027942052999139856,
+          "cB_max_euler_minus_dehoog": 4.71810090996172e-14,
+          "cB_max_talbot_minus_dehoog": -2.4875934645507414e-15,
+          "ratio_to_va0": 1.120048830764911
+        },
+        {
+          "va_m_per_year": 0.0007196856730011522,
+          "peclet_prime": 0.3598428365005761,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 145.8728150049873,
+          "cB_max_over_c0": 0.029161415752215685,
+          "cB_max_euler_minus_dehoog": 2.5594110164561812e-14,
+          "cB_max_talbot_minus_dehoog": -1.7257029139017277e-14,
+          "ratio_to_va0": 1.1689266217383556
+        },
+        {
+          "va_m_per_year": 0.001,
+          "peclet_prime": 0.5,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 143.47056339778436,
+          "cB_max_over_c0": 0.03090393045646857,
+          "cB_max_euler_minus_dehoog": 3.7098796257239997e-14,
+          "cB_max_talbot_minus_dehoog": -1.0030171138097899e-14,
+          "ratio_to_va0": 1.2387748020831995
+        },
+        {
+          "va_m_per_year": 0.0013894954943731374,
+          "peclet_prime": 0.6947477471865687,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 140.1570954989698,
+          "cB_max_over_c0": 0.033416339335032554,
+          "cB_max_euler_minus_dehoog": -3.024663852713161e-14,
+          "cB_max_talbot_minus_dehoog": 7.528699885739343e-15,
+          "ratio_to_va0": 1.3394839599580912
+        },
+        {
+          "va_m_per_year": 0.0019306977288832496,
+          "peclet_prime": 0.9653488644416248,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 135.6176729419927,
+          "cB_max_over_c0": 0.03707778563940691,
+          "cB_max_euler_minus_dehoog": 4.1494585545365226e-14,
+          "cB_max_talbot_minus_dehoog": 2.8380076066980564e-15,
+          "ratio_to_va0": 1.4862519391129962
+        },
+        {
+          "va_m_per_year": 0.0026826957952797246,
+          "peclet_prime": 1.3413478976398623,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 129.47514879012058,
+          "cB_max_over_c0": 0.04247801186489753,
+          "cB_max_euler_minus_dehoog": 9.624245844719326e-15,
+          "cB_max_talbot_minus_dehoog": -1.2378986724570495e-14,
+          "ratio_to_va0": 1.7027183909486208
+        },
+        {
+          "va_m_per_year": 0.003727593720314938,
+          "peclet_prime": 1.8637968601574688,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 121.34098090841883,
+          "cB_max_over_c0": 0.05053797990736359,
+          "cB_max_euler_minus_dehoog": 6.702971511174383e-15,
+          "cB_max_talbot_minus_dehoog": -1.2073675392798577e-15,
+          "ratio_to_va0": 2.025799797395189
+        },
+        {
+          "va_m_per_year": 0.005179474679231213,
+          "peclet_prime": 2.5897373396156063,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 110.94813205234365,
+          "cB_max_over_c0": 0.06268206524847883,
+          "cB_max_euler_minus_dehoog": -1.314087727521951e-13,
+          "cB_max_talbot_minus_dehoog": 1.049160758270773e-14,
+          "ratio_to_va0": 2.5125918232869204
+        },
+        {
+          "va_m_per_year": 0.007196856730011514,
+          "peclet_prime": 3.598428365005757,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 98.37818049355838,
+          "cB_max_over_c0": 0.08105380493904141,
+          "cB_max_euler_minus_dehoog": -1.4270529202775606e-13,
+          "cB_max_talbot_minus_dehoog": -7.591149930874508e-15,
+          "ratio_to_va0": 3.2490175096946214
+        },
+        {
+          "va_m_per_year": 0.01,
+          "peclet_prime": 5.0,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 84.27652134439705,
+          "cB_max_over_c0": 0.10873493731291567,
+          "cB_max_euler_minus_dehoog": 1.2406742300186124e-14,
+          "cB_max_talbot_minus_dehoog": -2.0691781621451355e-14,
+          "ratio_to_va0": 4.358607415295366
+        }
+      ]
+    },
+    {
+      "Hf_m": 10.0,
+      "vb_m_per_year": 1.0,
+      "rows": [
+        {
+          "va_m_per_year": 0.0,
+          "peclet_prime": 0.0,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 474.9897154871101,
+          "cB_max_over_c0": 0.2593005276756745,
+          "cB_max_euler_minus_dehoog": -1.483424494352903e-12,
+          "cB_max_talbot_minus_dehoog": 3.419486915845482e-13,
+          "ratio_to_va0": 1.0
+        },
+        {
+          "va_m_per_year": 0.0001,
+          "peclet_prime": 0.05,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 473.8391847120836,
+          "cB_max_over_c0": 0.26723828570255254,
+          "cB_max_euler_minus_dehoog": 2.068234472574204e-12,
+          "cB_max_talbot_minus_dehoog": -4.781730567060549e-13,
+          "ratio_to_va0": 1.0306121938818664
+        },
+        {
+          "va_m_per_year": 0.00013894954943731373,
+          "peclet_prime": 0.06947477471865686,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 473.37938005182895,
+          "cB_max_over_c0": 0.2703737096036225,
+          "cB_max_euler_minus_dehoog": 6.780687122898144e-13,
+          "cB_max_talbot_minus_dehoog": 4.1838754682999024e-13,
+          "ratio_to_va0": 1.042704047026846
+        },
+        {
+          "va_m_per_year": 0.00019306977288832496,
+          "peclet_prime": 0.09653488644416247,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 472.7298310168065,
+          "cB_max_over_c0": 0.2747710132407388,
+          "cB_max_euler_minus_dehoog": -2.176481217475157e-12,
+          "cB_max_talbot_minus_dehoog": 3.251288127614771e-13,
+          "ratio_to_va0": 1.059662375945545
+        },
+        {
+          "va_m_per_year": 0.00026826957952797245,
+          "peclet_prime": 0.1341347897639862,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 471.80693557496426,
+          "cB_max_over_c0": 0.2809594502691834,
+          "cB_max_euler_minus_dehoog": 1.0521028492860296e-12,
+          "cB_max_talbot_minus_dehoog": 1.8535173396116988e-13,
+          "ratio_to_va0": 1.0835282626983282
+        },
+        {
+          "va_m_per_year": 0.0003727593720314938,
+          "peclet_prime": 0.1863796860157469,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 470.4855478119413,
+          "cB_max_over_c0": 0.28970936663662755,
+          "cB_max_euler_minus_dehoog": 3.755329380794592e-13,
+          "cB_max_talbot_minus_dehoog": 6.04349903454704e-13,
+          "ratio_to_va0": 1.1172725687584697
+        },
+        {
+          "va_m_per_year": 0.0005179474679231213,
+          "peclet_prime": 0.25897373396156065,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 468.576127640235,
+          "cB_max_over_c0": 0.30215812628897365,
+          "cB_max_euler_minus_dehoog": 2.5555668692334166e-12,
+          "cB_max_talbot_minus_dehoog": -7.810418978237976e-14,
+          "ratio_to_va0": 1.165281571146296
+        },
+        {
+          "va_m_per_year": 0.0007196856730011522,
+          "peclet_prime": 0.3598428365005761,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 465.7851733756729,
+          "cB_max_over_c0": 0.32001352850820525,
+          "cB_max_euler_minus_dehoog": 6.200262525624112e-12,
+          "cB_max_talbot_minus_dehoog": 3.427813588530171e-13,
+          "ratio_to_va0": 1.2341414472880239
+        },
+        {
+          "va_m_per_year": 0.001,
+          "peclet_prime": 0.5,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 461.6541787250106,
+          "cB_max_over_c0": 0.34588774928224786,
+          "cB_max_euler_minus_dehoog": 1.8740564655672642e-12,
+          "cB_max_talbot_minus_dehoog": 3.8191672047105385e-14,
+          "ratio_to_va0": 1.3339261295868787
+        },
+        {
+          "va_m_per_year": 0.0013894954943731374,
+          "peclet_prime": 0.6947477471865687,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 455.46126537744635,
+          "cB_max_over_c0": 0.3838472997222361,
+          "cB_max_euler_minus_dehoog": 4.675704268208847e-13,
+          "cB_max_talbot_minus_dehoog": -3.523847880160247e-13,
+          "ratio_to_va0": 1.4803182359981195
+        },
+        {
+          "va_m_per_year": 0.0019306977288832496,
+          "peclet_prime": 0.9653488644416248,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 446.08776099041563,
+          "cB_max_over_c0": 0.44029733405544413,
+          "cB_max_euler_minus_dehoog": 3.2096547641913276e-12,
+          "cB_max_talbot_minus_dehoog": -2.8649305150452165e-13,
+          "ratio_to_va0": 1.6980194294326894
+        },
+        {
+          "va_m_per_year": 0.0026826957952797246,
+          "peclet_prime": 1.3413478976398623,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 431.879384621997,
+          "cB_max_over_c0": 0.5252922751747139,
+          "cB_max_euler_minus_dehoog": 6.552536291337674e-13,
+          "cB_max_talbot_minus_dehoog": 6.403766406037903e-13,
+          "ratio_to_va0": 2.0258048831729876
+        },
+        {
+          "va_m_per_year": 0.003727593720314938,
+          "peclet_prime": 1.8637968601574688,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": 410.66666429365364,
+          "cB_max_over_c0": 0.6540870612581399,
+          "cB_max_euler_minus_dehoog": -1.518341008477364e-12,
+          "cB_max_talbot_minus_dehoog": 2.1871393585115584e-13,
+          "ratio_to_va0": 2.5225057084197404
+        },
+        {
+          "va_m_per_year": 0.005179474679231213,
+          "peclet_prime": 2.5897373396156063,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": 380.34034551877534,
+          "cB_max_over_c0": 0.8478856722031152,
+          "cB_max_euler_minus_dehoog": 4.67892391498026e-12,
+          "cB_max_talbot_minus_dehoog": 2.290390099801698e-13,
+          "ratio_to_va0": 3.269895668178607
+        },
+        {
+          "va_m_per_year": 0.007196856730011514,
+          "peclet_prime": 3.598428365005757,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": 340.44978463566935,
+          "cB_max_over_c0": 1.1316608406398119,
+          "cB_max_euler_minus_dehoog": 3.678612969792994e-12,
+          "cB_max_talbot_minus_dehoog": 3.9479530755670567e-13,
+          "ratio_to_va0": 4.364282829594778
+        },
+        {
+          "va_m_per_year": 0.01,
+          "peclet_prime": 5.0,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": 294.184382721821,
+          "cB_max_over_c0": 1.528679417470631,
+          "cB_max_euler_minus_dehoog": 1.1840972646837145e-11,
+          "cB_max_talbot_minus_dehoog": 5.089262344881718e-13,
+          "ratio_to_va0": 5.895396477490622
+        }
+      ]
+    },
+    {
+      "Hf_m": 10.0,
+      "vb_m_per_year": 10.0,
+      "rows": [
+        {
+          "va_m_per_year": 0.0,
+          "peclet_prime": 0.0,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 247.36642676822825,
+          "cB_max_over_c0": 0.03594689532923404,
+          "cB_max_euler_minus_dehoog": 4.273942311172618e-13,
+          "cB_max_talbot_minus_dehoog": -2.788741459980315e-14,
+          "ratio_to_va0": 1.0
+        },
+        {
+          "va_m_per_year": 0.0001,
+          "peclet_prime": 0.05,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 246.28783148915485,
+          "cB_max_over_c0": 0.03685712800134225,
+          "cB_max_euler_minus_dehoog": 2.6672414277228995e-13,
+          "cB_max_talbot_minus_dehoog": 1.1636525076852422e-14,
+          "ratio_to_va0": 1.02532159352766
+        },
+        {
+          "va_m_per_year": 0.00013894954943731373,
+          "peclet_prime": 0.06947477471865686,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 245.8642853547288,
+          "cB_max_over_c0": 0.03721561135998849,
+          "cB_max_euler_minus_dehoog": 4.494668526255907e-13,
+          "cB_max_talbot_minus_dehoog": -2.7533531010703882e-14,
+          "ratio_to_va0": 1.0352941754533849
+        },
+        {
+          "va_m_per_year": 0.00019306977288832496,
+          "peclet_prime": 0.09653488644416247,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 245.2728303446511,
+          "cB_max_over_c0": 0.03771739490891291,
+          "cB_max_euler_minus_dehoog": -3.053599040292454e-13,
+          "cB_max_talbot_minus_dehoog": 2.631228568361621e-14,
+          "ratio_to_va0": 1.04925319873839
+        },
+        {
+          "va_m_per_year": 0.00026826957952797245,
+          "peclet_prime": 0.1341347897639862,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 244.4450816041142,
+          "cB_max_over_c0": 0.038421700993721934,
+          "cB_max_euler_minus_dehoog": 3.360783873418427e-13,
+          "cB_max_talbot_minus_dehoog": 6.529499163576702e-15,
+          "ratio_to_va0": 1.0688461588079134
+        },
+        {
+          "va_m_per_year": 0.0003727593720314938,
+          "peclet_prime": 0.1863796860157469,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 243.28398076626263,
+          "cB_max_over_c0": 0.039413969040475456,
+          "cB_max_euler_minus_dehoog": -2.4559521083489244e-13,
+          "cB_max_talbot_minus_dehoog": -1.4932499681208355e-14,
+          "ratio_to_va0": 1.0964498791755681
+        },
+        {
+          "va_m_per_year": 0.0005179474679231213,
+          "peclet_prime": 0.25897373396156065,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 241.65035768464583,
+          "cB_max_over_c0": 0.04081895369507422,
+          "cB_max_euler_minus_dehoog": 3.404845849708238e-13,
+          "cB_max_talbot_minus_dehoog": -2.7422508708241367e-14,
+          "ratio_to_va0": 1.135534886148511
+        },
+        {
+          "va_m_per_year": 0.0007196856730011522,
+          "peclet_prime": 0.3598428365005761,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 239.34354188856722,
+          "cB_max_over_c0": 0.04282150981529874,
+          "cB_max_euler_minus_dehoog": -1.2149309336351166e-13,
+          "cB_max_talbot_minus_dehoog": 2.5757174171303632e-14,
+          "ratio_to_va0": 1.1912436226578342
+        },
+        {
+          "va_m_per_year": 0.001,
+          "peclet_prime": 0.5,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 236.07316036355974,
+          "cB_max_over_c0": 0.04570022834579781,
+          "cB_max_euler_minus_dehoog": -6.185468803820982e-13,
+          "cB_max_talbot_minus_dehoog": 3.5658975772179247e-14,
+          "ratio_to_va0": 1.271326158413236
+        },
+        {
+          "va_m_per_year": 0.0013894954943731374,
+          "peclet_prime": 0.6947477471865687,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 231.41987429891807,
+          "cB_max_over_c0": 0.049882562842314404,
+          "cB_max_euler_minus_dehoog": -3.1281921497594567e-13,
+          "cB_max_talbot_minus_dehoog": -2.3196722320761864e-14,
+          "ratio_to_va0": 1.3876737444345324
+        },
+        {
+          "va_m_per_year": 0.0019306977288832496,
+          "peclet_prime": 0.9653488644416248,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 224.78751373079376,
+          "cB_max_over_c0": 0.05603501261938509,
+          "cB_max_euler_minus_dehoog": -4.247782681154888e-13,
+          "cB_max_talbot_minus_dehoog": -5.814099202083867e-14,
+          "ratio_to_va0": 1.5588276012758815
+        },
+        {
+          "va_m_per_year": 0.0026826957952797246,
+          "peclet_prime": 1.3413478976398623,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 215.36522823693525,
+          "cB_max_over_c0": 0.06520640540871632,
+          "cB_max_euler_minus_dehoog": 1.773026170326375e-13,
+          "cB_max_talbot_minus_dehoog": 1.6986412276764895e-14,
+          "ratio_to_va0": 1.813964872668344
+        },
+        {
+          "va_m_per_year": 0.003727593720314938,
+          "peclet_prime": 1.8637968601574688,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 202.15825489818383,
+          "cB_max_over_c0": 0.07903801726840559,
+          "cB_max_euler_minus_dehoog": -2.3619994848900205e-14,
+          "cB_max_talbot_minus_dehoog": -5.830058658062853e-14,
+          "ratio_to_va0": 2.1987439122211874
+        },
+        {
+          "va_m_per_year": 0.005179474679231213,
+          "peclet_prime": 2.5897373396156063,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 184.2229874103911,
+          "cB_max_over_c0": 0.10002160024997658,
+          "cB_max_euler_minus_dehoog": -3.253092240029787e-13,
+          "cB_max_talbot_minus_dehoog": -4.1397441030710525e-14,
+          "ratio_to_va0": 2.782482307133584
+        },
+        {
+          "va_m_per_year": 0.007196856730011514,
+          "peclet_prime": 3.598428365005757,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 161.27413435495072,
+          "cB_max_over_c0": 0.13171548174813283,
+          "cB_max_euler_minus_dehoog": 2.954858580039854e-13,
+          "cB_max_talbot_minus_dehoog": -1.6653345369377348e-14,
+          "ratio_to_va0": 3.664168505840736
+        },
+        {
+          "va_m_per_year": 0.01,
+          "peclet_prime": 5.0,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": 134.5643081021048,
+          "cB_max_over_c0": 0.1788170924390643,
+          "cB_max_euler_minus_dehoog": 6.646072581162343e-13,
+          "cB_max_talbot_minus_dehoog": -1.2484457911909885e-13,
+          "ratio_to_va0": 4.974479459249437
+        }
+      ]
+    },
+    {
+      "Hf_m": "inf",
+      "vb_m_per_year": 1.0,
+      "rows": [
+        {
+          "va_m_per_year": 0.0,
+          "peclet_prime": 0.0,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.2857142857142857,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.2857142857146131
+          ],
+          "ratio_to_va0": 1.0
+        },
+        {
+          "va_m_per_year": 0.0001,
+          "peclet_prime": 0.05,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.29500629282579044,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.29500629282612373
+          ],
+          "ratio_to_va0": 1.0325220248902667
+        },
+        {
+          "va_m_per_year": 0.00013894954943731373,
+          "peclet_prime": 0.06947477471865686,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.2986842758182206,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.2986842758185082
+          ],
+          "ratio_to_va0": 1.0453949653637722
+        },
+        {
+          "va_m_per_year": 0.00019306977288832496,
+          "peclet_prime": 0.09653488644416247,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.30384972178891145,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.3038497217892084
+          ],
+          "ratio_to_va0": 1.0634740262611901
+        },
+        {
+          "va_m_per_year": 0.00026826957952797245,
+          "peclet_prime": 0.1341347897639862,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.31113338273110586,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.311133382731394
+          ],
+          "ratio_to_va0": 1.0889668395588705
+        },
+        {
+          "va_m_per_year": 0.0003727593720314938,
+          "peclet_prime": 0.1863796860157469,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.32145992352650804,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.32145992352682834
+          ],
+          "ratio_to_va0": 1.1251097323427781
+        },
+        {
+          "va_m_per_year": 0.0005179474679231213,
+          "peclet_prime": 0.25897373396156065,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.33620774742777787,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.3362077474281115
+          ],
+          "ratio_to_va0": 1.1767271159972226
+        },
+        {
+          "va_m_per_year": 0.0007196856730011522,
+          "peclet_prime": 0.3598428365005761,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.35747338569196513,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.35747338569230447
+          ],
+          "ratio_to_va0": 1.251156849921878
+        },
+        {
+          "va_m_per_year": 0.001,
+          "peclet_prime": 0.5,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.388518899577022,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.3885188995773896
+          ],
+          "ratio_to_va0": 1.3598161485195772
+        },
+        {
+          "va_m_per_year": 0.0013894954943731374,
+          "peclet_prime": 0.6947477471865687,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.4345385117727454,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.43453851177316943
+          ],
+          "ratio_to_va0": 1.5208847912046088
+        },
+        {
+          "va_m_per_year": 0.0019306977288832496,
+          "peclet_prime": 0.9653488644416248,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.5039597684477353,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.5039597684482117
+          ],
+          "ratio_to_va0": 1.7638591895670734
+        },
+        {
+          "va_m_per_year": 0.0026826957952797246,
+          "peclet_prime": 1.3413478976398623,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.6105304072610167,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.610530407261596
+          ],
+          "ratio_to_va0": 2.1368564254135585
+        },
+        {
+          "va_m_per_year": 0.003727593720314938,
+          "peclet_prime": 1.8637968601574688,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.7761499974670285,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.7761499974678681
+          ],
+          "ratio_to_va0": 2.7165249911346
+        },
+        {
+          "va_m_per_year": 0.005179474679231213,
+          "peclet_prime": 2.5897373396156063,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": null,
+          "cB_max_over_c0": 1.033112199661581,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            1.0331121996626074
+          ],
+          "ratio_to_va0": 3.615892698815534
+        },
+        {
+          "va_m_per_year": 0.007196856730011514,
+          "peclet_prime": 3.598428365005757,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": null,
+          "cB_max_over_c0": 1.4222697702856844,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            1.4222697702870772
+          ],
+          "ratio_to_va0": 4.977944195999895
+        },
+        {
+          "va_m_per_year": 0.01,
+          "peclet_prime": 5.0,
+          "continuity_limit_va_m_per_year": 0.005,
+          "continuity_violated": true,
+          "t_max_year": null,
+          "cB_max_over_c0": 1.9866142981514303,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            1.9866142981533093
+          ],
+          "ratio_to_va0": 6.953150043530006
+        }
+      ]
+    },
+    {
+      "Hf_m": "inf",
+      "vb_m_per_year": 10.0,
+      "rows": [
+        {
+          "va_m_per_year": 0.0,
+          "peclet_prime": 0.0,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.038461538461538464,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.03846153846158667
+          ],
+          "ratio_to_va0": 1.0
+        },
+        {
+          "va_m_per_year": 0.0001,
+          "peclet_prime": 0.05,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.039468723863140695,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.039468723863185805
+          ],
+          "ratio_to_va0": 1.026186820441658
+        },
+        {
+          "va_m_per_year": 0.00013894954943731373,
+          "peclet_prime": 0.06947477471865686,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.03986570693699214,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.03986570693703052
+          ],
+          "ratio_to_va0": 1.0365083803617956
+        },
+        {
+          "va_m_per_year": 0.00019306977288832496,
+          "peclet_prime": 0.09653488644416247,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.04042167575866141,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.04042167575869978
+          ],
+          "ratio_to_va0": 1.0509635697251967
+        },
+        {
+          "va_m_per_year": 0.00026826957952797245,
+          "peclet_prime": 0.1341347897639862,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.04120261092224728,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.04120261092228597
+          ],
+          "ratio_to_va0": 1.071267883978429
+        },
+        {
+          "va_m_per_year": 0.0003727593720314938,
+          "peclet_prime": 0.1863796860157469,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.042303956148082494,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.04230395614812221
+          ],
+          "ratio_to_va0": 1.0999028598501448
+        },
+        {
+          "va_m_per_year": 0.0005179474679231213,
+          "peclet_prime": 0.25897373396156065,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.04386556557947862,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.04386556557952342
+          ],
+          "ratio_to_va0": 1.140504705066444
+        },
+        {
+          "va_m_per_year": 0.0007196856730011522,
+          "peclet_prime": 0.3598428365005761,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.04609561675284416,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.04609561675289147
+          ],
+          "ratio_to_va0": 1.1984860355739482
+        },
+        {
+          "va_m_per_year": 0.001,
+          "peclet_prime": 0.5,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.04930967034962036,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.04930967034966779
+          ],
+          "ratio_to_va0": 1.2820514290901293
+        },
+        {
+          "va_m_per_year": 0.0013894954943731374,
+          "peclet_prime": 0.6947477471865687,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.0539953399020138,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.05399533990206773
+          ],
+          "ratio_to_va0": 1.4038788374523588
+        },
+        {
+          "va_m_per_year": 0.0019306977288832496,
+          "peclet_prime": 0.9653488644416248,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.06091914445318054,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.06091914445322889
+          ],
+          "ratio_to_va0": 1.583897755782694
+        },
+        {
+          "va_m_per_year": 0.0026826957952797246,
+          "peclet_prime": 1.3413478976398623,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.07129736445621772,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.07129736445628393
+          ],
+          "ratio_to_va0": 1.8537314758616605
+        },
+        {
+          "va_m_per_year": 0.003727593720314938,
+          "peclet_prime": 1.8637968601574688,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.08704460072540982,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.08704460072549958
+          ],
+          "ratio_to_va0": 2.263159618860655
+        },
+        {
+          "va_m_per_year": 0.005179474679231213,
+          "peclet_prime": 2.5897373396156063,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.11106010932460375,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.1110601093247079
+          ],
+          "ratio_to_va0": 2.8875628424396975
+        },
+        {
+          "va_m_per_year": 0.007196856730011514,
+          "peclet_prime": 3.598428365005757,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.14739013389309902,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.1473901338932412
+          ],
+          "ratio_to_va0": 3.8321434812205744
+        },
+        {
+          "va_m_per_year": 0.01,
+          "peclet_prime": 5.0,
+          "continuity_limit_va_m_per_year": 0.05,
+          "continuity_violated": false,
+          "t_max_year": null,
+          "cB_max_over_c0": 0.2010839142050257,
+          "note": "constant source: c_B rises monotonically to the steady value (no peak)",
+          "steady_check_cB_over_c0_at_year": [
+            10000000.0,
+            0.20108391420522315
+          ],
+          "ratio_to_va0": 5.228181769330668
+        }
+      ]
+    }
+  ],
+  "rowe_booker_points_continuity": [
+    {
+      "va_m_per_year": 0.0,
+      "continuity_limit_va_m_per_year": 0.005,
+      "continuity_violated": false
+    },
+    {
+      "va_m_per_year": 0.0004,
+      "continuity_limit_va_m_per_year": 0.005,
+      "continuity_violated": false
+    },
+    {
+      "va_m_per_year": 0.001,
+      "continuity_limit_va_m_per_year": 0.005,
+      "continuity_violated": false
+    },
+    {
+      "va_m_per_year": 0.003,
+      "continuity_limit_va_m_per_year": 0.005,
+      "continuity_violated": false
+    },
+    {
+      "va_m_per_year": 0.01,
+      "continuity_limit_va_m_per_year": 0.005,
+      "continuity_violated": true
+    }
+  ],
+  "continuity_definition": "Largest v_a for which the base can carry the water entering from the clay.\n\nWater entering the base from the clay over the length L (per unit width): v_a L.\nWater leaving the base (the model's outflow term v_b h c_B / L per unit area,\ni.e. v_b h per unit width): v_b h. The upstream inflow v_b h - v_a L must be\nnonnegative, so v_a <= v_b h / L.",
+  "steady_definition": "Steady c_B for a constant source (H_f -> inf): v_a (c0 e^P - c_B) / (e^P - 1) = k c_B,\nk = v_b h / L, P = v_a H / (n D); for v_a = 0: c_B = c0 / (1 + k H / (n D)).",
+  "metadata": {
+    "configuration": {
+      "name": "t2_rowe_booker",
+      "source": "Rowe and Booker 1985 (J. Geotech. Eng. 111(4), 479-499) type problem",
+      "parameters": {
+        "H_m": 2.0,
+        "n": 0.4,
+        "D_m2_per_year": 0.01,
+        "Hf_m": 1.0,
+        "c0": 1.0,
+        "nb": 0.3,
+        "h_m": 1.0,
+        "L_m": 200.0,
+        "vb_m_per_year": 1.0,
+        "note": "va is the Darcy velocity in the clay; flux f = va c - n D dc/dz (z downward)"
+      },
+      "va_values_m_per_year": [
+        0.0,
+        0.0004,
+        0.001,
+        0.003,
+        0.01
+      ],
+      "peak_search": {
+        "first_year": 1.0,
+        "last_year": 20000.0,
+        "points": 60,
+        "xatol_year": 1e-06
+      },
+      "output_years": [
+        10.0,
+        50.0,
+        100.0,
+        200.0,
+        300.0,
+        500.0,
+        1000.0
+      ],
+      "laplace": {
+        "primary": "dehoog",
+        "dehoog_terms": 20,
+        "check": "euler",
+        "euler_terms": 20,
+        "talbot_terms": 32
+      },
+      "numerical": {
+        "time_steps": {
+          "first_step_year": 0.01,
+          "growth_ratio": 1.05,
+          "max_step_year": 0.5
+        },
+        "fine": {
+          "M": 64,
+          "refinement": 4
+        },
+        "M_family": [
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "refinement_family": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "schemes": [
+          "upwind",
+          "samarskii",
+          "exponential"
+        ],
+        "default_scheme": "exponential",
+        "finest_check": {
+          "M": 256,
+          "refinement": 5,
+          "va_m_per_year": 0.01
+        }
+      },
+      "erf_limit": {
+        "va_m_per_year": 0.0,
+        "vb_m_per_year": 0.0,
+        "Hf_m": "inf",
+        "output_years": [
+          1.0,
+          5.0,
+          10.0
+        ],
+        "z_m": [
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "z_max_numerical_m": 0.5,
+        "numerical": {
+          "M": 400,
+          "first_step_year": 0.0001,
+          "growth_ratio": 1.02,
+          "max_step_year": 0.01
+        },
+        "note": "semi-infinite erfc profile holds while sqrt(D t) << H (0.32 m at 10 years, H = 2 m)"
+      },
+      "figure13": {
+        "conditions": "Rowe and Booker 1985, Figure 13 (taken from the original paper): H = 2 m, n = 0.4, D = 0.01 m2/yr, pK = 0 (no sorption), base h = 1 m, n_b = 0.3, L = 200 m; curves H_f in {1, 10, inf} m and v_b in {1, 10} m/yr; v_a in [1e-4, 1e-2] m/yr (log, 15 points). In the figure the v_b = 1 m/yr curve is cut ('v_a limited by continuity').",
+        "Hf_m": [
+          1.0,
+          10.0,
+          "inf"
+        ],
+        "vb_m_per_year": [
+          1.0,
+          10.0
+        ],
+        "va_first_m_per_year": 0.0001,
+        "va_last_m_per_year": 0.01,
+        "va_points": 15,
+        "peak_search": {
+          "first_year": 1.0,
+          "last_year": 1000000.0,
+          "points": 120
+        },
+        "steady_check_year": 10000000.0
+      }
+    },
+    "git_commit": "1f4de884f9c3340e014189942b5ff23c39715fa7",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-09T17:03:42.992111+00:00",
+    "wall_time_s": 4.159648699998797
+  }
+}

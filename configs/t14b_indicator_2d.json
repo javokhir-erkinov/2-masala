@@ -1,0 +1,52 @@
+{
+  "name": "t14b_indicator_2d",
+  "description": "Series 14b: the 2D runs compared with the bound that contains the finite upper aquifer",
+  "indicator": {
+    "name": "eps_Delta",
+    "formula": "(dm2_Mk - dm2_M0) / dm2_M0, dm2 = m2(t) - m2(0)",
+    "undefined": "dm2_M0 < 0.01 n2 b2 (c1(0) - c2(0)) A",
+    "undefined_fraction": 0.01
+  },
+  "source_result": "t18_2d_check.json",
+  "exclude_suffix": "_fine",
+  "thin_config": "t14a_thin_b2.json",
+  "thin_b01_config": "t14b_thin_b01.json",
+  "models": ["M1", "M2"],
+  "criterion": {"A_storage": 0.31, "T_min": 5.0},
+  "classes": {
+    "K22b_5": "T >= 5 and A(Pe', gamma_t) + 0.31/T + E_up < 0.05",
+    "K22b_1": "T >= 5 and A(Pe', gamma_t) + 0.31/T + E_up < 0.01 (part of K22b_5)",
+    "outside": "not K22b_5"
+  },
+  "class_levels": {"K22b_5": 0.05, "K22b_1": 0.01, "outside": 0.05},
+  "bound": {
+    "A": "exp(Pe') (1 + Pe' gamma_t/(1 - gamma_t)) - 1",
+    "E_up": "R1 (1 + Pe' T/(1 - gamma_t)) min(1, 1/(Phi1 T))",
+    "E2": "A + sup over Phi >= 0 of eps_st(T; R_v, Phi) (F4) + E_up",
+    "E2c": "the same with min(1, 1/(Phi1 T)) = 1 (no flushing)",
+    "E_series_14": "Pe' + sup over Phi of eps_st",
+    "T_min": 1.0,
+    "Phi": {"min": 0.001, "max": 100.0, "points": 300, "with_zero": true}
+  },
+  "local_quantities": {
+    "b1": "saturated thickness h - z1 of M0 at the output time",
+    "R1": "n' b'/(n1 b1(t))",
+    "gamma_t": "c_b/c1(t), c1 of M0 at the output time (main)",
+    "gamma_0": "c_b/c1(0) (sensitivity)",
+    "Q_in": "water entering the upper cell per unit area: infiltration + sum of the positive flows through its four lateral faces (neighbour cells and outer boundary) + max(-q_L, 0); water released from storage is not included",
+    "Q_in_time": "value of the last time step before the output time, as for q_L, Pe' and T (main)",
+    "Q_in_mean": "time mean of Q_in over 0..t (sensitivity)",
+    "t_1": "n1 b1/Q_in",
+    "Phi1_T": "t/t_1"
+  },
+  "water_solution": "solved again without salt only if the density option is off; h, H and q_L compared with the cached runs",
+  "c1_recovery_check": {
+    "variant": "b0.5_fK0.01",
+    "output_days": [365.0, 730.0],
+    "limit": 0.01,
+    "rule": "if the recovered c1 differs by more than the limit, M0 of the three b' = 0.5 m variants is run again for 20 years with c1 stored"
+  },
+  "salinisation_bins_c1_over_c1_0": [0.0, 0.5, 0.8, 0.9, 1.0, 1.1, 1.25, 1.5, 2.0, 5.0, 1000.0],
+  "coverage_series_14": {"file": "t14_indicator_2d.json"},
+  "base_scenario": {"config": "t14a_base_models.json", "time_day": 7300.0, "percentiles": [5, 50, 95]}
+}

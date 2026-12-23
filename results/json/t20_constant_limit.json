@@ -1,0 +1,648 @@
+{
+  "description": "u_s = 0, P = 0, gamma = 0, R1 = 0",
+  "function": "experiments.t19_growth_cases.rows_of with models, rate_scan, brent_xtol, undefined_fraction of configs/t19_audit_v08.json",
+  "cases": {
+    "a": {
+      "asked_tau": [
+        5.0,
+        10.0,
+        20.0,
+        38.0
+      ],
+      "expected_M2_percent": {
+        "5.0": -3.269,
+        "limit": -3.395
+      },
+      "parameters": {
+        "P": 0.0,
+        "R": 1.0,
+        "Phi": 1.0,
+        "R1": 0.0,
+        "Phi1": 0.1,
+        "gamma": 0.0,
+        "u_s": 0.0,
+        "sigma": 0.0
+      },
+      "values": [
+        {
+          "tau": 5.0,
+          "u2_M0": 0.3299893619166019,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.032687701043386475
+        },
+        {
+          "tau": 10.0,
+          "u2_M0": 0.20042541818316204,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.03395108673529479
+        },
+        {
+          "tau": 20.0,
+          "u2_M0": 0.07373250506441395,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.03395257792888562
+        },
+        {
+          "tau": 38.0,
+          "u2_M0": 0.012187901112963827,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.033952577930773
+        },
+        {
+          "tau": 100.0,
+          "u2_M0": 2.4734499910789753e-05,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -0.033952577934366346
+        },
+        {
+          "tau": 200.0,
+          "u2_M0": 1.1229445574921053e-09,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -0.033952615792959495
+        }
+      ],
+      "rates": {
+        "M0": 0.1,
+        "M1": 0.1,
+        "M2": 0.1,
+        "M2_minus_M0": 0.0
+      },
+      "rate_error": null,
+      "closed_form_check_percent": -3.395257793076578,
+      "M2_percent": {
+        "5": -3.2687701043386475,
+        "10": -3.395108673529479,
+        "20": -3.395257792888562,
+        "38": -3.3952577930773,
+        "100": -3.3952577934366346,
+        "200": -3.3952615792959495
+      }
+    },
+    "b": {
+      "asked_tau": [
+        5.0,
+        10.0,
+        20.0
+      ],
+      "expected_M2_percent": {
+        "5.0": -17.95,
+        "limit": -18.69
+      },
+      "parameters": {
+        "P": 0.0,
+        "R": 1.0,
+        "Phi": 1.0,
+        "R1": 0.0,
+        "Phi1": 0.5,
+        "gamma": 0.0,
+        "u_s": 0.0,
+        "sigma": 0.0
+      },
+      "values": [
+        {
+          "tau": 5.0,
+          "u2_M0": 0.06665707195031519,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.17948592406132102
+        },
+        {
+          "tau": 10.0,
+          "u2_M0": 0.005524245729870076,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -0.18686396087230894
+        },
+        {
+          "tau": 20.0,
+          "u2_M0": 3.722503971914532e-05,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -0.18692847422041226
+        },
+        {
+          "tau": 100.0,
+          "u2_M0": -1.1185206282795304e-19,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -776.454395796481
+        },
+        {
+          "tau": 200.0,
+          "u2_M0": 6.306191860723721e-19,
+          "defined": false,
+          "M1": 0.0,
+          "M2": 136.54128595270205
+        }
+      ],
+      "rates": {
+        "M0": 0.5,
+        "M1": 0.5,
+        "M2": 0.5,
+        "M2_minus_M0": 0.0
+      },
+      "rate_error": null,
+      "closed_form_check_percent": -18.6928478661057,
+      "M2_percent": {
+        "5": -17.948592406132104,
+        "10": -18.686396087230893,
+        "20": -18.692847422041226,
+        "100": -77645.4395796481,
+        "200": 13654.128595270206
+      }
+    },
+    "c": {
+      "asked_tau": [
+        5.0,
+        20.0,
+        50.0,
+        80.0
+      ],
+      "expected_M2_percent": {
+        "limit": -3.04
+      },
+      "parameters": {
+        "P": 0.0,
+        "R": 0.2,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 0.05,
+        "gamma": 0.0,
+        "u_s": 0.0,
+        "sigma": 0.0
+      },
+      "values": [
+        {
+          "tau": 5.0,
+          "u2_M0": 0.5198063654521833,
+          "defined": true,
+          "M1": 0.0,
+          "M2": 0.05403696250750101
+        },
+        {
+          "tau": 20.0,
+          "u2_M0": 0.4727224171294255,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.014040686835739336
+        },
+        {
+          "tau": 50.0,
+          "u2_M0": 0.11276075284557699,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.029927267850160755
+        },
+        {
+          "tau": 80.0,
+          "u2_M0": 0.02518670587167305,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.030413031018422187
+        },
+        {
+          "tau": 100.0,
+          "u2_M0": 0.009265821181333631,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -0.030423056079712074
+        },
+        {
+          "tau": 200.0,
+          "u2_M0": 6.243268122064684e-05,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -0.030423834117975668
+        }
+      ],
+      "rates": {
+        "M0": 0.05,
+        "M1": 0.05,
+        "M2": 0.05000000000000001,
+        "M2_minus_M0": 6.938893903907228e-18
+      },
+      "rate_error": null,
+      "closed_form_check_percent": -3.042383412457006,
+      "M2_percent": {
+        "5": 5.403696250750101,
+        "20": -1.4040686835739336,
+        "50": -2.9927267850160755,
+        "80": -3.0413031018422187,
+        "100": -3.0423056079712074,
+        "200": -3.0423834117975668
+      }
+    },
+    "d_comparison": {
+      "asked_tau": [
+        1.0,
+        2.0,
+        5.0
+      ],
+      "expected_M2_percent": {
+        "2.0": -31.5
+      },
+      "parameters": {
+        "P": 0.0,
+        "R": 1.0,
+        "Phi": 1.0,
+        "R1": 0.0,
+        "Phi1": 1.7,
+        "gamma": 0.0,
+        "u_s": 0.0,
+        "sigma": 0.0
+      },
+      "values": [
+        {
+          "tau": 1.0,
+          "u2_M0": 0.16110202356191455,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.020325965512051125
+        },
+        {
+          "tau": 2.0,
+          "u2_M0": 0.073297350266833,
+          "defined": true,
+          "M1": 0.0,
+          "M2": -0.31522622046700344
+        },
+        {
+          "tau": 5.0,
+          "u2_M0": 0.0017720592303921048,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -0.7026652447858179
+        },
+        {
+          "tau": 100.0,
+          "u2_M0": -2.816659674940584e-19,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -308.93984296548007
+        },
+        {
+          "tau": 200.0,
+          "u2_M0": -2.0889055702635123e-20,
+          "defined": false,
+          "M1": 0.0,
+          "M2": -4153.2304805716385
+        }
+      ],
+      "rates": {
+        "M0": 1.4587630978421162,
+        "M1": 1.4587630978421162,
+        "M2": 1.7,
+        "M2_minus_M0": 0.24123690215788374
+      },
+      "rate_error": null,
+      "closed_form_check_percent": -184.68738860664544,
+      "M2_percent": {
+        "1": -2.0325965512051125,
+        "2": -31.522622046700345,
+        "5": -70.2665244785818,
+        "100": -30893.984296548006,
+        "200": -415323.04805716383
+      }
+    }
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t20_audit_v09",
+      "description": "Series 20: worst case over R resolved, u_s = 0 with R1 = 0, Fig. 2 redrawn, arrival times on three grids",
+      "undefined_fraction": 0.01,
+      "worst_case": {
+        "output": "t20_worst_case",
+        "definition": "worst error at tau = max |eps_M2| over both leakage directions, the Phi nodes and R in [1e-3, 10]; R resolved: R nodes = 400 log-spaced nodes joined with the R nodes of the source map, then for every (direction, Phi) a golden-section search over ln R between the two neighbours of its largest node; nodes where M0 changed the lower layer by less than undefined_fraction of its capacity are excluded (variant 'defined'); variant 'all' keeps them (as max_abs_eps_M2_all of t14_formula_map)",
+        "R": {
+          "min": 0.001,
+          "max": 10.0,
+          "points": 400,
+          "join_source_nodes": true
+        },
+        "golden_iterations": 100,
+        "levels": [
+          0.05,
+          0.01
+        ],
+        "time_limit": "experiments.t14_formula_map.time_limit: last node T with worst >= level among the T nodes up to 1000, then 40 geometric bisection steps with the R-resolved worst error",
+        "map": {
+          "source": "t14_formula_map.json and .npz (gamma = 0)",
+          "errors": "experiments.t14_formula_map.errors (exact ln c2 of M0, M2 from aquisalt.asymptotics.c2_no_storage)",
+          "Phi": [
+            0.0,
+            0.001,
+            0.01,
+            0.03,
+            0.1,
+            0.3,
+            1.0,
+            3.0,
+            10.0,
+            100.0
+          ],
+          "grid": "Pe' and T_all of t14_formula_map.npz (41 x 78 nodes); the field is computed at every node, a) uses its rows",
+          "rows": "every Pe' node with T_star in rules/universal/<level>/rows"
+        },
+        "background": {
+          "source": "t14a_background.json (time_limits/rows with T_star)",
+          "errors": "aquisalt.column_background.u2_quasi_steady / aquisalt.column_exact.c2_exact('M0') - 1, defined where c2 of M0 >= undefined_fraction (as t14a_background.time_limits)",
+          "gamma": [
+            0.0,
+            0.05,
+            0.1,
+            0.2,
+            0.5
+          ],
+          "Phi": [
+            0.0,
+            0.001,
+            0.01,
+            0.03,
+            0.1,
+            0.3,
+            1.0,
+            3.0,
+            10.0,
+            100.0
+          ],
+          "T_nodes": "T axis of t14a_background (0.01-1000 and T_extra), nodes with T >= T_from only: every T* of the source lies above 5",
+          "T_from": 1.0,
+          "criterion_A": 0.31,
+          "ratio": "criterion_over_exact = A / (e - Pe'/(1 - gamma)) / T*_new",
+          "old_ratio_ranges": {
+            "0.05": [
+              1.02,
+              2.17
+            ],
+            "0.01": [
+              1.09,
+              17.0
+            ]
+          }
+        },
+        "expected": {
+          "tolerance_relative": 0.005,
+          "map": {
+            "0.05": {
+              "0.001": 6.199,
+              "0.01": 7.182,
+              "0.0178": 8.36,
+              "0.0316": 12.09
+            },
+            "0.01": {
+              "0.001": 31.93,
+              "0.0075": 72.24
+            }
+          },
+          "background_0.05_Pe_0.0158": {
+            "0.0": 8.03,
+            "0.5": 14.01
+          },
+          "dense_rules_table": {
+            "0.05_Pe_0.01": 7.1824,
+            "0.01_Pe_0.001": 31.9179
+          },
+          "article": {
+            "0.05": {
+              "0.001": 6.2,
+              "0.01": 7.17,
+              "0.0178": 8.32,
+              "0.0316": 12.1
+            },
+            "0.01": {
+              "0.001": 31.3,
+              "0.0075": 71.4
+            },
+            "background": {
+              "0.0": 7.98,
+              "0.5": 13.99
+            }
+          },
+          "Pe_match_relative": 0.01
+        },
+        "limits": {
+          "T_end": 1000.0,
+          "M2_Pe_max_at_T_end": "largest Pe' with the R-resolved worst error (defined) at T_end below the level; geometric bisection on [1e-4, 1] (as t14_formula_map.largest)",
+          "M1": "largest Pe' with the R-resolved worst error of M1 below the level at every T node of T_all with T >= T_min (variant defined and all)",
+          "M1_T_min": 0.01,
+          "old": {
+            "M2_Pe_max_at_T_end": {
+              "0.05": 0.04879,
+              "0.01": 0.00995
+            },
+            "M1": {
+              "0.05": 0.0488,
+              "0.01": 0.00995
+            }
+          }
+        },
+        "storage_supremum": {
+          "function": "experiments.t17_storage_table.supremum with configs/t17_audit_checks.json, storage_table block (P = 0)",
+          "tau_P0": [
+            5.0,
+            10.0,
+            100.0,
+            1000.0
+          ],
+          "tau_leakage": 5.0,
+          "P_leakage": [
+            0.001,
+            -0.001
+          ],
+          "leakage_method": "the method of t17_storage_table.supremum (same R, Phi grid, largest node, bounded search over ln R) with P in place of 0; t17_storage_table.supremum has P = 0 fixed",
+          "expected": {
+            "tau_5_P0": 0.3082,
+            "tau_1000_P0": 0.29319,
+            "R_tau_1000": 0.00118
+          },
+          "article": {
+            "tau_5_P0": 0.3082,
+            "tau_1000_P0": 0.293,
+            "tau_5_down": 0.3041,
+            "tau_5_up": 0.3121
+          },
+          "old_source_0.2930": "t14b_two_reservoir.json: H1/S_exact[10]/T_S_exact (T = 1000, 81 R values, series 14b)"
+        },
+        "storage_part": {
+          "definition": "max over T nodes >= threshold, R resolved and the Phi nodes of |Eq. (20) - exact eps of M2a| at P = +1e-3 and -1e-3 (as t14_formula_map.storage_part)",
+          "P": 0.001,
+          "T_nodes": "T axis of t14_formula_map.npz (61 nodes up to 30) with T >= 1",
+          "thresholds": [
+            1.0,
+            4.5,
+            7.0
+          ],
+          "article_pp": {
+            "1.0": 2.5,
+            "4.5": 0.13,
+            "7.0": 0.05
+          },
+          "old_source": "t14_formula_map.json: storage_part/max_difference and max_difference_by_T"
+        },
+        "field": {
+          "keys": [
+            "max_abs_eps_M2_all",
+            "max_abs_eps_M2_defined"
+          ],
+          "compare_T_from": 5.0
+        },
+        "workers": 7
+      },
+      "constant_limit": {
+        "output": "t20_constant_limit",
+        "function": "experiments.t19_growth_cases.rows_of with models, rate_scan, brent_xtol, undefined_fraction of configs/t19_audit_v08.json",
+        "common": {
+          "u_s": 0.0,
+          "P": 0.0,
+          "gamma": 0.0,
+          "R1": 0.0
+        },
+        "cases": {
+          "a": {
+            "R": 1.0,
+            "Phi": 1.0,
+            "Phi1": 0.1,
+            "tau": [
+              5.0,
+              10.0,
+              20.0,
+              38.0
+            ],
+            "expected_M2_percent": {
+              "5.0": -3.269,
+              "limit": -3.395
+            }
+          },
+          "b": {
+            "R": 1.0,
+            "Phi": 1.0,
+            "Phi1": 0.5,
+            "tau": [
+              5.0,
+              10.0,
+              20.0
+            ],
+            "expected_M2_percent": {
+              "5.0": -17.95,
+              "limit": -18.69
+            }
+          },
+          "c": {
+            "R": 0.2,
+            "Phi": 0.0,
+            "Phi1": 0.05,
+            "tau": [
+              5.0,
+              20.0,
+              50.0,
+              80.0
+            ],
+            "expected_M2_percent": {
+              "limit": -3.04
+            }
+          },
+          "d_comparison": {
+            "R": 1.0,
+            "Phi": 1.0,
+            "Phi1": 1.7,
+            "tau": [
+              1.0,
+              2.0,
+              5.0
+            ],
+            "expected_M2_percent": {
+              "2.0": -31.5
+            }
+          }
+        },
+        "closed_form_check": "1 + eps_inf = [Phi + R G2(-Phi1) - Phi1] / [G1(-Phi1) (Phi + R - Phi1)], G1 = sqrt(Phi1)/sin(sqrt(Phi1)), G2 = sqrt(Phi1) cot(sqrt(Phi1)) (P = 0, gamma = 0); computed only as a check beside the values, not an article number",
+        "late_tau_for_limit": [
+          100.0,
+          200.0
+        ]
+      },
+      "fig02": {
+        "output": "fig02_criterion",
+        "folder": "results/figures",
+        "source_script": "fig02_criterion.py of release 1.1.0 (panels b, c and the rest of a unchanged)",
+        "field": "t20_worst_case.npz, max_abs_eps_M2_all (R resolved, same definition as the old field)",
+        "tau_star": "t20_worst_case.json, map/<level>/rows, variant all"
+      },
+      "arrival_grids": {
+        "output": "t20_arrival_grids",
+        "gci_config": "t16_gci_v10.json",
+        "level_config": "experiments.t16_gci.level_config (scenario t9_window.json, window from t9_window_v10.json, output_days of t16_gci_v10.json unchanged)",
+        "cases": [
+          "c_window",
+          "d_heterogeneous_K1_and_window"
+        ],
+        "case_keys": {
+          "c_window": "c",
+          "d_heterogeneous_K1_and_window": "d"
+        },
+        "levels": [
+          "L1",
+          "L2",
+          "L3"
+        ],
+        "seed": 12345,
+        "observation_offset_from_well_m": [
+          225.0,
+          45.0
+        ],
+        "observation_source": "configs/t0_5a_crossing_v10.json, observation_offset_from_well_m",
+        "observation_value": "bilinear interpolation between the four cell centres around the point; the value of the cell containing the point (grid.nearest_cell, ties to the lower index) and its centre are stored as well",
+        "limit_g_per_l": 1.0,
+        "crossing": "experiments.t0_5a_crossing.crossing on the per-step series (time, c2)",
+        "check": {
+          "case": "d_heterogeneous_K1_and_window",
+          "source": "t16_gci_v10.json runs/d|L1..L3/values/<day>/c2_well_g_per_l",
+          "days": [
+            1825.0,
+            7300.0
+          ],
+          "rounded": {
+            "1825.0": [
+              0.812224,
+              0.847778,
+              0.86489
+            ],
+            "7300.0": [
+              1.153109,
+              1.148773,
+              1.146875
+            ]
+          },
+          "rule": "bit-identical, otherwise stop"
+        },
+        "grid45": {
+          "source": "t0_5a_crossing_v10.json, crossing/t9_<case>_seed12345/crossing_day",
+          "c_window": [
+            3958.9,
+            655.4
+          ],
+          "d_heterogeneous_K1_and_window": [
+            2772.0,
+            588.8
+          ]
+        },
+        "gci": "experiments.t16_gci.gci with the well-cell widths of the three grids, Fs of t16_gci_v10.json; Richardson value only for monotone convergence",
+        "processes": 4,
+        "cache_dir": null,
+        "second_run": "L1 only (both cases)"
+      }
+    },
+    "git_commit": "1422e76f62a9f4498f55beea18e0cca2967b9289-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-22T21:05:54.263481+00:00",
+    "wall_time_s": 0.3580850999987888
+  }
+}

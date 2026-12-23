@@ -1,0 +1,36 @@
+{
+  "figure": "results/figures/t15a_aquitard_horizontal_en.png",
+  "script": "experiments/f_t15a_aquitard_horizontal.py",
+  "sources": [
+    {
+      "file": "results/json/t15a_aquitard_horizontal.json",
+      "sha256": "0dfd4133e2339dc1795742f6cd31e93586b2130c64234f5ad3783cfe62e4bd22"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "time_day": 7300.0,
+    "reference": "MF6 with alpha_h = 0, Kh/Kv = 1 (relative_mf6_vs_mf6_reference)",
+    "change_percent": {
+      "a|alpha_h=0|kh_over_kv=1": 0.0,
+      "a|alpha_h=0|kh_over_kv=10": -0.027912073163993446,
+      "a|alpha_h=0|kh_over_kv=100": -0.923596085433186,
+      "a|alpha_h=1|kh_over_kv=1": 0.004582718529554482,
+      "a|alpha_h=1|kh_over_kv=10": 0.3906295905191898,
+      "a|alpha_h=1|kh_over_kv=100": 9.447154571770389,
+      "a|alpha_h=10|kh_over_kv=1": 0.045705972857221805,
+      "a|alpha_h=10|kh_over_kv=10": 3.660271920701584,
+      "a|alpha_h=10|kh_over_kv=100": 97.06825826679817,
+      "b|alpha_h=0|kh_over_kv=1": 0.0,
+      "b|alpha_h=0|kh_over_kv=10": -0.0009083492052742924,
+      "b|alpha_h=0|kh_over_kv=100": -0.021392314282249962,
+      "b|alpha_h=1|kh_over_kv=1": 8.227178942735566e-05,
+      "b|alpha_h=1|kh_over_kv=10": 0.00661206674270903,
+      "b|alpha_h=1|kh_over_kv=100": 0.16984586447741865,
+      "b|alpha_h=10|kh_over_kv=1": 0.0008205625868138446,
+      "b|alpha_h=10|kh_over_kv=10": 0.06545693258358196,
+      "b|alpha_h=10|kh_over_kv=100": 1.8235794263882883
+    }
+  }
+}

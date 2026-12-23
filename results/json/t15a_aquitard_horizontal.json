@@ -1,0 +1,1020 @@
+{
+  "description": "T15a: horizontal dispersivity and horizontal flow in the aquitard (MODFLOW 6) against aquisalt (none of either); base scenario",
+  "versions": {
+    "flopy": "3.12.0",
+    "mf6": "mf6.exe: 6.8.2"
+  },
+  "relative_definition": "(x - reference) / |reference|; aquisalt vs MF6 case, and MF6 case vs MF6 alpha_h = 0, K_h/K_v = 1",
+  "rows": [
+    {
+      "time_day": 365.0,
+      "case": "ah0_kh1",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.305072743025,
+        "J_minus_central_kg_per_day": 111.8375677505698,
+        "J_minus_down_domain_kg_per_day": 457.2745847537319,
+        "lower_mass_kg": 3001556249.9996743,
+        "aquitard_mass_kg": 1366327069.75897
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0007454019302938036,
+        "J_minus_central_kg_per_day": 0.00015099117310979674,
+        "J_minus_down_domain_kg_per_day": 6.861568304877364e-05,
+        "lower_mass_kg": 1.0786818685138984e-13,
+        "aquitard_mass_kg": 0.1870778279174842
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 0.0,
+        "J_minus_central_kg_per_day": 0.0,
+        "J_minus_down_domain_kg_per_day": 0.0,
+        "lower_mass_kg": 0.0,
+        "aquitard_mass_kg": 0.0
+      }
+    },
+    {
+      "time_day": 365.0,
+      "case": "ah0_kh10",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.323155062588,
+        "J_minus_central_kg_per_day": 111.84669508456366,
+        "J_minus_down_domain_kg_per_day": 457.27330548669204,
+        "lower_mass_kg": 3001556249.999798,
+        "aquitard_mass_kg": 1366327056.7244468
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0007428087861019702,
+        "J_minus_central_kg_per_day": 6.937309638589588e-05,
+        "J_minus_down_domain_kg_per_day": 7.141347334684663e-05,
+        "lower_mass_kg": 6.672258980498067e-14,
+        "aquitard_mass_kg": 0.1870778392420009
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.5912194112880506e-06,
+        "J_minus_central_kg_per_day": 8.161241501796755e-05,
+        "J_minus_down_domain_kg_per_day": -2.7975905124174856e-06,
+        "lower_mass_kg": 4.114559704640644e-14,
+        "aquitard_mass_kg": -9.539826544585601e-09
+      }
+    },
+    {
+      "time_day": 365.0,
+      "case": "ah0_kh100",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.503955041891,
+        "J_minus_central_kg_per_day": 111.93794388706243,
+        "J_minus_down_domain_kg_per_day": 457.26051076872466,
+        "lower_mass_kg": 3001556249.9997034,
+        "aquitard_mass_kg": 1366326803.3128467
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.000716881412515666,
+        "J_minus_central_kg_per_day": -0.00074585657053392,
+        "J_minus_down_domain_kg_per_day": 9.939671568089425e-05,
+        "lower_mass_kg": 9.817752499876035e-14,
+        "aquitard_mass_kg": 0.18707805940843103
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.8500086595802043e-05,
+        "J_minus_central_kg_per_day": 0.0008975171627166959,
+        "J_minus_down_domain_kg_per_day": -3.0777973402649074e-05,
+        "lower_mass_kg": 9.690661852628543e-15,
+        "aquitard_mass_kg": -1.9500903499525232e-07
+      }
+    },
+    {
+      "time_day": 365.0,
+      "case": "ah1_kh1",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.305072743009,
+        "J_minus_central_kg_per_day": 111.83756775058654,
+        "J_minus_down_domain_kg_per_day": 457.27458475374846,
+        "lower_mass_kg": 3001556249.999675,
+        "aquitard_mass_kg": 1366327069.927166
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0007454019302961513,
+        "J_minus_central_kg_per_day": 0.00015099117296008932,
+        "J_minus_down_domain_kg_per_day": 6.86156830125972e-05,
+        "lower_mass_kg": 1.0770932354233034e-13,
+        "aquitard_mass_kg": 0.18707782777135396
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 2.345971473195804e-15,
+        "J_minus_central_kg_per_day": 1.49684825870354e-13,
+        "J_minus_down_domain_kg_per_day": 3.6173965140449747e-14,
+        "lower_mass_kg": 1.588633090594843e-16,
+        "aquitard_mass_kg": 1.2310080553081246e-10
+      }
+    },
+    {
+      "time_day": 365.0,
+      "case": "ah1_kh10",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.323155060889,
+        "J_minus_central_kg_per_day": 111.84669508626226,
+        "J_minus_down_domain_kg_per_day": 457.27330548839245,
+        "lower_mass_kg": 3001556249.999798,
+        "aquitard_mass_kg": 1366327073.4811838
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0007428087863456101,
+        "J_minus_central_kg_per_day": 6.937308119802752e-05,
+        "J_minus_down_domain_kg_per_day": 7.141346962798649e-05,
+        "lower_mass_kg": 6.672258980498067e-14,
+        "aquitard_mass_kg": 0.18707782468358983
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.5912191678283445e-06,
+        "J_minus_central_kg_per_day": 8.161243020602176e-05,
+        "J_minus_down_domain_kg_per_day": -2.7975867938333165e-06,
+        "lower_mass_kg": 4.114559704640644e-14,
+        "aquitard_mass_kg": 2.724247969246348e-09
+      }
+    },
+    {
+      "time_day": 365.0,
+      "case": "ah1_kh100",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.5039549841,
+        "J_minus_central_kg_per_day": 111.93794394465233,
+        "J_minus_down_domain_kg_per_day": 457.26051082650554,
+        "lower_mass_kg": 3001556249.9997053,
+        "aquitard_mass_kg": 1366328424.196581
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0007168814208027762,
+        "J_minus_central_kg_per_day": -0.0007458570846307939,
+        "J_minus_down_domain_kg_per_day": 9.939658930517978e-05,
+        "lower_mass_kg": 9.754207176252236e-14,
+        "aquitard_mass_kg": 0.18707665117049666
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.850007831439241e-05,
+        "J_minus_central_kg_per_day": 0.0008975176776590539,
+        "J_minus_down_domain_kg_per_day": -3.077784704338387e-05,
+        "lower_mass_kg": 1.032611508886648e-14,
+        "aquitard_mass_kg": 9.912982336678522e-07
+      }
+    },
+    {
+      "time_day": 365.0,
+      "case": "ah10_kh1",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.3050727428545,
+        "J_minus_central_kg_per_day": 111.83756775073962,
+        "J_minus_down_domain_kg_per_day": 457.27458475390176,
+        "lower_mass_kg": 3001556249.999675,
+        "aquitard_mass_kg": 1366327071.4409177
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0007454019303183242,
+        "J_minus_central_kg_per_day": 0.00015099117159111784,
+        "J_minus_down_domain_kg_per_day": 6.861568267731239e-05,
+        "lower_mass_kg": 1.0770932354233034e-13,
+        "aquitard_mass_kg": 0.18707782645619217
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 2.4502368720045065e-14,
+        "J_minus_central_kg_per_day": 1.5184496342535912e-12,
+        "J_minus_down_domain_kg_per_day": 3.714357657720407e-13,
+        "lower_mass_kg": 1.588633090594843e-16,
+        "aquitard_mass_kg": 1.2309993305091953e-09
+      }
+    },
+    {
+      "time_day": 365.0,
+      "case": "ah10_kh10",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.323154988288,
+        "J_minus_central_kg_per_day": 111.84669515884822,
+        "J_minus_down_domain_kg_per_day": 457.2733055609956,
+        "lower_mass_kg": 3001556249.9997997,
+        "aquitard_mass_kg": 1366327224.1832464
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0007428087967571733,
+        "J_minus_central_kg_per_day": 6.937243217574272e-05,
+        "J_minus_down_domain_kg_per_day": 7.141331084257957e-05,
+        "lower_mass_kg": 6.608713656874271e-14,
+        "aquitard_mass_kg": 0.18707769375223351
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.5912087639661876e-06,
+        "J_minus_central_kg_per_day": 8.161307923625005e-05,
+        "J_minus_down_domain_kg_per_day": -2.7974280202091664e-06,
+        "lower_mass_kg": 4.1781050282644375e-14,
+        "aquitard_mass_kg": 1.1302145713849486e-07
+      }
+    },
+    {
+      "time_day": 365.0,
+      "case": "ah10_kh100",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -6983.506714814427,
+        "J_minus_central_kg_per_day": 111.85445423612221,
+        "J_minus_down_domain_kg_per_day": 457.30596096170564,
+        "lower_mass_kg": 3001556249.999998,
+        "aquitard_mass_kg": 1621936570.194339
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -6978.50332849711,
+        "J_minus_central_kg_per_day": 111.93857043000085,
+        "J_minus_down_domain_kg_per_day": 457.26113731349517,
+        "lower_mass_kg": 3001556250.021535,
+        "aquitard_mass_kg": 1366342438.613968
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0007169712589927349,
+        "J_minus_central_kg_per_day": -0.0007514495991463783,
+        "J_minus_down_domain_kg_per_day": 9.80263673265913e-05,
+        "lower_mass_kg": -7.17522021692841e-12,
+        "aquitard_mass_kg": 0.1870644754616921
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.8410301931124902e-05,
+        "J_minus_central_kg_per_day": 0.000903119420983054,
+        "J_minus_down_domain_kg_per_day": -2.9407801537861845e-05,
+        "lower_mass_kg": 7.283088403832058e-12,
+        "aquitard_mass_kg": 1.1248298696581107e-05
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah0_kh1",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7539.82857949876,
+        "J_minus_central_kg_per_day": 111.44438797782037,
+        "J_minus_down_domain_kg_per_day": 455.7037274692776,
+        "lower_mass_kg": 3001556250.6204042,
+        "aquitard_mass_kg": 1451266693.4723155
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0010181275150099303,
+        "J_minus_central_kg_per_day": 9.872147961608007e-05,
+        "J_minus_down_domain_kg_per_day": 7.937838570964109e-05,
+        "lower_mass_kg": -9.12158170502929e-11,
+        "aquitard_mass_kg": 0.5772784753272728
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 0.0,
+        "J_minus_central_kg_per_day": 0.0,
+        "J_minus_down_domain_kg_per_day": 0.0,
+        "lower_mass_kg": 0.0,
+        "aquitard_mass_kg": 0.0
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah0_kh10",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7539.849872631488,
+        "J_minus_central_kg_per_day": 111.45353084596962,
+        "J_minus_down_domain_kg_per_day": 455.70225018259293,
+        "lower_mass_kg": 3001556250.6157684,
+        "aquitard_mass_kg": 1451266409.8193734
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0010153005605992866,
+        "J_minus_central_kg_per_day": 1.6680375334126724e-05,
+        "J_minus_down_domain_kg_per_day": 8.262042357258779e-05,
+        "lower_mass_kg": -8.967134796007449e-11,
+        "aquitard_mass_kg": 0.577278783609527
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.824087113414279e-06,
+        "J_minus_central_kg_per_day": 8.203973582836741e-05,
+        "J_minus_down_domain_kg_per_day": -3.2417700265339847e-06,
+        "lower_mass_kg": -1.544469090356906e-12,
+        "aquitard_mass_kg": -1.9545197547527438e-07
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah0_kh100",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7540.0633169104985,
+        "J_minus_central_kg_per_day": 111.5443762667209,
+        "J_minus_down_domain_kg_per_day": 455.686932403889,
+        "lower_mass_kg": 3001556250.510008,
+        "aquitard_mass_kg": 1451261578.2158422
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0009869637973486166,
+        "J_minus_central_kg_per_day": -0.0007977662075197196,
+        "J_minus_down_domain_kg_per_day": 0.00011623789902771525,
+        "lower_mass_kg": -5.4436101473067506e-11,
+        "aquitard_mass_kg": 0.5772840347550509
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -3.113299052676058e-05,
+        "J_minus_central_kg_per_day": 0.0008972034457260702,
+        "J_minus_down_domain_kg_per_day": -3.6855229343647066e-05,
+        "lower_mass_kg": -3.677971557922754e-11,
+        "aquitard_mass_kg": -3.5246839855905646e-06
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah1_kh1",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7539.828570641806,
+        "J_minus_central_kg_per_day": 111.4443968324139,
+        "J_minus_down_domain_kg_per_day": 455.7037363258658,
+        "lower_mass_kg": 3001556250.6210794,
+        "aquitard_mass_kg": 1451266696.4615998
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0010181286908948455,
+        "J_minus_central_kg_per_day": 9.864201875558321e-05,
+        "J_minus_down_domain_kg_per_day": 7.935894919750241e-05,
+        "lower_mass_kg": -9.144076749585404e-11,
+        "aquitard_mass_kg": 0.5772784720784325
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 1.1746889308247708e-09,
+        "J_minus_central_kg_per_day": 7.945302309026544e-08,
+        "J_minus_down_domain_kg_per_day": 1.9434969799886112e-08,
+        "lower_mass_kg": 2.2495044558170942e-13,
+        "aquitard_mass_kg": 2.059775980808936e-09
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah1_kh10",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7539.849017292048,
+        "J_minus_central_kg_per_day": 111.45438594887462,
+        "J_minus_down_domain_kg_per_day": 455.7031054847456,
+        "lower_mass_kg": 3001556250.681802,
+        "aquitard_mass_kg": 1451266708.2874506
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0010154141182931703,
+        "J_minus_central_kg_per_day": 9.008024343630633e-06,
+        "J_minus_down_domain_kg_per_day": 8.074338387765633e-05,
+        "lower_mass_kg": -1.1167105671827765e-10,
+        "aquitard_mass_kg": 0.5772784592257573
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.710644290277944e-06,
+        "J_minus_central_kg_per_day": 8.971264713874008e-05,
+        "J_minus_down_domain_kg_per_day": -1.3648879623425564e-06,
+        "lower_mass_kg": 2.0455239670269e-11,
+        "aquitard_mass_kg": 1.0208416598254169e-08
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah1_kh100",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7540.042868274271,
+        "J_minus_central_kg_per_day": 111.5648029649283,
+        "J_minus_down_domain_kg_per_day": 455.7073773610429,
+        "lower_mass_kg": 3001556252.886888,
+        "aquitard_mass_kg": 1451290835.375481
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0009896784793004946,
+        "J_minus_central_kg_per_day": -0.00098071281734125,
+        "J_minus_down_domain_kg_per_day": 7.136846164620753e-05,
+        "lower_mass_kg": -8.463187012075653e-10,
+        "aquitard_mass_kg": 0.577252237647486
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -2.8420908148279168e-05,
+        "J_minus_central_kg_per_day": 0.0010804939512243554,
+        "J_minus_down_domain_kg_per_day": 8.009352448270537e-06,
+        "lower_mass_kg": 7.551028847963302e-10,
+        "aquitard_mass_kg": 1.6635056309035975e-05
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah10_kh1",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7539.828490097709,
+        "J_minus_central_kg_per_day": 111.44447735518398,
+        "J_minus_down_domain_kg_per_day": 455.70381686659323,
+        "lower_mass_kg": 3001556250.627203,
+        "aquitard_mass_kg": 1451266723.3647814
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.001018139384255058,
+        "J_minus_central_kg_per_day": 9.79194103777039e-05,
+        "J_minus_down_domain_kg_per_day": 7.918219597299448e-05,
+        "lower_mass_kg": -9.348089011018287e-11,
+        "aquitard_mass_kg": 0.57727844283928
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 1.185717287301964e-08,
+        "J_minus_central_kg_per_day": 8.019907079189219e-07,
+        "J_minus_down_domain_kg_per_day": 1.9617420314240828e-07,
+        "lower_mass_kg": 2.265073060101704e-12,
+        "aquitard_mass_kg": 2.059750007652158e-08
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah10_kh10",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7539.833411594529,
+        "J_minus_central_kg_per_day": 111.46998948404479,
+        "J_minus_down_domain_kg_per_day": 455.71871084514964,
+        "lower_mass_kg": 3001556251.7645826,
+        "aquitard_mass_kg": 1451269390.8120308
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0010174859868494228,
+        "J_minus_central_kg_per_day": -0.00013097293196057583,
+        "J_minus_down_domain_kg_per_day": 4.6497213899907225e-05,
+        "lower_mass_kg": -4.724108686925576e-10,
+        "aquitard_mass_kg": 0.577275543786168
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -6.408760780788379e-07,
+        "J_minus_central_kg_per_day": 0.00022972449926786818,
+        "J_minus_down_domain_kg_per_day": 3.287964299794043e-05,
+        "lower_mass_kg": 3.811950518223454e-10,
+        "aquitard_mass_kg": 1.8586106381237919e-06
+      }
+    },
+    {
+      "time_day": 1825.0,
+      "case": "ah10_kh100",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7547.5050864340055,
+        "J_minus_central_kg_per_day": 111.45538993269645,
+        "J_minus_down_domain_kg_per_day": 455.739900495526,
+        "lower_mass_kg": 3001556250.346615,
+        "aquitard_mass_kg": 2289051717.5732665
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7536.8187764060385,
+        "J_minus_central_kg_per_day": 114.78822311789747,
+        "J_minus_down_domain_kg_per_day": 458.93141853724956,
+        "lower_mass_kg": 3001556766.771537,
+        "aquitard_mass_kg": 1451545324.6646857
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.0014178807193056617,
+        "J_minus_central_kg_per_day": -0.029034626503259973,
+        "J_minus_down_domain_kg_per_day": -0.006954237415027867,
+        "lower_mass_kg": -1.7205235886473193e-07,
+        "aquitard_mass_kg": 0.5769757090444619
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 0.00039918720445514087,
+        "J_minus_central_kg_per_day": 0.030004517955113122,
+        "J_minus_down_domain_kg_per_day": 0.007082871772624539,
+        "lower_mass_kg": 1.7196117263400702e-07,
+        "aquitard_mass_kg": 0.0001919917225575683
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah0_kh1",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7513.984429401817,
+        "J_minus_central_kg_per_day": 133.63786163043451,
+        "J_minus_down_domain_kg_per_day": 479.7179640359384,
+        "lower_mass_kg": 3001573429.1239533,
+        "aquitard_mass_kg": 1731960138.6268191
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": 0.0024525374673690474,
+        "J_minus_central_kg_per_day": -0.058490993094330465,
+        "J_minus_down_domain_kg_per_day": 0.0062224154126418706,
+        "lower_mass_kg": 9.497337887907047e-06,
+        "aquitard_mass_kg": 1.021590244454936
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 0.0,
+        "J_minus_central_kg_per_day": 0.0,
+        "J_minus_down_domain_kg_per_day": 0.0,
+        "lower_mass_kg": 0.0,
+        "aquitard_mass_kg": 0.0
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah0_kh10",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7514.052682619666,
+        "J_minus_central_kg_per_day": 133.60056053272143,
+        "J_minus_down_domain_kg_per_day": 479.66965044129034,
+        "lower_mass_kg": 3001573409.2109795,
+        "aquitard_mass_kg": 1731959547.25035
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": 0.002461598599510475,
+        "J_minus_central_kg_per_day": -0.058228125039553595,
+        "J_minus_down_domain_kg_per_day": 0.006323764793115085,
+        "lower_mass_kg": 9.503972129448467e-06,
+        "aquitard_mass_kg": 1.0215909347256198
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -9.083492052742924e-06,
+        "J_minus_central_kg_per_day": -0.00027912073163993445,
+        "J_minus_down_domain_kg_per_day": -0.00010071249832209898,
+        "lower_mass_kg": -6.634178490372522e-09,
+        "aquitard_mass_kg": -3.414492377429402e-07
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah0_kh100",
+      "aquitard_alpha_h_m": 0.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7515.591844566074,
+        "J_minus_central_kg_per_day": 132.4035875717592,
+        "J_minus_down_domain_kg_per_day": 478.33942273496945,
+        "lower_mass_kg": 3001572579.3191195,
+        "aquitard_mass_kg": 1731941441.1104681
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": 0.0026658903145570373,
+        "J_minus_central_kg_per_day": -0.04971419055789613,
+        "J_minus_down_domain_kg_per_day": 0.00912227917397691,
+        "lower_mass_kg": 9.780460445271769e-06,
+        "aquitard_mass_kg": 1.021612068932227
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": -0.00021392314282249963,
+        "J_minus_central_kg_per_day": -0.00923596085433186,
+        "J_minus_down_domain_kg_per_day": -0.0028736495280916215,
+        "lower_mass_kg": -2.8311978832283097e-07,
+        "aquitard_mass_kg": -1.0795581222676902e-05
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah1_kh1",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7513.978247512369,
+        "J_minus_central_kg_per_day": 133.64398587748195,
+        "J_minus_down_domain_kg_per_day": 479.72413070751395,
+        "lower_mass_kg": 3001573431.288479,
+        "aquitard_mass_kg": 1731960147.6420498
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": 0.0024517167665460294,
+        "J_minus_central_kg_per_day": -0.058534137824845796,
+        "J_minus_down_domain_kg_per_day": 0.0062094808054986746,
+        "lower_mass_kg": 9.496616750771587e-06,
+        "aquitard_mass_kg": 1.0215902339321177
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 8.227178942735567e-07,
+        "J_minus_central_kg_per_day": 4.5827185295544825e-05,
+        "J_minus_down_domain_kg_per_day": 1.2854785598761551e-05,
+        "lower_mass_kg": 7.211302871615435e-10,
+        "aquitard_mass_kg": 5.2052183272635084e-09
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah1_kh10",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7513.487599736308,
+        "J_minus_central_kg_per_day": 134.15989066210008,
+        "J_minus_down_domain_kg_per_day": 480.2332134903222,
+        "lower_mass_kg": 3001573619.909542,
+        "aquitard_mass_kg": 1731960546.559334
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": 0.002386574601847496,
+        "J_minus_central_kg_per_day": -0.0621544951496301,
+        "J_minus_down_domain_kg_per_day": 0.005142824214103118,
+        "lower_mass_kg": 9.433775428725302e-06,
+        "aquitard_mass_kg": 1.021589768305295
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 6.61206674270903e-05,
+        "J_minus_central_kg_per_day": 0.003906295905191898,
+        "J_minus_down_domain_kg_per_day": 0.001074067458406081,
+        "lower_mass_kg": 6.356185955343616e-08,
+        "aquitard_mass_kg": 2.355322768740844e-07
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah1_kh100",
+      "aquitard_alpha_h_m": 1.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7501.2222375910005,
+        "J_minus_central_kg_per_day": 146.2628369850703,
+        "J_minus_down_domain_kg_per_day": 492.56233925038384,
+        "lower_mass_kg": 3001582933.3026505,
+        "aquitard_mass_kg": 1732118369.8082929
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": 0.0007553617733287032,
+        "J_minus_central_kg_per_day": -0.13975926501746427,
+        "J_minus_down_domain_kg_per_day": -0.02001649329567448,
+        "lower_mass_kg": 6.330918977386363e-06,
+        "aquitard_mass_kg": 1.0214055696553315
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 0.0016984586447741864,
+        "J_minus_central_kg_per_day": 0.09447154571770389,
+        "J_minus_down_domain_kg_per_day": 0.0267748472589682,
+        "lower_mass_kg": 3.1663988643060237e-06,
+        "aquitard_mass_kg": 9.13595976863447e-05
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah10_kh1",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 1.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7513.92277245681,
+        "J_minus_central_kg_per_day": 133.6989421151983,
+        "J_minus_down_domain_kg_per_day": 479.77946879577735,
+        "lower_mass_kg": 3001573450.7585735,
+        "aquitard_mass_kg": 1731960228.9357457
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": 0.002444351898938082,
+        "J_minus_central_kg_per_day": -0.0589211223507139,
+        "J_minus_down_domain_kg_per_day": 0.006093423923781664,
+        "lower_mass_kg": 9.490130059740957e-06,
+        "aquitard_mass_kg": 1.0215901390439446
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 8.205625868138447e-06,
+        "J_minus_central_kg_per_day": 0.000457059728572218,
+        "J_minus_down_domain_kg_per_day": 0.00012821024945888014,
+        "lower_mass_kg": 7.207759763512126e-09,
+        "aquitard_mass_kg": 5.2142612620367613e-08
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah10_kh10",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 10.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7509.066005679522,
+        "J_minus_central_kg_per_day": 138.52937075511934,
+        "J_minus_down_domain_kg_per_day": 484.64108576073215,
+        "lower_mass_kg": 3001575475.4365087,
+        "aquitard_mass_kg": 1731970157.445939
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": 0.0017991458071913216,
+        "J_minus_central_kg_per_day": -0.09173592789153731,
+        "J_minus_down_domain_kg_per_day": -0.003999077520662804,
+        "lower_mass_kg": 8.815585252805548e-06,
+        "aquitard_mass_kg": 1.0215785502886674
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 0.0006545693258358195,
+        "J_minus_central_kg_per_day": 0.03660271920701584,
+        "J_minus_down_domain_kg_per_day": 0.010262533600732409,
+        "lower_mass_kg": 6.817466251060039e-07,
+        "aquitard_mass_kg": 5.784670730282319e-06
+      }
+    },
+    {
+      "time_day": 7300.0,
+      "case": "ah10_kh100",
+      "aquitard_alpha_h_m": 10.0,
+      "kh_over_kv": 100.0,
+      "aquisalt": {
+        "J_minus_domain_kg_per_day": -7495.556101059481,
+        "J_minus_central_kg_per_day": 125.82125038866768,
+        "J_minus_down_domain_kg_per_day": 482.7029684890768,
+        "lower_mass_kg": 3001601936.081005,
+        "aquitard_mass_kg": 3501313720.0327964
+      },
+      "mf6": {
+        "J_minus_domain_kg_per_day": -7376.960955245226,
+        "J_minus_central_kg_per_day": 263.35780630009106,
+        "J_minus_down_domain_kg_per_day": 615.0710834940751,
+        "lower_mass_kg": 3001720422.8241367,
+        "aquitard_mass_kg": 1733599845.8927522
+      },
+      "relative_aquisalt_vs_mf6": {
+        "J_minus_domain_kg_per_day": -0.016076423141419896,
+        "J_minus_central_kg_per_day": -0.5222421839081662,
+        "J_minus_down_domain_kg_per_day": -0.21520783297606183,
+        "lower_mass_kg": -3.947294432576122e-05,
+        "aquitard_mass_kg": 1.0196781444853695
+      },
+      "relative_mf6_vs_mf6_reference": {
+        "J_minus_domain_kg_per_day": 0.018235794263882884,
+        "J_minus_central_kg_per_day": 0.9706825826679817,
+        "J_minus_down_domain_kg_per_day": 0.2821514506552784,
+        "lower_mass_kg": 4.897221529119596e-05,
+        "aquitard_mass_kg": 0.0009467349908139775
+      }
+    }
+  ],
+  "mf6_max_abs_percent_discrepancy": {
+    "ah0_kh1": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    },
+    "ah0_kh10": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    },
+    "ah0_kh100": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    },
+    "ah1_kh1": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    },
+    "ah1_kh10": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    },
+    "ah1_kh100": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    },
+    "ah10_kh1": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    },
+    "ah10_kh10": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    },
+    "ah10_kh100": {
+      "gwf": 0.0,
+      "gwt": 0.0
+    }
+  },
+  "aquisalt_M_rule": {
+    "rule": "peclet_only",
+    "scheme": "exponential",
+    "M_min": 10,
+    "t_min_report_days": 365.0,
+    "time_coefficient": 3.2,
+    "t_d_definition": "t_d = max over columns of b'^2 / D'*, D'* = Dprime_star (D'_z at qL = 0)",
+    "t_d_day": 289351.85185185185,
+    "M_time_term": 91,
+    "time_term_applied": false,
+    "M_initial": 10,
+    "M_peclet_term_max": 7,
+    "max_peclet_prime": 26.795881571951472,
+    "M_used": 10,
+    "determined_by": [
+      "M_min"
+    ],
+    "note_multiple": "when the Peclet term raises M during the run, M becomes a multiple of the current value (sublayers are split, mass and bounds preserved)"
+  },
+  "notes": [
+    "transverse dispersivities in the aquitard are 0 (only the longitudinal horizontal one is varied)",
+    "the MF6 reference for the effect alone is alpha_h = 0, K_h/K_v = 1"
+  ],
+  "metadata": {
+    "configuration": {
+      "name": "t15a_aquitard_horizontal",
+      "description": "T15a: horizontal dispersivity and horizontal flow in the aquitard (MODFLOW 6) against aquisalt (none of either); base scenario",
+      "t10_config": "t10_mf6.json",
+      "Na": 10,
+      "aquitard_alpha_h_values_m": [
+        0.0,
+        1.0,
+        10.0
+      ],
+      "aquitard_alpha_th_fraction": 0.0,
+      "kh_over_kv_values": [
+        1.0,
+        10.0,
+        100.0
+      ],
+      "parallel_processes": 4,
+      "workspace": "results/mf6/t15a",
+      "notes": [
+        "transverse dispersivities in the aquitard are 0 (only the longitudinal horizontal one is varied)",
+        "the MF6 reference for the effect alone is alpha_h = 0, K_h/K_v = 1"
+      ]
+    },
+    "git_commit": "64afb7da8c70f265180e1ea3c21587e090ccb7da-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-11T05:49:56.307546+00:00",
+    "wall_time_s": 4101.4324296999985
+  }
+}

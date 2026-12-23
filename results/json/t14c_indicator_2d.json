@@ -1,0 +1,3443 @@
+{
+  "description": "Series 14c: the 2D points of series 14b classified with the narrowed criterion; runs with salty infiltration if too few points remain",
+  "selected_f": null,
+  "used_shares": [
+    0.8,
+    0.9
+  ],
+  "gamma": 0.1,
+  "points": 510291,
+  "points_defined": 458470,
+  "ranges": {
+    "u_s": [
+      0.11016874241237658,
+      0.11618400632464966,
+      0.5735694735305656
+    ],
+    "u_s_mean": [
+      0.11016874241237658,
+      0.11606418073261067,
+      0.5735694735305655
+    ],
+    "u_s_lower": [
+      -0.7128924388604252,
+      -0.01486800095669212,
+      0.514468388333365
+    ],
+    "Pe": [
+      9.332938649964605e-08,
+      0.01249046961016735,
+      2.6181442851346652
+    ],
+    "T": [
+      0.12614401671572295,
+      3.943061336744002,
+      73.23015682175037
+    ],
+    "R1": [
+      0.015314689998645018,
+      0.03077162421777549,
+      0.0772071498261978
+    ],
+    "Phi1_T": [
+      0.062247961899093505,
+      0.40844077201166573,
+      2.6302275596434956
+    ]
+  },
+  "by_variant": [
+    {
+      "variant": "b0.2_fK0.001",
+      "points": 43245,
+      "ranges": {
+        "u_s": [
+          0.11086249203612095,
+          0.11310748947830682,
+          0.18982936460482314
+        ],
+        "u_s_mean": [
+          0.11086249203612097,
+          0.11311682238367954,
+          0.18896388611657
+        ],
+        "u_s_lower": [
+          -0.29574528839799485,
+          -0.019090080973369852,
+          0.1492734996373944
+        ],
+        "Pe": [
+          5.692360149263882e-06,
+          0.006438823376526959,
+          0.04199769324929926
+        ],
+        "T": [
+          0.7884011219657819,
+          3.9483490230629545,
+          15.932954281910064
+        ],
+        "R1": [
+          0.030641191816002136,
+          0.030767493239103435,
+          0.030773683540944508
+        ],
+        "Phi1_T": [
+          0.062258730165444434,
+          0.31302149639996674,
+          1.3707285695100573
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "b0.2_fK0.01",
+      "points": 43245,
+      "ranges": {
+        "u_s": [
+          0.11016977853525223,
+          0.1262655696117122,
+          0.22130193225183736
+        ],
+        "u_s_mean": [
+          0.11016977853525223,
+          0.1263255838603851,
+          0.22124958641818684
+        ],
+        "u_s_lower": [
+          -0.35753842270481984,
+          -0.012060944069320817,
+          0.18221153701283807
+        ],
+        "Pe": [
+          6.275346392589954e-05,
+          0.04730071938854276,
+          0.3688543945652884
+        ],
+        "T": [
+          0.7884123689017875,
+          3.9891727246081583,
+          17.367816447777823
+        ],
+        "R1": [
+          0.030624675357686152,
+          0.030773578546723034,
+          0.030810991811322817
+        ],
+        "Phi1_T": [
+          0.062266547025583784,
+          0.31801162999992744,
+          1.4277977542861031
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "b0.2_fK0.1",
+      "points": 43245,
+      "ranges": {
+        "u_s": [
+          0.1111296405828023,
+          0.14817900467572814,
+          0.5735694735305656
+        ],
+        "u_s_mean": [
+          0.1111296405828023,
+          0.1466323757122318,
+          0.5735694735305655
+        ],
+        "u_s_lower": [
+          -0.5498920619333362,
+          0.05256539058456824,
+          0.514468388333365
+        ],
+        "Pe": [
+          1.6980152899300453e-05,
+          0.08547146618586851,
+          1.7647898453705873
+        ],
+        "T": [
+          0.7884033468023437,
+          4.028071306051631,
+          28.20639189014934
+        ],
+        "R1": [
+          0.030567302711343797,
+          0.030778021699851867,
+          0.030966437692836395
+        ],
+        "Phi1_T": [
+          0.062251853538435827,
+          0.3333335471680234,
+          2.6302275596434956
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "b0.5_fK0.001",
+      "points": 43245,
+      "ranges": {
+        "u_s": [
+          0.11097765169785255,
+          0.11224954542926938,
+          0.18967521305631818
+        ],
+        "u_s_mean": [
+          0.1109805160704301,
+          0.11215705872011655,
+          0.18916917254737367
+        ],
+        "u_s_lower": [
+          -0.07221105911667036,
+          0.03784790090308604,
+          0.14914804405504944
+        ],
+        "Pe": [
+          1.3251300677978457e-06,
+          0.0061572379549347,
+          0.041428998623508115
+        ],
+        "T": [
+          0.12614401671572295,
+          0.6311062445240204,
+          2.533155585701079
+        ],
+        "R1": [
+          0.07660637893117431,
+          0.07692090743701252,
+          0.076927179243898
+        ],
+        "Phi1_T": [
+          0.06225396226473008,
+          0.3124098711044778,
+          1.367906648175397
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "b0.5_fK0.01",
+      "points": 43245,
+      "ranges": {
+        "u_s": [
+          0.11031087806002111,
+          0.11893066412456325,
+          0.1875732889458163
+        ],
+        "u_s_mean": [
+          0.1103108780600211,
+          0.11866151434117927,
+          0.18639562868684692
+        ],
+        "u_s_lower": [
+          -0.09427602876580221,
+          0.041716453335751885,
+          0.14527509053249246
+        ],
+        "Pe": [
+          6.9874766016535085e-06,
+          0.06139142696972562,
+          0.40870447586415143
+        ],
+        "T": [
+          0.12614540096459598,
+          0.6346198283601207,
+          2.6299667641205637
+        ],
+        "R1": [
+          0.07658745685108803,
+          0.07692546423003432,
+          0.07696985723757138
+        ],
+        "Phi1_T": [
+          0.06226494155844975,
+          0.3154596172920144,
+          1.3835602159415608
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "b0.5_fK0.1",
+      "points": 43245,
+      "ranges": {
+        "u_s": [
+          0.11055310070951618,
+          0.14381189390758914,
+          0.41247405558007727
+        ],
+        "u_s_mean": [
+          0.11055310070951618,
+          0.14253215861084945,
+          0.4118322343912147
+        ],
+        "u_s_lower": [
+          -0.19463550653542644,
+          0.07565008541320395,
+          0.36474079066658116
+        ],
+        "Pe": [
+          2.6975569555136227e-05,
+          0.20130444196781985,
+          2.6181442851346652
+        ],
+        "T": [
+          0.1261455179509776,
+          0.6436775181096699,
+          3.4168837988994407
+        ],
+        "R1": [
+          0.07648416924205735,
+          0.07694166781144704,
+          0.0772071498261978
+        ],
+        "Phi1_T": [
+          0.06226031081248686,
+          0.32668792524963014,
+          1.8883867831530827
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "b0.2_fK0.01_alpha0",
+      "points": 43245,
+      "ranges": {
+        "u_s": [
+          0.11016874241237658,
+          0.12630263217417342,
+          0.22150875082811794
+        ],
+        "u_s_mean": [
+          0.11016874241237658,
+          0.12633725130800974,
+          0.2213821610198674
+        ],
+        "u_s_lower": [
+          -0.3198752429845124,
+          -0.010387538357608306,
+          0.1831950463507582
+        ],
+        "Pe": [
+          6.275444844065365e-05,
+          0.047866752343705375,
+          0.4063228905095147
+        ],
+        "T": [
+          0.7883999999999999,
+          3.9419999999999993,
+          15.767999999999997
+        ],
+        "R1": [
+          0.030624675357686152,
+          0.030773578546723034,
+          0.030810991811322817
+        ],
+        "Phi1_T": [
+          0.062266547025583784,
+          0.31801162999992744,
+          1.4277977542861031
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "thin_K1e-06",
+      "points": 69192,
+      "ranges": {
+        "u_s": [
+          0.11109331710774573,
+          0.11336471148567423,
+          0.19214409670096233
+        ],
+        "u_s_mean": [
+          0.1110933171077457,
+          0.11312107700989814,
+          0.19050734999990146
+        ],
+        "u_s_lower": [
+          -0.2941984836754335,
+          -0.09381991448875103,
+          0.14959612450307733
+        ],
+        "Pe": [
+          2.480696957509794e-05,
+          0.005588999070512655,
+          0.04162652839600279
+        ],
+        "T": [
+          0.7884051876698412,
+          7.128751484631616,
+          15.933583890117998
+        ],
+        "R1": [
+          0.030641448085409927,
+          0.030769710125946294,
+          0.030773774377294238
+        ],
+        "Phi1_T": [
+          0.06225119999347161,
+          0.586026097134017,
+          1.3702010344976818
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "thin_K1e-05",
+      "points": 69192,
+      "ranges": {
+        "u_s": [
+          0.11111873698899943,
+          0.11983897539883526,
+          0.21672506900478977
+        ],
+        "u_s_mean": [
+          0.11111873698899938,
+          0.11967939092979643,
+          0.2120059550652613
+        ],
+        "u_s_lower": [
+          -0.3215272811756258,
+          -0.09321286877521802,
+          0.17449225972580462
+        ],
+        "Pe": [
+          2.7721949814933084e-06,
+          0.013442488974064207,
+          0.31940417758497486
+        ],
+        "T": [
+          0.7884010709471517,
+          7.3692297003123794,
+          17.13613431589192
+        ],
+        "R1": [
+          0.030632937615609805,
+          0.030770292776054232,
+          0.03079496548560774
+        ],
+        "Phi1_T": [
+          0.06224848177143871,
+          0.5937809243677199,
+          1.4090482316764332
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    },
+    {
+      "variant": "thin_b01",
+      "points": 69192,
+      "ranges": {
+        "u_s": [
+          0.11111379382370629,
+          0.12167221000801115,
+          0.28201630531223487
+        ],
+        "u_s_mean": [
+          0.11111379382370629,
+          0.12143367075405068,
+          0.27717937057019215
+        ],
+        "u_s_lower": [
+          -0.7128924388604252,
+          -0.28218508593793906,
+          0.2175213247516279
+        ],
+        "Pe": [
+          9.332938649964605e-08,
+          0.00612344285072567,
+          0.27748389487730396
+        ],
+        "T": [
+          3.1536001471617827,
+          30.414035145845112,
+          73.23015682175037
+        ],
+        "R1": [
+          0.015314689998645018,
+          0.015385031996874509,
+          0.01540456398094094
+        ],
+        "Phi1_T": [
+          0.062247961899093505,
+          0.6205662707435355,
+          1.5429949808176178
+        ]
+      },
+      "class_C0.8_0.05": 0,
+      "max_abs_eps_M1": null,
+      "max_abs_eps_M2": null
+    }
+  ],
+  "classes": [
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 43576,
+      "defined": 43576,
+      "violations": 0,
+      "max_abs_eps": 0.0144450240043647,
+      "p95_abs_eps": 0.009725462816266045
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 43576,
+      "defined": 43576,
+      "violations": 0,
+      "max_abs_eps": 0.039726390304911104,
+      "p95_abs_eps": 0.0367930358673038
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 30200,
+      "defined": 30200,
+      "violations": 0,
+      "max_abs_eps": 0.0144450240043647,
+      "p95_abs_eps": 0.010449698900876207
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 30200,
+      "defined": 30200,
+      "violations": 0,
+      "max_abs_eps": 0.036642358233591604,
+      "p95_abs_eps": 0.03579845569089297
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 13376,
+      "defined": 13376,
+      "violations": 0,
+      "max_abs_eps": 0.005777555964432734,
+      "p95_abs_eps": 0.0029659351402162547
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 13376,
+      "defined": 13376,
+      "violations": 0,
+      "max_abs_eps": 0.039726390304911104,
+      "p95_abs_eps": 0.038465463415718916
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 35116,
+      "defined": 35116,
+      "violations": 0,
+      "max_abs_eps": 0.009115880458735345,
+      "p95_abs_eps": 0.00557352086334387
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 35116,
+      "defined": 35116,
+      "violations": 0,
+      "max_abs_eps": 0.0383604048562125,
+      "p95_abs_eps": 0.03661213867239682
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 23180,
+      "defined": 23180,
+      "violations": 0,
+      "max_abs_eps": 0.009115880458735345,
+      "p95_abs_eps": 0.006333990631304047
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 23180,
+      "defined": 23180,
+      "violations": 0,
+      "max_abs_eps": 0.036642358233591604,
+      "p95_abs_eps": 0.03590464546139002
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 11936,
+      "defined": 11936,
+      "violations": 0,
+      "max_abs_eps": 0.005777555964432734,
+      "p95_abs_eps": 0.002965941547461701
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 11936,
+      "defined": 11936,
+      "violations": 0,
+      "max_abs_eps": 0.0383604048562125,
+      "p95_abs_eps": 0.03748836877431006
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "last step",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 43576,
+      "defined": 43576,
+      "violations": 0,
+      "max_abs_eps": 0.0144450240043647,
+      "p95_abs_eps": 0.009725462816266045
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 43576,
+      "defined": 43576,
+      "violations": 0,
+      "max_abs_eps": 0.039726390304911104,
+      "p95_abs_eps": 0.0367930358673038
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 30200,
+      "defined": 30200,
+      "violations": 0,
+      "max_abs_eps": 0.0144450240043647,
+      "p95_abs_eps": 0.010449698900876207
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 30200,
+      "defined": 30200,
+      "violations": 0,
+      "max_abs_eps": 0.036642358233591604,
+      "p95_abs_eps": 0.03579845569089297
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 13376,
+      "defined": 13376,
+      "violations": 0,
+      "max_abs_eps": 0.005777555964432734,
+      "p95_abs_eps": 0.0029659351402162547
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 13376,
+      "defined": 13376,
+      "violations": 0,
+      "max_abs_eps": 0.039726390304911104,
+      "p95_abs_eps": 0.038465463415718916
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 35092,
+      "defined": 35092,
+      "violations": 0,
+      "max_abs_eps": 0.009115880458735345,
+      "p95_abs_eps": 0.005531263392012729
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 35092,
+      "defined": 35092,
+      "violations": 0,
+      "max_abs_eps": 0.0383604048562125,
+      "p95_abs_eps": 0.03661213867240355
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 23156,
+      "defined": 23156,
+      "violations": 0,
+      "max_abs_eps": 0.009115880458735345,
+      "p95_abs_eps": 0.006313339741189012
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 23156,
+      "defined": 23156,
+      "violations": 0,
+      "max_abs_eps": 0.036642358233591604,
+      "p95_abs_eps": 0.03590464546139262
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 11936,
+      "defined": 11936,
+      "violations": 0,
+      "max_abs_eps": 0.005777555964432734,
+      "p95_abs_eps": 0.002965941547461701
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 11936,
+      "defined": 11936,
+      "violations": 0,
+      "max_abs_eps": 0.0383604048562125,
+      "p95_abs_eps": 0.03748836877431006
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "Caud",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.5",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.7",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.8",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "C0.9",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.5",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.7",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.8",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.05,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "all",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "down",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M1",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    },
+    {
+      "inflow": "time mean",
+      "criterion": "D0.9",
+      "level": 0.01,
+      "direction": "up",
+      "model": "M2",
+      "points": 0,
+      "defined": 0,
+      "violations": 0,
+      "max_abs_eps": null,
+      "p95_abs_eps": null
+    }
+  ],
+  "class_for_the_rule": "C0.8",
+  "points_in_class_for_the_rule": 0,
+  "fewer_than_required": true,
+  "ranges_in_class": {},
+  "max_relative_difference_of_lateral_inflow": {
+    "b0.2_fK0.001": 9.229953052832034e-17,
+    "b0.2_fK0.01": 4.269128794560938e-16,
+    "b0.2_fK0.1": 1.9649786383407775e-15,
+    "b0.5_fK0.001": 9.86618391382147e-17,
+    "b0.5_fK0.01": 1.706482635680165e-16,
+    "b0.5_fK0.1": 1.1499889249966098e-15,
+    "b0.2_fK0.01_alpha0": 4.269128794560938e-16,
+    "thin_K1e-06": 3.717237654716393e-17,
+    "thin_K1e-05": 1.0820268819780086e-16,
+    "thin_b01": 1.7577950132111308e-16
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t14c_indicator_2d",
+      "description": "Series 14c: the 2D points of series 14b classified with the narrowed criterion; runs with salty infiltration if too few points remain",
+      "source_config": "t14b_indicator_2d.json",
+      "source_points": "t14b_indicator_2d_points.npz",
+      "criterion_config": "t14c_criterion.json",
+      "levels": [
+        0.05,
+        0.01
+      ],
+      "models": [
+        "M1",
+        "M2"
+      ],
+      "local_quantities": {
+        "gamma": "c_b/c1(0)",
+        "u_s": "(c_in - c_b)/(c1(0) - c_b)",
+        "c_in": "flow-weighted concentration of the water entering the upper cell, M0: infiltration with c_R; positive face flows with c1 of the neighbour cell, outer boundary with its inflow concentration; upward leakage with c2 of the cell",
+        "c_in_time": "flows and concentrations of the output time (last step before the output), main",
+        "c_in_mean": "time mean over 0..t: integral of the inflow of salt over the integral of the inflow of water, trapezoidal rule over the output times, values of the first output time used for 0..t_1 (sensitivity)",
+        "face_flows": "from the stored h and H of the output time; compared with the stored lateral inflow of series 14b",
+        "Phi1": "(t/t_1)/T with t_1 = n1 b1/Q_in of series 14b",
+        "R1": "n' b'/(n1 b1) of the output time"
+      },
+      "used_shares": "the selected f; if none is selected, f = 0.8 and 0.9; the other f are listed in the JSON only",
+      "shares_if_none_selected": [
+        0.8,
+        0.9
+      ],
+      "salty_runs_if_fewer_points_than": 1000,
+      "salty_rule": "points with eps defined in the class Cf, e = 0.05, over the ten variants, for the smallest used f",
+      "salty": {
+        "variants": [
+          "thin_K1e-05",
+          "thin_b01",
+          "b0.2_fK0.01"
+        ],
+        "recharge_concentration_g_per_l": 5.0,
+        "models": [
+          "M0",
+          "M1",
+          "M2"
+        ],
+        "everything_else": "as in series 14b",
+        "balance_limit": 1e-10
+      }
+    },
+    "git_commit": "4b95a6d0d52c2650c2cac35a0079bb17a753b131",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-19T21:09:08.840507+00:00",
+    "wall_time_s": 21.659797000000253
+  }
+}

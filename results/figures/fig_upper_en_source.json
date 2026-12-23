@@ -1,0 +1,74 @@
+{
+  "figure": "results/figures/fig_upper_en.png",
+  "script": "experiments/f_t14b_upper.py",
+  "sources": [
+    {
+      "file": "results/json/t14b_two_reservoir.json",
+      "sha256": "6eebdb9364de682cc8c6bad6e047c91e7d69383184ff2862e7cc8e768d7d31b9"
+    },
+    {
+      "file": "results/json/t14b_two_reservoir.npz",
+      "sha256": "f94485cfe1326bfa40a46b0b7915879c4bf845c1ee739425d53411e5bacbeb92"
+    },
+    {
+      "file": "results/json/t14b_indicator_2d.json",
+      "sha256": "2f6d60b29d1a487b169660bf370bf5727924a84805c972e1b6bb24dd6a26213b"
+    },
+    {
+      "file": "results/json/t14b_indicator_2d_points.npz",
+      "sha256": "e961a7b9d6e12eceb5378f749b0da7d780ec04ba736f827bf5d9747c901a3df4"
+    },
+    {
+      "file": "results/json/t14b_thin_b01.json",
+      "sha256": "a89b4eac582feea88d5580fd1df3ebea85795022c0c21235c7b62f013133b9f8"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "kappa_s": {
+      "max_T_ge_5": {
+        "value": 0.9999000099991662,
+        "R1": 0.001,
+        "Phi1": 0.0,
+        "R": 10.0,
+        "Phi": 0.0,
+        "T": 1000.0
+      },
+      "min_T_ge_5": -2.8612770034714274,
+      "at_Phi1_0": {
+        "max": 0.9999000099991662,
+        "min": -2.8612770034714274
+      },
+      "tight_factor": {
+        "a": 0.9999000099991662,
+        "b": 0.7778752855028901,
+        "max_ratio_kappa_to_factor": 1.0
+      }
+    },
+    "points_2D": {
+      "compared": 380625,
+      "above_E": 0,
+      "below_y_axis_not_drawn": 304,
+      "y_axis_min_percent": 0.01,
+      "outside_down": 136335,
+      "outside_up_or_zero": 49592,
+      "thin_down": 148142,
+      "thin_up_or_zero": 42136,
+      "K22b_5_down": 2148,
+      "K22b_5_up_or_zero": 2272
+    },
+    "coverage_E2_M2": [
+      {
+        "model": "M2",
+        "bound": "E2",
+        "direction": "all",
+        "compared": 380625,
+        "share_within": 1.0,
+        "above": 0,
+        "max_excess_pp": 0.0,
+        "median_bound_over_abs_eps": 1.7663248283088147
+      }
+    ]
+  }
+}

@@ -1,0 +1,2834 @@
+{
+  "description": "Series 21: arrival times at several threshold concentrations from stored series only; no model run",
+  "year_days": 365.25,
+  "thresholds_g_per_l": [
+    0.6,
+    0.7,
+    0.75,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "grids": {
+    "L1": 50.0,
+    "L2": 25.0,
+    "L3": 12.5,
+    "45m": 45.0
+  },
+  "series_points": {
+    "c": {
+      "L1": 751,
+      "L2": 1479,
+      "L3": 2933,
+      "45m": 249
+    },
+    "d": {
+      "L1": 751,
+      "L2": 1479,
+      "L3": 2933,
+      "45m": 249
+    }
+  },
+  "arrival": {
+    "c": {
+      "0.6": {
+        "L1": {
+          "well_day": 1316.9681926915064,
+          "observation_day": 561.5820597439559,
+          "lead_day": 755.3861329475504,
+          "lead_year": 2.068134518679125,
+          "well_slope_g_per_l_per_day": 0.0002640488137727437
+        },
+        "L2": {
+          "well_day": 1260.3171039484332,
+          "observation_day": 455.58311936197475,
+          "lead_day": 804.7339845864585,
+          "lead_year": 2.203241573131988,
+          "well_slope_g_per_l_per_day": 0.0002979025601919538
+        },
+        "L3": {
+          "well_day": 1224.9067477808248,
+          "observation_day": 452.2103101228406,
+          "lead_day": 772.6964376579842,
+          "lead_year": 2.1155275500560826,
+          "well_slope_g_per_l_per_day": 0.0003130275464185761
+        },
+        "45m": {
+          "well_day": 1236.1529219879424,
+          "observation_day": 455.2137883308763,
+          "lead_day": 780.9391336570661,
+          "lead_year": 2.1380948217852596,
+          "well_slope_g_per_l_per_day": 0.00025844228872990983
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": true,
+          "lead_day": true
+        }
+      },
+      "0.7": {
+        "L1": {
+          "well_day": 1689.8323112917053,
+          "observation_day": 644.9638352636837,
+          "lead_day": 1044.8684760280216,
+          "lead_year": 2.8606939795428383,
+          "well_slope_g_per_l_per_day": 0.0002613091487058239
+        },
+        "L2": {
+          "well_day": 1589.1004296785848,
+          "observation_day": 519.9588387011281,
+          "lead_day": 1069.1415909774566,
+          "lead_year": 2.9271501464132967,
+          "well_slope_g_per_l_per_day": 0.0002948012601649896
+        },
+        "L3": {
+          "well_day": 1538.2545322575036,
+          "observation_day": 512.5329170252414,
+          "lead_day": 1025.7216152322621,
+          "lead_year": 2.808272731642059,
+          "well_slope_g_per_l_per_day": 0.0003067450344460543
+        },
+        "45m": {
+          "well_day": 1610.0837348703108,
+          "observation_day": 512.3224054627646,
+          "lead_day": 1097.7613294075463,
+          "lead_year": 3.0055067198016325,
+          "well_slope_g_per_l_per_day": 0.0002646902332423669
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": false,
+          "lead_day": false
+        }
+      },
+      "0.75": {
+        "L1": {
+          "well_day": 1887.3680309526837,
+          "observation_day": 678.8996193401798,
+          "lead_day": 1208.468411612504,
+          "lead_year": 3.3086061919575744,
+          "well_slope_g_per_l_per_day": 0.0002438495404621488
+        },
+        "L2": {
+          "well_day": 1765.845051568692,
+          "observation_day": 547.4491733229162,
+          "lead_day": 1218.3958782457757,
+          "lead_year": 3.335786114293705,
+          "well_slope_g_per_l_per_day": 0.00027025792045192175
+        },
+        "L3": {
+          "well_day": 1709.0833994927984,
+          "observation_day": 538.228572131295,
+          "lead_day": 1170.8548273615033,
+          "lead_year": 3.2056258107091127,
+          "well_slope_g_per_l_per_day": 0.0002780048842450533
+        },
+        "45m": {
+          "well_day": 1805.8336724886676,
+          "observation_day": 536.7855080974938,
+          "lead_day": 1269.048164391174,
+          "lead_year": 3.474464515786924,
+          "well_slope_g_per_l_per_day": 0.0002441530208463627
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": false,
+          "lead_day": false
+        }
+      },
+      "0.8": {
+        "L1": {
+          "well_day": 2102.1831873144197,
+          "observation_day": 710.3176497376576,
+          "lead_day": 1391.865537576762,
+          "lead_year": 3.8107201576365837,
+          "well_slope_g_per_l_per_day": 0.00022094446336606843
+        },
+        "L2": {
+          "well_day": 1961.1911087735784,
+          "observation_day": 573.6590462123002,
+          "lead_day": 1387.5320625612783,
+          "lead_year": 3.798855749654424,
+          "well_slope_g_per_l_per_day": 0.00024160707891869305
+        },
+        "L3": {
+          "well_day": 1900.2619698268093,
+          "observation_day": 562.6799040290481,
+          "lead_day": 1337.582065797761,
+          "lead_year": 3.6621001116981824,
+          "well_slope_g_per_l_per_day": 0.000245431508639804
+        },
+        "45m": {
+          "well_day": 2022.4294682321065,
+          "observation_day": 560.3934901752477,
+          "lead_day": 1462.0359780568588,
+          "lead_year": 4.002836353338422,
+          "well_slope_g_per_l_per_day": 0.0002156113958562152
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": false,
+          "lead_day": false
+        }
+      },
+      "0.9": {
+        "L1": {
+          "well_day": 2638.4885878435102,
+          "observation_day": 768.6221352231629,
+          "lead_day": 1869.8664526203474,
+          "lead_year": 5.119415339138528,
+          "well_slope_g_per_l_per_day": 0.00015129260055877226
+        },
+        "L2": {
+          "well_day": 2451.1134845582546,
+          "observation_day": 624.3454721481925,
+          "lead_day": 1826.768012410062,
+          "lead_year": 5.001418240684632,
+          "well_slope_g_per_l_per_day": 0.00016770722234442647
+        },
+        "L3": {
+          "well_day": 2376.719650675532,
+          "observation_day": 609.8993205419348,
+          "lead_day": 1766.8203301335975,
+          "lead_year": 4.837290431577269,
+          "well_slope_g_per_l_per_day": 0.00017610395095557507
+        },
+        "45m": {
+          "well_day": 2595.485847348093,
+          "observation_day": 607.2467020794247,
+          "lead_day": 1988.2391452686684,
+          "lead_year": 5.44350210888068,
+          "well_slope_g_per_l_per_day": 0.00013468892714885532
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": false,
+          "lead_day": false
+        }
+      },
+      "1": {
+        "L1": {
+          "well_day": 3655.108418752686,
+          "observation_day": 823.7223272049521,
+          "lead_day": 2831.3860915477335,
+          "lead_year": 7.751912639418846,
+          "well_slope_g_per_l_per_day": 5.713756036432871e-05
+        },
+        "L2": {
+          "well_day": 3341.4119615998034,
+          "observation_day": 674.439654013031,
+          "lead_day": 2666.9723075867723,
+          "lead_year": 7.301772231585961,
+          "well_slope_g_per_l_per_day": 6.801449081985655e-05
+        },
+        "L3": {
+          "well_day": 3174.534977946801,
+          "observation_day": 656.6356802709535,
+          "lead_day": 2517.8992976758477,
+          "lead_year": 6.893632574061185,
+          "well_slope_g_per_l_per_day": 8.025054131581833e-05
+        },
+        "45m": {
+          "well_day": 3958.919329378425,
+          "observation_day": 655.3591242174523,
+          "lead_day": 3303.560205160973,
+          "lead_year": 9.044654908038256,
+          "well_slope_g_per_l_per_day": 3.542788987765573e-05
+        },
+        "inside_series": {
+          "well_day": false,
+          "well_day_distance": 303.8109106257393,
+          "observation_day": false,
+          "lead_day": false
+        }
+      }
+    },
+    "d": {
+      "0.6": {
+        "L1": {
+          "well_day": 1131.9973655548279,
+          "observation_day": 522.248174869349,
+          "lead_day": 609.7491906854789,
+          "lead_year": 1.6694023016714001,
+          "well_slope_g_per_l_per_day": 0.00030857656834105686
+        },
+        "L2": {
+          "well_day": 1093.3538362126792,
+          "observation_day": 406.8493176026911,
+          "lead_day": 686.504518609988,
+          "lead_year": 1.8795469366461002,
+          "well_slope_g_per_l_per_day": 0.00035209888268554755
+        },
+        "L3": {
+          "well_day": 1069.5446589021337,
+          "observation_day": 403.65689897544513,
+          "lead_day": 665.8877599266887,
+          "lead_year": 1.8231013276569163,
+          "well_slope_g_per_l_per_day": 0.0003755763138616697
+        },
+        "45m": {
+          "well_day": 1066.2372570859065,
+          "observation_day": 407.9349053056458,
+          "lead_day": 658.3023517802608,
+          "lead_year": 1.8023336119925004,
+          "well_slope_g_per_l_per_day": 0.0002996652908092368
+        },
+        "inside_series": {
+          "well_day": false,
+          "well_day_distance": -3.307401816227184,
+          "observation_day": true,
+          "lead_day": true
+        }
+      },
+      "0.7": {
+        "L1": {
+          "well_day": 1445.345700267416,
+          "observation_day": 598.5743611100263,
+          "lead_day": 846.7713391573898,
+          "lead_year": 2.318333577432963,
+          "well_slope_g_per_l_per_day": 0.0003148715479359132
+        },
+        "L2": {
+          "well_day": 1364.7920878887833,
+          "observation_day": 465.6166357809121,
+          "lead_day": 899.1754521078713,
+          "lead_year": 2.4618082193233985,
+          "well_slope_g_per_l_per_day": 0.0003637395565190271
+        },
+        "L3": {
+          "well_day": 1323.5472356976084,
+          "observation_day": 458.68843042470223,
+          "lead_day": 864.8588052729061,
+          "lead_year": 2.3678543607745546,
+          "well_slope_g_per_l_per_day": 0.0003886922325671893
+        },
+        "45m": {
+          "well_day": 1382.4373377857894,
+          "observation_day": 459.12843176260435,
+          "lead_day": 923.308906023185,
+          "lead_year": 2.5278820151216563,
+          "well_slope_g_per_l_per_day": 0.00031645224886136527
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": true,
+          "lead_day": false
+        }
+      },
+      "0.75": {
+        "L1": {
+          "well_day": 1607.8434176194212,
+          "observation_day": 629.6792898440054,
+          "lead_day": 978.1641277754157,
+          "lead_year": 2.6780674271743075,
+          "well_slope_g_per_l_per_day": 0.0002991328360596013
+        },
+        "L2": {
+          "well_day": 1506.6554796894152,
+          "observation_day": 491.0000583303885,
+          "lead_day": 1015.6554213590266,
+          "lead_year": 2.780712994822797,
+          "well_slope_g_per_l_per_day": 0.0003393405724147813
+        },
+        "L3": {
+          "well_day": 1456.9279367114925,
+          "observation_day": 482.4013684521144,
+          "lead_day": 974.5265682593781,
+          "lead_year": 2.668108331990084,
+          "well_slope_g_per_l_per_day": 0.0003593952678708767
+        },
+        "45m": {
+          "well_day": 1543.9068842554116,
+          "observation_day": 481.1788700108535,
+          "lead_day": 1062.7280142445582,
+          "lead_year": 2.9095907303067987,
+          "well_slope_g_per_l_per_day": 0.00030021045675296214
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": false,
+          "lead_day": false
+        }
+      },
+      "0.8": {
+        "L1": {
+          "well_day": 1780.6819332905313,
+          "observation_day": 658.5310267863791,
+          "lead_day": 1122.1509065041523,
+          "lead_year": 3.0722817426533946,
+          "well_slope_g_per_l_per_day": 0.00027876856651192216
+        },
+        "L2": {
+          "well_day": 1661.0549390603458,
+          "observation_day": 515.3984968533466,
+          "lead_day": 1145.6564422069991,
+          "lead_year": 3.1366363920793954,
+          "well_slope_g_per_l_per_day": 0.0003077768792670632
+        },
+        "L3": {
+          "well_day": 1603.939741299679,
+          "observation_day": 505.14200731809757,
+          "lead_day": 1098.7977339815816,
+          "lead_year": 3.0083442408804424,
+          "well_slope_g_per_l_per_day": 0.0003209170684825402
+        },
+        "45m": {
+          "well_day": 1717.7192812663409,
+          "observation_day": 502.2022205548369,
+          "lead_day": 1215.517060711504,
+          "lead_year": 3.3279043414414895,
+          "well_slope_g_per_l_per_day": 0.0002729017344873186
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": false,
+          "lead_day": false
+        }
+      },
+      "0.9": {
+        "L1": {
+          "well_day": 2179.8641827798147,
+          "observation_day": 712.4634814828655,
+          "lead_day": 1467.4007012969491,
+          "lead_year": 4.017524165084049,
+          "well_slope_g_per_l_per_day": 0.0002203717581812703
+        },
+        "L2": {
+          "well_day": 2029.3424147322758,
+          "observation_day": 563.1966516558375,
+          "lead_day": 1466.1457630764382,
+          "lead_year": 4.014088331489222,
+          "well_slope_g_per_l_per_day": 0.00023660272356245126
+        },
+        "L3": {
+          "well_day": 1963.542876648624,
+          "observation_day": 549.6042956658597,
+          "lead_day": 1413.9385809827645,
+          "lead_year": 3.871152856900108,
+          "well_slope_g_per_l_per_day": 0.00023964611634732513
+        },
+        "45m": {
+          "well_day": 2136.4700583918607,
+          "observation_day": 544.4134136435704,
+          "lead_day": 1592.0566447482902,
+          "lead_year": 4.358813537982998,
+          "well_slope_g_per_l_per_day": 0.00020232517952208188
+        },
+        "inside_series": {
+          "well_day": true,
+          "observation_day": false,
+          "lead_day": false
+        }
+      },
+      "1": {
+        "L1": {
+          "well_day": 2741.8088352009167,
+          "observation_day": 764.1708241024571,
+          "lead_day": 1977.6380110984596,
+          "lead_year": 5.414477785348281,
+          "well_slope_g_per_l_per_day": 0.00013913931049009954
+        },
+        "L2": {
+          "well_day": 2546.8778277719553,
+          "observation_day": 611.2116736468353,
+          "lead_day": 1935.66615412512,
+          "lead_year": 5.299565103696428,
+          "well_slope_g_per_l_per_day": 0.00015353360959233787
+        },
+        "L3": {
+          "well_day": 2467.903944922726,
+          "observation_day": 594.3428944260193,
+          "lead_day": 1873.561050496707,
+          "lead_year": 5.129530596842455,
+          "well_slope_g_per_l_per_day": 0.0001617607263208587
+        },
+        "45m": {
+          "well_day": 2771.954195766259,
+          "observation_day": 588.7956757097215,
+          "lead_day": 2183.158520056538,
+          "lead_year": 5.977162272570945,
+          "well_slope_g_per_l_per_day": 0.00011662284057267769
+        },
+        "inside_series": {
+          "well_day": false,
+          "well_day_distance": 30.145360565342344,
+          "observation_day": false,
+          "lead_day": false
+        }
+      }
+    }
+  },
+  "grid_convergence": {
+    "c": {
+      "0.6": {
+        "well_day": {
+          "phi": [
+            1224.9067477808248,
+            1260.3171039484332,
+            1316.9681926915064
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 35.41035616760837,
+          "e32": 56.65108874307316,
+          "oscillatory": false,
+          "p": 0.677932327751254,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1165.874258225109,
+          "relative_error_21": 0.02890861384490015,
+          "relative_error_32": 0.04494986901756042,
+          "GCI_fine_percent": 6.0241820104536155,
+          "GCI_32_percent": 9.3669725487583,
+          "asymptotic_ratio": 0.9719036137360417,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            772.6964376579842,
+            804.7339845864585,
+            755.3861329475504
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 32.037546928474285,
+          "e32": -49.34785163890808,
+          "oscillatory": true,
+          "p_iteration_converged": true,
+          "relative_error_21": 0.04146200935723085,
+          "relative_error_32": 0.06132194313163902,
+          "monotone": false,
+          "note": "not monotone: no order, Richardson value or index"
+        }
+      },
+      "0.7": {
+        "well_day": {
+          "phi": [
+            1538.2545322575036,
+            1589.1004296785848,
+            1689.8323112917053
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 50.84589742108119,
+          "e32": 100.73188161312055,
+          "oscillatory": false,
+          "p": 0.9863170903689484,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1486.4302508199996,
+          "relative_error_21": 0.03305428091049473,
+          "relative_error_32": 0.06338924823869994,
+          "GCI_fine_percent": 4.211289512783666,
+          "GCI_32_percent": 8.07612415026463,
+          "asymptotic_ratio": 0.968003345495687,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            1025.7216152322621,
+            1069.1415909774566,
+            1044.8684760280216
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 43.419975745194506,
+          "e32": -24.273114949435012,
+          "oscillatory": true,
+          "p_iteration_converged": true,
+          "relative_error_21": 0.0423311501877267,
+          "relative_error_32": 0.02270336796760797,
+          "monotone": false,
+          "note": "not monotone: no order, Richardson value or index"
+        }
+      },
+      "0.75": {
+        "well_day": {
+          "phi": [
+            1709.0833994927984,
+            1765.845051568692,
+            1887.3680309526837
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 56.76165207589361,
+          "e32": 121.5229793839917,
+          "oscillatory": false,
+          "p": 1.0982406605278945,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1659.333258779084,
+          "relative_error_21": 0.03321175086759292,
+          "relative_error_32": 0.06881859723537834,
+          "GCI_fine_percent": 3.638656598653896,
+          "GCI_32_percent": 7.539718214162397,
+          "asymptotic_ratio": 0.9678558138351555,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            1170.8548273615033,
+            1218.3958782457757,
+            1208.468411612504
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 47.54105088427241,
+          "e32": -9.927466633271706,
+          "oscillatory": true,
+          "p_iteration_converged": true,
+          "relative_error_21": 0.040603710872854464,
+          "relative_error_32": 0.008147981136939738,
+          "monotone": false,
+          "note": "not monotone: no order, Richardson value or index"
+        }
+      },
+      "0.8": {
+        "well_day": {
+          "phi": [
+            1900.2619698268093,
+            1961.1911087735784,
+            2102.1831873144197
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 60.92913894676917,
+          "e32": 140.99207854084125,
+          "oscillatory": false,
+          "p": 1.2104098515467747,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1853.8939499712208,
+          "relative_error_21": 0.03206354698153659,
+          "relative_error_32": 0.07189104514603371,
+          "GCI_fine_percent": 3.050107076803096,
+          "GCI_32_percent": 6.838775063936482,
+          "asymptotic_ratio": 0.9689325845532356,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            1337.582065797761,
+            1387.5320625612783,
+            1391.865537576762
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 49.94999676351722,
+          "e32": 4.3334750154838275,
+          "oscillatory": false,
+          "p": 3.5268882925923966,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1332.8369196379153,
+          "relative_error_21": 0.037343500664930064,
+          "relative_error_32": 0.0031231530660881185,
+          "GCI_fine_percent": 0.44344439503751376,
+          "GCI_32_percent": 0.037086633479480616,
+          "asymptotic_ratio": 0.007255695942504435,
+          "monotone": true
+        }
+      },
+      "0.9": {
+        "well_day": {
+          "phi": [
+            2376.719650675532,
+            2451.1134845582546,
+            2638.4885878435102
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 74.39383388272245,
+          "e32": 187.3751032852556,
+          "oscillatory": false,
+          "p": 1.3326743194922595,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 2327.7341635320677,
+          "relative_error_21": 0.0313010555795159,
+          "relative_error_32": 0.07644489105286154,
+          "GCI_fine_percent": 2.5763181161028794,
+          "GCI_32_percent": 6.292003705839369,
+          "asymptotic_ratio": 0.9696489638886998,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            1766.8203301335975,
+            1826.768012410062,
+            1869.8664526203474
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 59.94768227646455,
+          "e32": 43.09844021028539,
+          "oscillatory": false,
+          "p": 0.47606831939835165,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1613.4809935516,
+          "relative_error_21": 0.03392969916297693,
+          "relative_error_32": 0.023592727657534056,
+          "GCI_fine_percent": 10.848537763486297,
+          "GCI_32_percent": 7.543438440376361,
+          "asymptotic_ratio": 0.49990479371508995,
+          "monotone": true
+        }
+      },
+      "1": {
+        "well_day": {
+          "phi": [
+            3174.534977946801,
+            3341.4119615998034,
+            3655.108418752686
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 166.8769836530023,
+          "e32": 313.69645715288243,
+          "oscillatory": false,
+          "p": 0.9105842495631639,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 2984.860359115348,
+          "relative_error_21": 0.052567379100334745,
+          "relative_error_32": 0.09388140724877594,
+          "GCI_fine_percent": 7.468598556525011,
+          "GCI_32_percent": 13.338358401404108,
+          "asymptotic_ratio": 0.9500579438959377,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            2517.8992976758477,
+            2666.9723075867723,
+            2831.3860915477335
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 149.0730099109246,
+          "e32": 164.41378396096115,
+          "oscillatory": false,
+          "p": 0.14131217808010196,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1069.2916712666936,
+          "relative_error_21": 0.0592053105731936,
+          "relative_error_32": 0.06164810316674494,
+          "GCI_fine_percent": 71.91548663931357,
+          "GCI_32_percent": 74.8826971213357,
+          "asymptotic_ratio": 0.944104027819541,
+          "monotone": true
+        }
+      }
+    },
+    "d": {
+      "0.6": {
+        "well_day": {
+          "phi": [
+            1069.5446589021337,
+            1093.3538362126792,
+            1131.9973655548279
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 23.809177310545465,
+          "e32": 38.64352934214867,
+          "oscillatory": false,
+          "p": 0.6987090912332037,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1031.3308614273726,
+          "relative_error_21": 0.022261040819917807,
+          "relative_error_32": 0.03534402867785953,
+          "GCI_fine_percent": 4.466129249103378,
+          "GCI_32_percent": 7.090908351333766,
+          "asymptotic_ratio": 0.9782237217980418,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            665.8877599266887,
+            686.504518609988,
+            609.7491906854789
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 20.616758683299395,
+          "e32": -76.75532792450917,
+          "oscillatory": true,
+          "p_iteration_converged": true,
+          "relative_error_21": 0.030961311986826744,
+          "relative_error_32": 0.11180600541409524,
+          "monotone": false,
+          "note": "not monotone: no order, Richardson value or index"
+        }
+      },
+      "0.7": {
+        "well_day": {
+          "phi": [
+            1323.5472356976084,
+            1364.7920878887833,
+            1445.345700267416
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 41.244852191174914,
+          "e32": 80.5536123786328,
+          "oscillatory": false,
+          "p": 0.9657352207114589,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1280.2709322945148,
+          "relative_error_21": 0.031162357548528138,
+          "relative_error_32": 0.05902262556580494,
+          "GCI_fine_percent": 4.08715139096297,
+          "GCI_32_percent": 7.741211678349422,
+          "asymptotic_ratio": 0.9697793879689199,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            864.8588052729061,
+            899.1754521078713,
+            846.7713391573898
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 34.31664683496513,
+          "e32": -52.404112950481476,
+          "oscillatory": true,
+          "p_iteration_converged": true,
+          "relative_error_21": 0.03967890090930682,
+          "relative_error_32": 0.05828018639480687,
+          "monotone": false,
+          "note": "not monotone: no order, Richardson value or index"
+        }
+      },
+      "0.75": {
+        "well_day": {
+          "phi": [
+            1456.9279367114925,
+            1506.6554796894152,
+            1607.8434176194212
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 49.72754297792267,
+          "e32": 101.187937930006,
+          "oscillatory": false,
+          "p": 1.0249202694517783,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1408.8748945044963,
+          "relative_error_21": 0.03413177942772192,
+          "relative_error_32": 0.06716063446094861,
+          "GCI_fine_percent": 4.122805338905355,
+          "GCI_32_percent": 8.112387545050726,
+          "asymptotic_ratio": 0.9669947485352303,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            974.5265682593781,
+            1015.6554213590266,
+            978.1641277754157
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 41.128853099648495,
+          "e32": -37.491293583610855,
+          "oscillatory": true,
+          "p_iteration_converged": true,
+          "relative_error_21": 0.04220393208274412,
+          "relative_error_32": 0.03691339877204078,
+          "monotone": false,
+          "note": "not monotone: no order, Richardson value or index"
+        }
+      },
+      "0.8": {
+        "well_day": {
+          "phi": [
+            1603.939741299679,
+            1661.0549390603458,
+            1780.6819332905313
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 57.11519776066666,
+          "e32": 119.62699423018557,
+          "oscillatory": false,
+          "p": 1.0665963872754045,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1551.7552577385534,
+          "relative_error_21": 0.03560931641632994,
+          "relative_error_32": 0.07201868608744406,
+          "GCI_fine_percent": 4.066898697737287,
+          "GCI_32_percent": 8.225170549116752,
+          "asymptotic_ratio": 0.9656151061487609,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            1098.7977339815816,
+            1145.6564422069991,
+            1122.1509065041523
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 46.85870822541756,
+          "e32": -23.505535702846828,
+          "oscillatory": true,
+          "p_iteration_converged": true,
+          "relative_error_21": 0.04264543580338601,
+          "relative_error_32": 0.020517089449229326,
+          "monotone": false,
+          "note": "not monotone: no order, Richardson value or index"
+        }
+      },
+      "0.9": {
+        "well_day": {
+          "phi": [
+            1963.542876648624,
+            2029.3424147322758,
+            2179.8641827798147
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 65.79953808365167,
+          "e32": 150.5217680475389,
+          "oscillatory": false,
+          "p": 1.1938227793838105,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1912.4396512747478,
+          "relative_error_21": 0.033510619434987,
+          "relative_error_32": 0.07417268123644709,
+          "GCI_fine_percent": 3.2532537219851525,
+          "GCI_32_percent": 7.200778600056437,
+          "asymptotic_ratio": 0.9675759311952622,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            1413.9385809827645,
+            1466.1457630764382,
+            1467.4007012969491
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 52.20718209367374,
+          "e32": 1.254938220510894,
+          "oscillatory": false,
+          "p": 5.378560042221362,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1412.6527340167777,
+          "relative_error_21": 0.03692323188280703,
+          "relative_error_32": 0.000855943694082392,
+          "GCI_fine_percent": 0.11367599194911726,
+          "GCI_32_percent": 0.0026352040034370522,
+          "asymptotic_ratio": 0.0005572339685702644,
+          "monotone": true
+        }
+      },
+      "1": {
+        "well_day": {
+          "phi": [
+            2467.903944922726,
+            2546.8778277719553,
+            2741.8088352009167
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 78.97388284922908,
+          "e32": 194.9310074289615,
+          "oscillatory": false,
+          "p": 1.3035160674097641,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 2414.11790810189,
+          "relative_error_21": 0.032000387621124324,
+          "relative_error_32": 0.076537243091668,
+          "GCI_fine_percent": 2.724277262263958,
+          "GCI_32_percent": 6.515817043833495,
+          "asymptotic_ratio": 0.9689918841068565,
+          "monotone": true
+        },
+        "lead_day": {
+          "phi": [
+            1873.561050496707,
+            1935.66615412512,
+            1977.6380110984596
+          ],
+          "h": [
+            12.5,
+            25.0,
+            50.0
+          ],
+          "r21": 2.0,
+          "r32": 2.0,
+          "e21": 62.10510362841319,
+          "e32": 41.97185697333953,
+          "oscillatory": false,
+          "p": 0.5652895358486437,
+          "p_iteration_converged": true,
+          "phi_extrapolated": 1744.0903013689556,
+          "relative_error_21": 0.03314816115116626,
+          "relative_error_32": 0.021683417299978525,
+          "GCI_fine_percent": 8.638012429153777,
+          "GCI_32_percent": 5.650437962141759,
+          "asymptotic_ratio": 0.4420782820720548,
+          "monotone": true
+        }
+      }
+    }
+  },
+  "observation_two_grids": {
+    "geometry": {
+      "c": {
+        "L1": {
+          "wx": 0.5,
+          "wy": 0.9,
+          "corner_centres_m": [
+            [
+              17525.0,
+              17325.0
+            ],
+            [
+              17575.0,
+              17375.0
+            ]
+          ],
+          "cell_centre_m": [
+            17525.0,
+            17375.0
+          ]
+        },
+        "L2": {
+          "wx": 1.4551915228366852e-13,
+          "wy": 0.8000000000001455,
+          "corner_centres_m": [
+            [
+              17549.999999999996,
+              17349.999999999996
+            ],
+            [
+              17574.999999999996,
+              17374.999999999996
+            ]
+          ],
+          "cell_centre_m": [
+            17549.999999999996,
+            17374.999999999996
+          ]
+        },
+        "L3": {
+          "wx": 0.0,
+          "wy": 0.6,
+          "corner_centres_m": [
+            [
+              17550.0,
+              17362.5
+            ],
+            [
+              17562.5,
+              17375.0
+            ]
+          ],
+          "cell_centre_m": [
+            17550.0,
+            17375.0
+          ]
+        }
+      },
+      "d": {
+        "L1": {
+          "wx": 0.5,
+          "wy": 0.9,
+          "corner_centres_m": [
+            [
+              17525.0,
+              17325.0
+            ],
+            [
+              17575.0,
+              17375.0
+            ]
+          ],
+          "cell_centre_m": [
+            17525.0,
+            17375.0
+          ]
+        },
+        "L2": {
+          "wx": 1.4551915228366852e-13,
+          "wy": 0.8000000000001455,
+          "corner_centres_m": [
+            [
+              17549.999999999996,
+              17349.999999999996
+            ],
+            [
+              17574.999999999996,
+              17374.999999999996
+            ]
+          ],
+          "cell_centre_m": [
+            17549.999999999996,
+            17374.999999999996
+          ]
+        },
+        "L3": {
+          "wx": 0.0,
+          "wy": 0.6,
+          "corner_centres_m": [
+            [
+              17550.0,
+              17362.5
+            ],
+            [
+              17562.5,
+              17375.0
+            ]
+          ],
+          "cell_centre_m": [
+            17550.0,
+            17375.0
+          ]
+        }
+      }
+    },
+    "values": {
+      "c": {
+        "0.6": {
+          "T_fine": 452.2103101228406,
+          "T_medium": 455.58311936197475,
+          "estimate_day": 448.83750088370647,
+          "index_percent": 0.9323121243680667,
+          "relative_change_percent": 0.7458496994944533,
+          "lead_from_extrapolated_day": 717.0367573414026,
+          "lead_from_extrapolated_year": 1.9631396504898084
+        },
+        "0.7": {
+          "T_fine": 512.5329170252414,
+          "T_medium": 519.9588387011281,
+          "estimate_day": 505.10699534935475,
+          "index_percent": 1.8110840858249133,
+          "relative_change_percent": 1.4488672686599307,
+          "lead_from_extrapolated_day": 981.3232554706449,
+          "lead_from_extrapolated_year": 2.686716647421341
+        },
+        "0.75": {
+          "T_fine": 538.228572131295,
+          "T_medium": 547.4491733229162,
+          "estimate_day": 529.0079709396738,
+          "index_percent": 2.1414231957040952,
+          "relative_change_percent": 1.7131385565632762,
+          "lead_from_extrapolated_day": 1130.32528783941,
+          "lead_from_extrapolated_year": 3.094661979026448
+        },
+        "0.8": {
+          "T_fine": 562.6799040290481,
+          "T_medium": 573.6590462123002,
+          "estimate_day": 551.700761845796,
+          "index_percent": 2.4390293008148003,
+          "relative_change_percent": 1.9512234406518403,
+          "lead_from_extrapolated_day": 1302.1931881254247,
+          "lead_from_extrapolated_year": 3.5652106451072547
+        },
+        "0.9": {
+          "T_fine": 609.8993205419348,
+          "T_medium": 624.3454721481925,
+          "estimate_day": 595.4531689356771,
+          "index_percent": 2.960765637806691,
+          "relative_change_percent": 2.368612510245353,
+          "lead_from_extrapolated_day": 1732.2809945963904,
+          "lead_from_extrapolated_year": 4.742726884589707
+        },
+        "1": {
+          "T_fine": 656.6356802709535,
+          "T_medium": 674.439654013031,
+          "estimate_day": 638.8317065288759,
+          "index_percent": 3.3892412255778885,
+          "relative_change_percent": 2.7113929804623105,
+          "lead_from_extrapolated_day": 2346.028652586472,
+          "lead_from_extrapolated_year": 6.423076393118336
+        }
+      },
+      "d": {
+        "0.6": {
+          "T_fine": 403.65689897544513,
+          "T_medium": 406.8493176026911,
+          "estimate_day": 400.4644803481992,
+          "index_percent": 0.9885928604679176,
+          "relative_change_percent": 0.7908742883743342,
+          "lead_from_extrapolated_day": 630.8663810791734,
+          "lead_from_extrapolated_year": 1.727218018012795
+        },
+        "0.7": {
+          "T_fine": 458.68843042470223,
+          "T_medium": 465.6166357809121,
+          "estimate_day": 451.7602250684924,
+          "index_percent": 1.8880477729171683,
+          "relative_change_percent": 1.5104382183337346,
+          "lead_from_extrapolated_day": 828.5107072260223,
+          "lead_from_extrapolated_year": 2.268338691926139
+        },
+        "0.75": {
+          "T_fine": 482.4013684521144,
+          "T_medium": 491.0000583303885,
+          "estimate_day": 473.8026785738403,
+          "index_percent": 2.2280953269952386,
+          "relative_change_percent": 1.7824762615961909,
+          "lead_from_extrapolated_day": 935.0722159306561,
+          "lead_from_extrapolated_year": 2.5600882024111047
+        },
+        "0.8": {
+          "T_fine": 505.14200731809757,
+          "T_medium": 515.3984968533466,
+          "estimate_day": 494.8855177828485,
+          "index_percent": 2.5380213352535383,
+          "relative_change_percent": 2.030417068202831,
+          "lead_from_extrapolated_day": 1056.869739955705,
+          "lead_from_extrapolated_year": 2.8935516494338263
+        },
+        "0.9": {
+          "T_fine": 549.6042956658597,
+          "T_medium": 563.1966516558375,
+          "estimate_day": 536.0119396758819,
+          "index_percent": 3.0913959591396414,
+          "relative_change_percent": 2.473116767311713,
+          "lead_from_extrapolated_day": 1376.427711598866,
+          "lead_from_extrapolated_year": 3.768453693631392
+        },
+        "1": {
+          "T_fine": 594.3428944260193,
+          "T_medium": 611.2116736468353,
+          "estimate_day": 577.4741152052032,
+          "index_percent": 3.5477792741820497,
+          "relative_change_percent": 2.8382234193456397,
+          "lead_from_extrapolated_day": 1836.6437928966866,
+          "lead_from_extrapolated_year": 5.028456654063482
+        }
+      }
+    }
+  },
+  "concentration": {
+    "c": {
+      "L1": {
+        "c2_well": {
+          "1825": 0.7345888166996852,
+          "3650": 0.9997051863787599,
+          "7300": 1.0463360066837155
+        },
+        "c2_observation": {
+          "1825": 2.3679026595800607,
+          "3650": 3.0750737365043177,
+          "7300": 3.1024562722662155
+        },
+        "on_node": {
+          "1825": true,
+          "3650": false,
+          "7300": true
+        },
+        "share_of_20yr_rise": {
+          "1": 0.9151877121096645,
+          "0.75": 0.45759385605483227
+        }
+      },
+      "L2": {
+        "c2_well": {
+          "1825": 0.7657428914608408,
+          "3650": 1.0175839110034957,
+          "7300": 1.037893428656393
+        },
+        "c2_observation": {
+          "1825": 2.6939559985011985,
+          "3650": 3.367062531293334,
+          "7300": 3.289296879135509
+        },
+        "on_node": {
+          "1825": true,
+          "3650": false,
+          "7300": true
+        },
+        "share_of_20yr_rise": {
+          "1": 0.9295521628679361,
+          "0.75": 0.46477608143396804
+        }
+      },
+      "L3": {
+        "c2_well": {
+          "1825": 0.7810533998579083,
+          "3650": 1.0285617505854934,
+          "7300": 1.0344122743989927
+        },
+        "c2_observation": {
+          "1825": 2.766759747125497,
+          "3650": 3.4541455568217816,
+          "7300": 3.321153416913833
+        },
+        "on_node": {
+          "1825": true,
+          "3650": true,
+          "7300": true
+        },
+        "share_of_20yr_rise": {
+          "1": 0.9356072529627182,
+          "0.75": 0.4678036264813591
+        }
+      },
+      "45m": {
+        "c2_well": {
+          "1825": 0.7546795167604226,
+          "3650": 0.9875198205755478,
+          "7300": 1.0362898147662332
+        },
+        "c2_observation": {
+          "1825": 2.583753642544935,
+          "3650": 3.2046797239151896,
+          "7300": 3.2283772354395395
+        },
+        "on_node": {
+          "1825": true,
+          "3650": true,
+          "7300": true
+        },
+        "share_of_20yr_rise": {
+          "1": 0.9323317098944872,
+          "0.75": 0.4661658549472436
+        }
+      },
+      "grid45_when_L1_reaches_1": {
+        "day": 3655.108418752686,
+        "c2_well_45m": 0.9877562951334081,
+        "difference_g_per_l": 0.012243704866591876,
+        "difference_share_of_rise": 0.022830388587426118
+      }
+    },
+    "d": {
+      "L1": {
+        "c2_well": {
+          "1825": 0.812224267628759,
+          "3650": 1.0866570944998477,
+          "7300": 1.1531094470355243
+        },
+        "c2_observation": {
+          "1825": 2.390549549599133,
+          "3650": 3.123831902211747,
+          "7300": 3.245353829493368
+        },
+        "on_node": {
+          "1825": true,
+          "3650": false,
+          "7300": true
+        },
+        "share_of_20yr_rise": {
+          "1": 0.7655684698322909,
+          "0.75": 0.38278423491614544
+        }
+      },
+      "L2": {
+        "c2_well": {
+          "1825": 0.8477779958209418,
+          "3650": 1.1065028093860978,
+          "7300": 1.148772556763871
+        },
+        "c2_observation": {
+          "1825": 2.6646709665142194,
+          "3650": 3.399243502153236,
+          "7300": 3.4149321213060677
+        },
+        "on_node": {
+          "1825": true,
+          "3650": false,
+          "7300": true
+        },
+        "share_of_20yr_rise": {
+          "1": 0.770686113010143,
+          "0.75": 0.3853430565050715
+        }
+      },
+      "L3": {
+        "c2_well": {
+          "1825": 0.8648901967590025,
+          "3650": 1.1181873489319998,
+          "7300": 1.146874681891575
+        },
+        "c2_observation": {
+          "1825": 2.6938007267857706,
+          "3650": 3.46210120313152,
+          "7300": 3.4144231197987747
+        },
+        "on_node": {
+          "1825": true,
+          "3650": true,
+          "7300": true
+        },
+        "share_of_20yr_rise": {
+          "1": 0.7729472400093205,
+          "0.75": 0.38647362000466023
+        }
+      },
+      "45m": {
+        "c2_well": {
+          "1825": 0.8284627964810622,
+          "3650": 1.0712475945394513,
+          "7300": 1.1426613320212131
+        },
+        "c2_observation": {
+          "1825": 2.5874428788423502,
+          "3650": 3.2589529347454818,
+          "7300": 3.3782411656271756
+        },
+        "on_node": {
+          "1825": true,
+          "3650": true,
+          "7300": true
+        },
+        "share_of_20yr_rise": {
+          "1": 0.7780147568976437,
+          "0.75": 0.38900737844882183
+        }
+      },
+      "grid45_when_L1_reaches_1": {
+        "day": 2741.8088352009167,
+        "c2_well_45m": 0.9964251854554128,
+        "difference_g_per_l": 0.0035748145445871904,
+        "difference_share_of_rise": 0.005562516937722328
+      }
+    }
+  },
+  "ensemble": {
+    "seeds": [
+      12345,
+      20261,
+      31337,
+      40961,
+      52711,
+      60013,
+      71719,
+      80021,
+      91193,
+      104729
+    ],
+    "thresholds": {
+      "0.75": {
+        "rows": {
+          "12345": {
+            "well_day": 1543.9068842554116,
+            "observation_day": 481.1788700108535,
+            "lead_day": 1062.7280142445582,
+            "lead_year": 2.9095907303067987,
+            "well_slope_g_per_l_per_day": 0.00030021045675296214
+          },
+          "20261": {
+            "well_day": 1436.041923115949,
+            "observation_day": 433.07256837703903,
+            "lead_day": 1002.9693547389099,
+            "lead_year": 2.7459804373413004,
+            "well_slope_g_per_l_per_day": 0.0003676546907669387
+          },
+          "31337": {
+            "well_day": 2027.6830999091098,
+            "observation_day": 574.5662580997238,
+            "lead_day": 1453.1168418093862,
+            "lead_year": 3.978417089142741,
+            "well_slope_g_per_l_per_day": 0.00020481848149317416
+          },
+          "40961": {
+            "well_day": 1626.5146794341347,
+            "observation_day": 488.52672455286336,
+            "lead_day": 1137.9879548812714,
+            "lead_year": 3.1156412180185393,
+            "well_slope_g_per_l_per_day": 0.0003072731922952913
+          },
+          "52711": {
+            "well_day": 2013.8758695395388,
+            "observation_day": 564.3879100050664,
+            "lead_day": 1449.4879595344723,
+            "lead_year": 3.9684817509499584,
+            "well_slope_g_per_l_per_day": 0.00018405474936404506
+          },
+          "60013": {
+            "well_day": 1976.9992527676125,
+            "observation_day": 674.1946560832266,
+            "lead_day": 1302.8045966843858,
+            "lead_year": 3.5668845905116657,
+            "well_slope_g_per_l_per_day": 0.00021704701807724326
+          },
+          "71719": {
+            "well_day": 1525.8132816176965,
+            "observation_day": 441.88384129549513,
+            "lead_day": 1083.9294403222013,
+            "lead_year": 2.9676370713817968,
+            "well_slope_g_per_l_per_day": 0.0003206668663194042
+          },
+          "80021": {
+            "well_day": 1445.294415487931,
+            "observation_day": 434.2705903170934,
+            "lead_day": 1011.0238251708377,
+            "lead_year": 2.7680323755532856,
+            "well_slope_g_per_l_per_day": 0.0003607119298650985
+          },
+          "91193": {
+            "well_day": 1873.2418559977052,
+            "observation_day": 510.29298244079945,
+            "lead_day": 1362.9488735569057,
+            "lead_year": 3.7315506462885852,
+            "well_slope_g_per_l_per_day": 0.00021374134005626896
+          },
+          "104729": {
+            "well_day": 1489.6528808876587,
+            "observation_day": 438.4820497943621,
+            "lead_day": 1051.1708310932966,
+            "lead_year": 2.877948887319087,
+            "well_slope_g_per_l_per_day": 0.00034405492975146944
+          }
+        },
+        "reached_well": 10,
+        "reached_observation": 10,
+        "not_reached_c2_well_20yr": {},
+        "well_day": {
+          "min": 1436.041923115949,
+          "max": 2027.6830999091098,
+          "count": 10
+        },
+        "observation_day": {
+          "min": 433.07256837703903,
+          "max": 674.1946560832266,
+          "count": 10
+        },
+        "lead_year": {
+          "min": 2.7459804373413004,
+          "max": 3.978417089142741,
+          "count": 10
+        },
+        "well_year": {
+          "min": 3.9316685095576975,
+          "max": 5.551493771140615
+        }
+      },
+      "1": {
+        "rows": {
+          "12345": {
+            "well_day": 2771.954195766259,
+            "observation_day": 588.7956757097215,
+            "lead_day": 2183.158520056538,
+            "lead_year": 5.977162272570945,
+            "well_slope_g_per_l_per_day": 0.00011662284057267769
+          },
+          "20261": {
+            "well_day": 2316.1437101128245,
+            "observation_day": 518.6298141763453,
+            "lead_day": 1797.513895936479,
+            "lead_year": 4.921324834870579,
+            "well_slope_g_per_l_per_day": 0.00019241265998614458
+          },
+          "31337": {
+            "well_day": null,
+            "observation_day": 707.6542601201048,
+            "lead_day": null,
+            "lead_year": null,
+            "well_slope_g_per_l_per_day": null
+          },
+          "40961": {
+            "well_day": 2831.978752279717,
+            "observation_day": 586.3793577540125,
+            "lead_day": 2245.599394525704,
+            "lead_year": 6.148116069885569,
+            "well_slope_g_per_l_per_day": 0.0001133631792236541
+          },
+          "52711": {
+            "well_day": null,
+            "observation_day": 694.4759063816927,
+            "lead_day": null,
+            "lead_year": null,
+            "well_slope_g_per_l_per_day": null
+          },
+          "60013": {
+            "well_day": 4712.960981246688,
+            "observation_day": 848.2346797106022,
+            "lead_day": 3864.726301536086,
+            "lead_year": 10.581043946710707,
+            "well_slope_g_per_l_per_day": 2.4277026693475533e-05
+          },
+          "71719": {
+            "well_day": 2646.7226421081414,
+            "observation_day": 533.0396568296607,
+            "lead_day": 2113.682985278481,
+            "lead_year": 5.7869486249924185,
+            "well_slope_g_per_l_per_day": 0.00013001357329007386
+          },
+          "80021": {
+            "well_day": 2342.1893251893152,
+            "observation_day": 520.0207362558166,
+            "lead_day": 1822.1685889334985,
+            "lead_year": 4.98882570549897,
+            "well_slope_g_per_l_per_day": 0.00018693280400519096
+          },
+          "91193": {
+            "well_day": null,
+            "observation_day": 622.0119215588597,
+            "lead_day": null,
+            "lead_year": null,
+            "well_slope_g_per_l_per_day": null
+          },
+          "104729": {
+            "well_day": 2475.2359945805933,
+            "observation_day": 525.7631625199581,
+            "lead_day": 1949.4728320606353,
+            "lead_year": 5.337365727749857,
+            "well_slope_g_per_l_per_day": 0.00016102007342364184
+          }
+        },
+        "reached_well": 7,
+        "reached_observation": 10,
+        "not_reached_c2_well_20yr": {
+          "31337": 0.997937482887592,
+          "52711": 0.9578513088555197,
+          "91193": 0.9977035693895727
+        },
+        "well_day": {
+          "min": 2316.1437101128245,
+          "max": 4712.960981246688,
+          "count": 7
+        },
+        "observation_day": {
+          "min": 518.6298141763453,
+          "max": 848.2346797106022,
+          "count": 7
+        },
+        "lead_year": {
+          "min": 4.921324834870579,
+          "max": 10.581043946710707,
+          "count": 7
+        },
+        "well_year": {
+          "min": 6.3412558798434615,
+          "max": 12.903383932229126
+        }
+      }
+    },
+    "c2_well_20yr": {
+      "12345": 1.1426613320212131,
+      "20261": 1.1944410020502325,
+      "31337": 0.997937482887592,
+      "40961": 1.118774836137295,
+      "52711": 0.9578513088555197,
+      "60013": 1.0233115434490778,
+      "71719": 1.1343019080857673,
+      "80021": 1.2071205354984529,
+      "91193": 0.9977035693895727,
+      "104729": 1.1557668132837822,
+      "min": 0.9578513088555197,
+      "max": 1.2071205354984529
+    }
+  },
+  "expected_check": {
+    "numbers": [
+      {
+        "item": "well_day c 0.6 L1",
+        "new": 1316.9681926915064,
+        "expected": 1317.0,
+        "relative_difference": -2.4151335226707538e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.6 L2",
+        "new": 1260.3171039484332,
+        "expected": 1260.3,
+        "relative_difference": 1.357133097923402e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.6 L3",
+        "new": 1224.9067477808248,
+        "expected": 1224.9,
+        "relative_difference": 5.5088422115101565e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.6 45m",
+        "new": 1236.1529219879424,
+        "expected": 1236.2,
+        "relative_difference": -3.808284424666741e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.75 L1",
+        "new": 1887.3680309526837,
+        "expected": 1887.4,
+        "relative_difference": -1.6938140996236584e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.75 L2",
+        "new": 1765.845051568692,
+        "expected": 1765.8,
+        "relative_difference": 2.5513403948407287e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.75 L3",
+        "new": 1709.0833994927984,
+        "expected": 1709.1,
+        "relative_difference": -9.713011059342413e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.75 45m",
+        "new": 1805.8336724886676,
+        "expected": 1805.8,
+        "relative_difference": 1.8646853841897126e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.9 L1",
+        "new": 2638.4885878435102,
+        "expected": 2638.5,
+        "relative_difference": -4.325244074232515e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.9 L2",
+        "new": 2451.1134845582546,
+        "expected": 2451.1,
+        "relative_difference": 5.5014312980716795e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.9 L3",
+        "new": 2376.719650675532,
+        "expected": 2376.7,
+        "relative_difference": 8.26805046161283e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 0.9 45m",
+        "new": 2595.485847348093,
+        "expected": 2595.5,
+        "relative_difference": -5.452765134639215e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 1.0 L1",
+        "new": 3655.108418752686,
+        "expected": 3655.1,
+        "relative_difference": 2.3032892906282854e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 1.0 L2",
+        "new": 3341.4119615998034,
+        "expected": 3341.4,
+        "relative_difference": 3.5798167843381634e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 1.0 L3",
+        "new": 3174.534977946801,
+        "expected": 3174.5,
+        "relative_difference": 1.1018411340657508e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day c 1.0 45m",
+        "new": 3958.919329378425,
+        "expected": 3958.9,
+        "relative_difference": 4.882512421477969e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.6 L1",
+        "new": 1131.9973655548279,
+        "expected": 1132.0,
+        "relative_difference": -2.3272483852254666e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.6 L2",
+        "new": 1093.3538362126792,
+        "expected": 1093.4,
+        "relative_difference": -4.2220401793358064e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.6 L3",
+        "new": 1069.5446589021337,
+        "expected": 1069.5,
+        "relative_difference": 4.1756804239012624e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.6 45m",
+        "new": 1066.2372570859065,
+        "expected": 1066.2,
+        "relative_difference": 3.49438059523699e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.75 L1",
+        "new": 1607.8434176194212,
+        "expected": 1607.8,
+        "relative_difference": 2.7004365854788048e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.75 L2",
+        "new": 1506.6554796894152,
+        "expected": 1506.7,
+        "relative_difference": -2.9548224985020966e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.75 L3",
+        "new": 1456.9279367114925,
+        "expected": 1456.9,
+        "relative_difference": 1.917544889318279e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.75 45m",
+        "new": 1543.9068842554116,
+        "expected": 1543.9,
+        "relative_difference": 4.45900344026029e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.9 L1",
+        "new": 2179.8641827798147,
+        "expected": 2179.9,
+        "relative_difference": -1.6430671216816073e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.9 L2",
+        "new": 2029.3424147322758,
+        "expected": 2029.3,
+        "relative_difference": 2.0901164084152768e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.9 L3",
+        "new": 1963.542876648624,
+        "expected": 1963.5,
+        "relative_difference": 2.183684676548836e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 0.9 45m",
+        "new": 2136.4700583918607,
+        "expected": 2136.5,
+        "relative_difference": -1.4014326299660596e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 1.0 L1",
+        "new": 2741.8088352009167,
+        "expected": 2741.8,
+        "relative_difference": 3.222408970993129e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 1.0 L2",
+        "new": 2546.8778277719553,
+        "expected": 2546.9,
+        "relative_difference": -8.705574637724034e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 1.0 L3",
+        "new": 2467.903944922726,
+        "expected": 2467.9,
+        "relative_difference": 1.5984937502544483e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "well_day d 1.0 45m",
+        "new": 2771.954195766259,
+        "expected": 2772.0,
+        "relative_difference": -1.6523893845876714e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation_day c 0.75 L1",
+        "new": 678.8996193401798,
+        "expected": 678.9,
+        "relative_difference": -5.607008692898319e-07,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation_day c 0.75 L2",
+        "new": 547.4491733229162,
+        "expected": 547.4,
+        "relative_difference": 8.983069586454562e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation_day c 0.75 L3",
+        "new": 538.228572131295,
+        "expected": 538.2,
+        "relative_difference": 5.3088315300930944e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation_day c 0.75 45m",
+        "new": 536.7855080974938,
+        "expected": 536.8,
+        "relative_difference": -2.6996837753645586e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation_day d 0.75 L1",
+        "new": 629.6792898440054,
+        "expected": 629.7,
+        "relative_difference": -3.2888924876295356e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation_day d 0.75 L2",
+        "new": 491.0000583303885,
+        "expected": 491.0,
+        "relative_difference": 1.1879916206325447e-07,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation_day d 0.75 L3",
+        "new": 482.4013684521144,
+        "expected": 482.4,
+        "relative_difference": 2.8367581144106424e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation_day d 0.75 45m",
+        "new": 481.1788700108535,
+        "expected": 481.2,
+        "relative_difference": -4.3911033139054645e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year c 0.75 L1",
+        "new": 3.3086061919575744,
+        "expected": 3.31,
+        "relative_difference": -0.0004210900430289266,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year c 0.75 L2",
+        "new": 3.335786114293705,
+        "expected": 3.34,
+        "relative_difference": -0.001261642427034415,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year c 0.75 L3",
+        "new": 3.2056258107091127,
+        "expected": 3.21,
+        "relative_difference": -0.0013626757915536913,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year c 0.75 45m",
+        "new": 3.474464515786924,
+        "expected": 3.47,
+        "relative_difference": 0.0012866039731769252,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year c 1.0 L1",
+        "new": 7.751912639418846,
+        "expected": 7.75,
+        "relative_difference": 0.00024679218307688267,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year c 1.0 L2",
+        "new": 7.301772231585961,
+        "expected": 7.3,
+        "relative_difference": 0.00024277145013162915,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year c 1.0 L3",
+        "new": 6.893632574061185,
+        "expected": 6.89,
+        "relative_difference": 0.0005272241017684198,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year c 1.0 45m",
+        "new": 9.044654908038256,
+        "expected": 9.04,
+        "relative_difference": 0.0005149234555592574,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year d 0.75 L1",
+        "new": 2.6780674271743075,
+        "expected": 2.68,
+        "relative_difference": -0.0007211092633181426,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year d 0.75 L2",
+        "new": 2.780712994822797,
+        "expected": 2.78,
+        "relative_difference": 0.00025647295784070323,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year d 0.75 L3",
+        "new": 2.668108331990084,
+        "expected": 2.67,
+        "relative_difference": -0.0007084898913543025,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year d 0.75 45m",
+        "new": 2.9095907303067987,
+        "expected": 2.91,
+        "relative_difference": -0.00014064250625478447,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year d 1.0 L1",
+        "new": 5.414477785348281,
+        "expected": 5.41,
+        "relative_difference": 0.0008276867556897827,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year d 1.0 L2",
+        "new": 5.299565103696428,
+        "expected": 5.3,
+        "relative_difference": -8.205590633436621e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year d 1.0 L3",
+        "new": 5.129530596842455,
+        "expected": 5.13,
+        "relative_difference": -9.15015901645777e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "lead_year d 1.0 45m",
+        "new": 5.977162272570945,
+        "expected": 5.98,
+        "relative_difference": -0.00047453635937377836,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "gci well 0.75 c p",
+        "new": 1.0982406605278945,
+        "expected": 1.1,
+        "relative_difference": -0.0015993995200960232,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "gci well 0.75 c GCI_fine_percent",
+        "new": 3.638656598653896,
+        "expected": 3.64,
+        "relative_difference": -0.00036906630387478767,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "gci well 0.75 d p",
+        "new": 1.0249202694517783,
+        "expected": 1.02,
+        "relative_difference": 0.004823793580174707,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "gci well 0.75 d GCI_fine_percent",
+        "new": 4.122805338905355,
+        "expected": 4.12,
+        "relative_difference": 0.0006809075012996768,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "slope 1.0 c L1",
+        "new": 5.713756036432871e-05,
+        "expected": 5.7e-05,
+        "relative_difference": 0.002413339725064967,
+        "tolerance": 0.05,
+        "within_tolerance": true
+      },
+      {
+        "item": "slope 1.0 c L3",
+        "new": 8.025054131581833e-05,
+        "expected": 8e-05,
+        "relative_difference": 0.0031317664477290563,
+        "tolerance": 0.05,
+        "within_tolerance": true
+      },
+      {
+        "item": "slope 1.0 c 45m",
+        "new": 3.542788987765573e-05,
+        "expected": 3.5e-05,
+        "relative_difference": 0.012225425075878205,
+        "tolerance": 0.05,
+        "within_tolerance": true
+      },
+      {
+        "item": "slope 1.0 d L3",
+        "new": 0.0001617607263208587,
+        "expected": 0.00016,
+        "relative_difference": 0.01100453950536684,
+        "tolerance": 0.05,
+        "within_tolerance": true
+      },
+      {
+        "item": "slope 1.0 d 45m",
+        "new": 0.00011662284057267769,
+        "expected": 0.00012,
+        "relative_difference": -0.02814299522768593,
+        "tolerance": 0.05,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 well 20 yr c L1",
+        "new": 1.0463360066837155,
+        "expected": 1.0463,
+        "relative_difference": 3.441334580478461e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 well 20 yr c L2",
+        "new": 1.037893428656393,
+        "expected": 1.0379,
+        "relative_difference": -6.331384147850727e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 well 20 yr c L3",
+        "new": 1.0344122743989927,
+        "expected": 1.0344,
+        "relative_difference": 1.1866201655719166e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 well 20 yr c 45m",
+        "new": 1.0362898147662332,
+        "expected": 1.0363,
+        "relative_difference": -9.828460645455728e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 well 20 yr d L1",
+        "new": 1.1531094470355243,
+        "expected": 1.1531,
+        "relative_difference": 8.192728752298706e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 well 20 yr d L2",
+        "new": 1.148772556763871,
+        "expected": 1.1488,
+        "relative_difference": -2.3888610836686475e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 well 20 yr d L3",
+        "new": 1.146874681891575,
+        "expected": 1.1469,
+        "relative_difference": -2.2075253662157124e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 well 20 yr d 45m",
+        "new": 1.1426613320212131,
+        "expected": 1.1427,
+        "relative_difference": -3.3839134319535447e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "c2 45 m when L1 reaches 1.0 c",
+        "new": 0.9877562951334081,
+        "expected": 0.9878,
+        "relative_difference": -4.424465133823219e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation 1.0 two grids c index_percent",
+        "new": 3.3892412255778885,
+        "expected": 3.4,
+        "relative_difference": -0.003164345418268044,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation 1.0 two grids c estimate_day",
+        "new": 638.8317065288759,
+        "expected": 639.0,
+        "relative_difference": -0.0002633700643569492,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "observation 1.0 two grids d index_percent",
+        "new": 3.5477792741820497,
+        "expected": 3.5,
+        "relative_difference": 0.013651221194871388,
+        "tolerance": 0.01,
+        "within_tolerance": false
+      },
+      {
+        "item": "observation 1.0 two grids d estimate_day",
+        "new": 577.4741152052032,
+        "expected": 577.5,
+        "relative_difference": -4.482215549217461e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 0.75 well_day min",
+        "new": 1436.041923115949,
+        "expected": 1436.0,
+        "relative_difference": 2.9194370438023753e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 0.75 well_day max",
+        "new": 2027.6830999091098,
+        "expected": 2028.0,
+        "relative_difference": -0.00015626237223376194,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 0.75 lead_year min",
+        "new": 2.7459804373413004,
+        "expected": 2.75,
+        "relative_difference": -0.0014616591486180663,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 0.75 lead_year max",
+        "new": 3.978417089142741,
+        "expected": 3.98,
+        "relative_difference": -0.00039771629579365975,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 1.0 well_day min",
+        "new": 2316.1437101128245,
+        "expected": 2316.0,
+        "relative_difference": 6.205099862888197e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 1.0 well_day max",
+        "new": 4712.960981246688,
+        "expected": 4713.0,
+        "relative_difference": -8.278963147034801e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 1.0 not reached c2 20 yr seed 31337",
+        "new": 0.997937482887592,
+        "expected": 0.9979,
+        "relative_difference": 3.756176730340677e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 1.0 not reached c2 20 yr seed 52711",
+        "new": 0.9578513088555197,
+        "expected": 0.9579,
+        "relative_difference": -5.0831135275375416e-05,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      },
+      {
+        "item": "ensemble 1.0 not reached c2 20 yr seed 91193",
+        "new": 0.9977035693895727,
+        "expected": 0.9977,
+        "relative_difference": 3.5776180942193037e-06,
+        "tolerance": 0.01,
+        "within_tolerance": true
+      }
+    ],
+    "flags": [
+      {
+        "item": "inside_series well c 0.6",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well c 0.7",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well c 0.75",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well c 0.8",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well c 0.9",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well c 1.0",
+        "new": false,
+        "expected": false,
+        "same": true
+      },
+      {
+        "item": "inside_series well d 0.6",
+        "new": false,
+        "expected": false,
+        "same": true
+      },
+      {
+        "item": "inside_series well d 0.7",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well d 0.75",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well d 0.8",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well d 0.9",
+        "new": true,
+        "expected": true,
+        "same": true
+      },
+      {
+        "item": "inside_series well d 1.0",
+        "new": false,
+        "expected": false,
+        "same": true
+      },
+      {
+        "item": "ensemble 0.75 reached",
+        "new": 10,
+        "expected": 10,
+        "same": true
+      },
+      {
+        "item": "ensemble 1.0 reached",
+        "new": 7,
+        "expected": 7,
+        "same": true
+      }
+    ],
+    "outside": [
+      {
+        "item": "observation 1.0 two grids d index_percent",
+        "new": 3.5477792741820497,
+        "expected": 3.5,
+        "relative_difference": 0.013651221194871388,
+        "tolerance": 0.01,
+        "within_tolerance": false
+      }
+    ]
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t21_arrival_thresholds",
+      "description": "Series 21: arrival times at several threshold concentrations from stored series only; no model run",
+      "output": "t21_arrival_thresholds",
+      "inputs": {
+        "refined": {
+          "file": "results/json/t20_arrival_grids.json",
+          "series": "series/<c|d>|<L1|L2|L3>",
+          "keys": [
+            "time_day",
+            "c2_well",
+            "c2_observation"
+          ],
+          "observation": "arrival/<case>/<level>/observation"
+        },
+        "grid45": {
+          "file": "results/json/t0_5a_crossing_v10.json",
+          "rows": "runs/<run>/rows",
+          "keys": [
+            "time_day",
+            "c2_well_g_per_l",
+            "c2_observation_g_per_l"
+          ],
+          "runs": {
+            "c": "t9_c_window_seed12345",
+            "d": "t9_d_heterogeneous_K1_and_window_seed{seed}"
+          }
+        }
+      },
+      "cases": [
+        "c",
+        "d"
+      ],
+      "seed": 12345,
+      "ensemble_seeds": [
+        12345,
+        20261,
+        31337,
+        40961,
+        52711,
+        60013,
+        71719,
+        80021,
+        91193,
+        104729
+      ],
+      "ensemble_thresholds": [
+        0.75,
+        1.0
+      ],
+      "grids": {
+        "L1": 50.0,
+        "L2": 25.0,
+        "L3": 12.5,
+        "45m": 45.0
+      },
+      "thresholds_g_per_l": [
+        0.6,
+        0.7,
+        0.75,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "crossing": "experiments.t0_5a_crossing.crossing (first value >= limit, linear interpolation); slope = difference quotient of the two points around the crossing",
+      "year_days": 365.25,
+      "gci": {
+        "function": "experiments.t16_gci.gci",
+        "order": [
+          "L3",
+          "L2",
+          "L1"
+        ],
+        "safety_factor": 1.25,
+        "rule": "Richardson value only for monotone convergence"
+      },
+      "observation_two_grids": {
+        "levels": [
+          "L3",
+          "L2"
+        ],
+        "formal_order": 1,
+        "estimate": "2 T_L3 - T_L2",
+        "index": "1.25 |T_L2 - T_L3| / T_L3",
+        "reason": "on the 50 m grid the point lies half-way between two cell centres in x and the western cell is cut by the window edge"
+      },
+      "concentration_days": [
+        1825.0,
+        3650.0,
+        7300.0
+      ],
+      "background_g_per_l": 0.5,
+      "share_thresholds_g_per_l": [
+        1.0,
+        0.75
+      ],
+      "expected": {
+        "source": "values from an earlier check; comparison only",
+        "tolerance_relative": 0.01,
+        "tolerance_slope_relative": 0.05,
+        "order": [
+          "L1",
+          "L2",
+          "L3",
+          "45m"
+        ],
+        "well_day": {
+          "c": {
+            "0.6": [
+              1317.0,
+              1260.3,
+              1224.9,
+              1236.2
+            ],
+            "0.75": [
+              1887.4,
+              1765.8,
+              1709.1,
+              1805.8
+            ],
+            "0.9": [
+              2638.5,
+              2451.1,
+              2376.7,
+              2595.5
+            ],
+            "1.0": [
+              3655.1,
+              3341.4,
+              3174.5,
+              3958.9
+            ]
+          },
+          "d": {
+            "0.6": [
+              1132.0,
+              1093.4,
+              1069.5,
+              1066.2
+            ],
+            "0.75": [
+              1607.8,
+              1506.7,
+              1456.9,
+              1543.9
+            ],
+            "0.9": [
+              2179.9,
+              2029.3,
+              1963.5,
+              2136.5
+            ],
+            "1.0": [
+              2741.8,
+              2546.9,
+              2467.9,
+              2772.0
+            ]
+          }
+        },
+        "observation_day": {
+          "c": {
+            "0.75": [
+              678.9,
+              547.4,
+              538.2,
+              536.8
+            ]
+          },
+          "d": {
+            "0.75": [
+              629.7,
+              491.0,
+              482.4,
+              481.2
+            ]
+          }
+        },
+        "lead_year": {
+          "c": {
+            "0.75": [
+              3.31,
+              3.34,
+              3.21,
+              3.47
+            ],
+            "1.0": [
+              7.75,
+              7.3,
+              6.89,
+              9.04
+            ]
+          },
+          "d": {
+            "0.75": [
+              2.68,
+              2.78,
+              2.67,
+              2.91
+            ],
+            "1.0": [
+              5.41,
+              5.3,
+              5.13,
+              5.98
+            ]
+          }
+        },
+        "inside_series": {
+          "c": {
+            "0.6": true,
+            "0.7": true,
+            "0.75": true,
+            "0.8": true,
+            "0.9": true,
+            "1.0": false
+          },
+          "d": {
+            "0.6": false,
+            "0.7": true,
+            "0.75": true,
+            "0.8": true,
+            "0.9": true,
+            "1.0": false
+          }
+        },
+        "gci_well_0.75": {
+          "c": {
+            "p": 1.1,
+            "GCI_fine_percent": 3.64
+          },
+          "d": {
+            "p": 1.02,
+            "GCI_fine_percent": 4.12
+          }
+        },
+        "slope_1.0": {
+          "c": {
+            "L1": 5.7e-05,
+            "L3": 8e-05,
+            "45m": 3.5e-05
+          },
+          "d": {
+            "L3": 0.00016,
+            "45m": 0.00012
+          }
+        },
+        "c2_well_20yr": {
+          "c": [
+            1.0463,
+            1.0379,
+            1.0344,
+            1.0363
+          ],
+          "d": [
+            1.1531,
+            1.1488,
+            1.1469,
+            1.1427
+          ]
+        },
+        "c2_45m_when_L1_reaches_1.0": {
+          "c": 0.9878
+        },
+        "observation_1.0_two_grids": {
+          "c": {
+            "index_percent": 3.4,
+            "estimate_day": 639.0
+          },
+          "d": {
+            "index_percent": 3.5,
+            "estimate_day": 577.5
+          }
+        },
+        "ensemble": {
+          "0.75": {
+            "reached": 10,
+            "well_day": [
+              1436.0,
+              2028.0
+            ],
+            "lead_year": [
+              2.75,
+              3.98
+            ]
+          },
+          "1.0": {
+            "reached": 7,
+            "well_day": [
+              2316.0,
+              4713.0
+            ],
+            "not_reached_c2_20yr": {
+              "31337": 0.9979,
+              "52711": 0.9579,
+              "91193": 0.9977
+            }
+          }
+        }
+      }
+    },
+    "git_commit": "6f327948305801644804c2962794dc0c161534e4-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-23T03:53:16.287868+00:00",
+    "wall_time_s": 0.23128710000310093
+  }
+}

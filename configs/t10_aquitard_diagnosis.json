@@ -1,0 +1,60 @@
+{
+  "name": "t10_aquitard_diagnosis",
+  "description": "T15a open question: why aquisalt keeps more salt in the aquitard than MF6 with one layer per horizon (T10 cases). Reference: MF6 Na10_G10. Parts: (a) MF6 vertical grid error (Ng = 1 against Na10_G10), (b) thickness-averaged (AA) horizon of aquisalt against Na10_G10, (c) aquisalt sublayer count M (10 against M_rule auto and 2 x 10). Decisive test: aquisalt with an added horizon half-cell resistance (dz/2)/(theta D_zz) equal to the one of MF6 Ng = 1 (in this script only; the aquitard side is unchanged)",
+  "t10_config": "t10_mf6.json",
+  "t15a_json": "results/json/t15a_aquitard_horizontal.json",
+  "reference_case": "Na10_G10",
+  "single_layer_case": "Na10",
+  "mf6_cases": [
+    "Na5",
+    "Na10",
+    "Na20",
+    "Na10_G10",
+    "Na10_kh10"
+  ],
+  "ours_runs": [
+    {
+      "label": "M10",
+      "M_min": 10,
+      "M_rule": "peclet_only",
+      "horizon_resistance": false
+    },
+    {
+      "label": "M20",
+      "M_min": 20,
+      "M_rule": "peclet_only",
+      "horizon_resistance": false
+    },
+    {
+      "label": "Mauto",
+      "M_min": 10,
+      "M_rule": "auto",
+      "horizon_resistance": false
+    },
+    {
+      "label": "M5",
+      "M_min": 5,
+      "M_rule": "peclet_only",
+      "horizon_resistance": false
+    },
+    {
+      "label": "M10_Rh",
+      "M_min": 10,
+      "M_rule": "peclet_only",
+      "horizon_resistance": true
+    }
+  ],
+  "aquisalt_reference_run": "M10",
+  "horizon_resistance": {
+    "half_cell_thickness": "saturated",
+    "note": "R_h = (dz/2) / (theta D_zz) with dz the saturated thickness h - z1 of the aquisalt upper horizon in that step ('geometric' would use zs - z1). Checked on the MF6 Ng = 1 files (T15a ah0_kh1, 365 days): the resistance implied by the MF6 fluxes equals (dz_sat/2)/(theta D_zz) of this formula (median ratio 1.0000000, against 0.888 with the geometric thickness). theta D_zz = Sy D_m + (alpha_L q_z^2 + alpha_T (q_x^2 + q_y^2)) / |q| with the cell-centre specific discharge of the upper horizon of aquisalt in that step (x, y: mean over the interior faces of the cell, as MF6 SPDIS; z: q_L); alpha_L = alpha_L1, alpha_T = alpha_T1 as given to MF6 (alv, atv). It is put in series with the aquisalt top link of the aquitard column: J = F' c1 - B' c'_1, F' = F A/(B_h + F), B' = B B_h/(B_h + F), A = G + max(q,0), B_h = G + max(-q,0), G = 1/R_h"
+  },
+  "parallel_processes": 5,
+  "contrast_threshold_g_per_l": 0.01,
+  "notes": [
+    "aquisalt runs use the T10 settings (configs/t10_mf6.json) with the M settings of each run; output at the T10 output days",
+    "advective part of J+: q_top * c_upwind (c_upwind = horizon value for downward q, top aquitard value for upward q); dispersive part = J+ - advective part, in both models",
+    "MF6 implied horizon resistance: 1/C - (delta/2)/(n' D'_zz), C = dispersive J+ / (c_upper - c'_top) per cell where |c_upper - c'_top| > contrast_threshold",
+    "reads the MF6 files written by t10_mf6.py (results/mf6/t10/<case>); run after T10"
+  ]
+}

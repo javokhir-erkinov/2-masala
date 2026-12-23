@@ -1,0 +1,55 @@
+{
+  "name": "salt_t13_full_vs_condensed",
+  "domain": {"length_x_m": 500.0, "length_y_m": 500.0, "dx_m": 100.0, "dy_m": 100.0},
+  "fields": {
+    "K1_m_per_day": [
+      [10.0, 12.0, 8.0, 15.0, 9.0],
+      [6.0, 10.0, 20.0, 11.0, 7.0],
+      [14.0, 9.0, 10.0, 5.0, 12.0],
+      [8.0, 16.0, 7.0, 10.0, 13.0],
+      [11.0, 6.0, 12.0, 9.0, 10.0]
+    ],
+    "Sy": 0.15, "z1_m": 0.0, "zs_m": 21.0,
+    "Kprime_m_per_day": 0.001, "bprime_m": 5.0, "T2_m2_per_day": 600.0, "S2": 0.0001
+  },
+  "initial": {"h_m": 20.0, "H_m": 20.0},
+  "boundaries": {
+    "upper": {
+      "west": {"type": "dirichlet", "head_m": 20.2}, "east": {"type": "dirichlet", "head_m": 19.9},
+      "south": {"type": "no_flow"}, "north": {"type": "robin", "chi_m_per_day": 0.5, "external_head_m": 20.1}
+    },
+    "lower": {
+      "west": {"type": "dirichlet", "head_m": 20.0}, "east": {"type": "dirichlet", "head_m": 20.0},
+      "south": {"type": "dirichlet", "head_m": 20.0}, "north": {"type": "no_flow"}
+    }
+  },
+  "forcing": {
+    "recharge_m_per_day": 0.0005,
+    "evaporation": {"E0_m_per_day": 0.002, "delta_critical_m": 3.0, "nu": 1.0},
+    "wells": [
+      {"layer": "lower", "x_m": 250.0, "y_m": 250.0, "rate_m3_per_day": 500.0},
+      {"layer": "upper", "x_m": 50.0, "y_m": 450.0, "rate_m3_per_day": -50.0}
+    ]
+  },
+  "time": {"output_days": [1.0], "max_step_day": 1.0, "max_picard_iterations": 100},
+  "transport": {
+    "fields": {
+      "n1": 0.15, "n2": 0.25, "b2_m": 20.0, "nprime": 0.45,
+      "alpha_L1_m": 10.0, "alpha_T1_m": 1.0, "alpha_L2_m": 10.0, "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-5, "Dstar2_m2_per_day": 8.64e-5,
+      "alphaprime_z_m": 0.05, "Dprime_star_m2_per_day": 8.64e-5,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": {"type": "split_x", "x_m": 250.0, "west": 5.0, "east": 1.0},
+      "c2_g_per_l": 0.5,
+      "cprime_g_per_l": "linear_between_layers"
+    },
+    "recharge_concentration_g_per_l": 0.2,
+    "boundary_inflow_concentration_g_per_l": {"upper": 1.5, "lower": 0.5},
+    "injection_concentration_g_per_l": 3.0,
+    "aquitard": {"M_min": 8},
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal"
+  }
+}

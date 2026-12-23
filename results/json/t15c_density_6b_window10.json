@@ -1,0 +1,815 @@
+{
+  "description": "T15c 6b, T9 (c) window case only, with the area-fraction window (configs/t9_window_v10.json)",
+  "density_settings": {
+    "enabled": true,
+    "epsilon": 0.0007143,
+    "viscosity": false,
+    "xi": 0.001556,
+    "c_mean": "aquifers",
+    "aquifer_columns": true,
+    "lower_head_elevation": "mid"
+  },
+  "leakage_formula": "q_L = delta K'/b' [h - H + epsilon (c1 (h - z1) + c'_m b' + c2 (z_b - z_H))] (6b, aquifer_columns = true; h water table, H head of the lower horizon at z_H, c'_m aquitard profile mean); + downward; delta = 1 (viscosity off); concentrations from the start of the step",
+  "difference_definition": "on - off (signed); '+': larger with the density term",
+  "ratio_r": {
+    "definition": "r = epsilon |c1 - c2| b' / |h - H| per column, from the density-off run at the same output time (T15b ratio, here with the epsilon of this file)",
+    "bin_edges": [
+      0.0,
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      1e+300
+    ]
+  },
+  "cases": {
+    "T9_c_window": {
+      "case": {
+        "label": "T9_c_window",
+        "experiment": "t9_window_v10.json",
+        "t9_case": "c_window",
+        "stored": {
+          "json": "t9_window_v10.json"
+        }
+      },
+      "rows": [
+        {
+          "time_day": 30.0,
+          "share_qL_direction_changed": 0.0016186842409527114,
+          "columns_qL_direction_changed": 14,
+          "r_share_above_0.1": 0.7859868192854665,
+          "r_median": 0.3052639316417786,
+          "cum_salt_down_kg": {
+            "off": 13522.265985915092,
+            "on": 30464.406812502275,
+            "on_minus_off": 16942.140826587183
+          },
+          "cum_salt_net_down_kg": {
+            "off": -15924.566114807698,
+            "on": 28286.188478176464,
+            "on_minus_off": 44210.75459298416
+          },
+          "c2_well_g_per_l": {
+            "off": 0.5000000000000004,
+            "on": 0.4999999999999998,
+            "on_minus_off": -6.661338147750939e-16
+          },
+          "r_bins": [
+            {
+              "r_low": 0.0,
+              "r_high": 0.001,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.001,
+              "r_high": 0.003,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.003,
+              "r_high": 0.01,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.01,
+              "r_high": 0.03,
+              "columns": 41,
+              "median_relative_qL_change": 0.0002153775630910032,
+              "max_relative_qL_change": 0.0005582185413300249
+            },
+            {
+              "r_low": 0.03,
+              "r_high": 0.1,
+              "columns": 1810,
+              "median_relative_qL_change": 6.994027295127025e-05,
+              "max_relative_qL_change": 0.0020615103785516457
+            },
+            {
+              "r_low": 0.1,
+              "r_high": 0.3,
+              "columns": 2452,
+              "median_relative_qL_change": 0.00020326912034077015,
+              "max_relative_qL_change": 0.0005450605168460033
+            },
+            {
+              "r_low": 0.3,
+              "r_high": 1.0,
+              "columns": 1570,
+              "median_relative_qL_change": 0.001633116112736992,
+              "max_relative_qL_change": 0.8484380503363176
+            },
+            {
+              "r_low": 1.0,
+              "r_high": 3.0,
+              "columns": 1018,
+              "median_relative_qL_change": 0.01488068305618351,
+              "max_relative_qL_change": 0.7799741504564481
+            },
+            {
+              "r_low": 3.0,
+              "r_high": 10.0,
+              "columns": 1058,
+              "median_relative_qL_change": 0.5051896178348937,
+              "max_relative_qL_change": 0.6402439253774913
+            },
+            {
+              "r_low": 10.0,
+              "r_high": 1e+300,
+              "columns": 700,
+              "median_relative_qL_change": 0.49338944830228226,
+              "max_relative_qL_change": 37.6564219811353
+            }
+          ]
+        },
+        {
+          "time_day": 100.0,
+          "share_qL_direction_changed": 0.002081165452653486,
+          "columns_qL_direction_changed": 18,
+          "r_share_above_0.1": 0.7924615562492774,
+          "r_median": 0.22961976400829065,
+          "cum_salt_down_kg": {
+            "off": 45600.68748037052,
+            "on": 62713.45728658061,
+            "on_minus_off": 17112.76980621009
+          },
+          "cum_salt_net_down_kg": {
+            "off": -202639.95640914718,
+            "on": -65147.541226131594,
+            "on_minus_off": 137492.41518301558
+          },
+          "c2_well_g_per_l": {
+            "off": 0.4999999999999999,
+            "on": 0.5000000000000003,
+            "on_minus_off": 4.440892098500626e-16
+          },
+          "r_bins": [
+            {
+              "r_low": 0.0,
+              "r_high": 0.001,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.001,
+              "r_high": 0.003,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.003,
+              "r_high": 0.01,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.01,
+              "r_high": 0.03,
+              "columns": 32,
+              "median_relative_qL_change": 0.0008519654516556389,
+              "max_relative_qL_change": 0.0017881554059104609
+            },
+            {
+              "r_low": 0.03,
+              "r_high": 0.1,
+              "columns": 1763,
+              "median_relative_qL_change": 0.0006975708237756783,
+              "max_relative_qL_change": 0.006923928096671736
+            },
+            {
+              "r_low": 0.1,
+              "r_high": 0.3,
+              "columns": 2910,
+              "median_relative_qL_change": 0.0003802921006883942,
+              "max_relative_qL_change": 0.321818550071856
+            },
+            {
+              "r_low": 0.3,
+              "r_high": 1.0,
+              "columns": 1564,
+              "median_relative_qL_change": 0.0013751236375872328,
+              "max_relative_qL_change": 0.30666704205003886
+            },
+            {
+              "r_low": 1.0,
+              "r_high": 3.0,
+              "columns": 1002,
+              "median_relative_qL_change": 0.014886942915048055,
+              "max_relative_qL_change": 0.29824930831102653
+            },
+            {
+              "r_low": 3.0,
+              "r_high": 10.0,
+              "columns": 730,
+              "median_relative_qL_change": 0.2677446044760776,
+              "max_relative_qL_change": 0.333673054680502
+            },
+            {
+              "r_low": 10.0,
+              "r_high": 1e+300,
+              "columns": 648,
+              "median_relative_qL_change": 0.40625829568489324,
+              "max_relative_qL_change": 10.004804214242832
+            }
+          ]
+        },
+        {
+          "time_day": 365.0,
+          "share_qL_direction_changed": 0.002774887270204648,
+          "columns_qL_direction_changed": 24,
+          "r_share_above_0.1": 0.815469996531391,
+          "r_median": 0.23108342295630063,
+          "cum_salt_down_kg": {
+            "off": 168071.41105815355,
+            "on": 186027.05269907037,
+            "on_minus_off": 17955.641640916816
+          },
+          "cum_salt_net_down_kg": {
+            "off": -1760601.7307832674,
+            "on": -1278510.0001371598,
+            "on_minus_off": 482091.7306461076
+          },
+          "c2_well_g_per_l": {
+            "off": 0.5000022330614595,
+            "on": 0.5000026053355393,
+            "on_minus_off": 3.722740797851287e-07
+          },
+          "r_bins": [
+            {
+              "r_low": 0.0,
+              "r_high": 0.001,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.001,
+              "r_high": 0.003,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.003,
+              "r_high": 0.01,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.01,
+              "r_high": 0.03,
+              "columns": 30,
+              "median_relative_qL_change": 0.0032150157286474045,
+              "max_relative_qL_change": 0.0062020431871424005
+            },
+            {
+              "r_low": 0.03,
+              "r_high": 0.1,
+              "columns": 1566,
+              "median_relative_qL_change": 0.0030362928432874237,
+              "max_relative_qL_change": 0.18234578869928855
+            },
+            {
+              "r_low": 0.1,
+              "r_high": 0.3,
+              "columns": 3139,
+              "median_relative_qL_change": 0.0020300860423534376,
+              "max_relative_qL_change": 0.1761481022792107
+            },
+            {
+              "r_low": 0.3,
+              "r_high": 1.0,
+              "columns": 1900,
+              "median_relative_qL_change": 0.0016937888186702012,
+              "max_relative_qL_change": 0.16318266407202997
+            },
+            {
+              "r_low": 1.0,
+              "r_high": 3.0,
+              "columns": 982,
+              "median_relative_qL_change": 0.014880239589368046,
+              "max_relative_qL_change": 0.1761603479676307
+            },
+            {
+              "r_low": 3.0,
+              "r_high": 10.0,
+              "columns": 684,
+              "median_relative_qL_change": 0.17142377544981313,
+              "max_relative_qL_change": 0.27038363393938997
+            },
+            {
+              "r_low": 10.0,
+              "r_high": 1e+300,
+              "columns": 348,
+              "median_relative_qL_change": 0.36675652000377434,
+              "max_relative_qL_change": 42.58546443848298
+            }
+          ]
+        },
+        {
+          "time_day": 1000.0,
+          "share_qL_direction_changed": 0.002312406058503873,
+          "columns_qL_direction_changed": 20,
+          "r_share_above_0.1": 0.8153543762284657,
+          "r_median": 0.2330311493503619,
+          "cum_salt_down_kg": {
+            "off": 642259.0784471959,
+            "on": 672915.4329325287,
+            "on_minus_off": 30656.354485332733
+          },
+          "cum_salt_net_down_kg": {
+            "off": -6294002.94547301,
+            "on": -4978196.929556768,
+            "on_minus_off": 1315806.0159162413
+          },
+          "c2_well_g_per_l": {
+            "off": 0.5452381208816398,
+            "on": 0.5485546537042386,
+            "on_minus_off": 0.0033165328225988056
+          },
+          "r_bins": [
+            {
+              "r_low": 0.0,
+              "r_high": 0.001,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.001,
+              "r_high": 0.003,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.003,
+              "r_high": 0.01,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.01,
+              "r_high": 0.03,
+              "columns": 30,
+              "median_relative_qL_change": 0.00715579974706246,
+              "max_relative_qL_change": 0.0113812134453348
+            },
+            {
+              "r_low": 0.03,
+              "r_high": 0.1,
+              "columns": 1567,
+              "median_relative_qL_change": 0.007362040606298152,
+              "max_relative_qL_change": 0.1754733273046309
+            },
+            {
+              "r_low": 0.1,
+              "r_high": 0.3,
+              "columns": 3200,
+              "median_relative_qL_change": 0.005032166988284206,
+              "max_relative_qL_change": 0.1673858407372953
+            },
+            {
+              "r_low": 0.3,
+              "r_high": 1.0,
+              "columns": 1838,
+              "median_relative_qL_change": 0.0026570516108646285,
+              "max_relative_qL_change": 0.1469958495234773
+            },
+            {
+              "r_low": 1.0,
+              "r_high": 3.0,
+              "columns": 990,
+              "median_relative_qL_change": 0.013930095559498229,
+              "max_relative_qL_change": 0.15684797192066782
+            },
+            {
+              "r_low": 3.0,
+              "r_high": 10.0,
+              "columns": 684,
+              "median_relative_qL_change": 0.1584296163465256,
+              "max_relative_qL_change": 0.23689396435367588
+            },
+            {
+              "r_low": 10.0,
+              "r_high": 1e+300,
+              "columns": 340,
+              "median_relative_qL_change": 0.4479977331932429,
+              "max_relative_qL_change": 33.85789708894989
+            }
+          ]
+        },
+        {
+          "time_day": 1825.0,
+          "share_qL_direction_changed": 0.002081165452653486,
+          "columns_qL_direction_changed": 18,
+          "r_share_above_0.1": 0.8168574401664932,
+          "r_median": 0.2353025010871685,
+          "cum_salt_down_kg": {
+            "off": 1476915.7148701383,
+            "on": 1527396.0231841065,
+            "on_minus_off": 50480.308313968126
+          },
+          "cum_salt_net_down_kg": {
+            "off": -12063994.939875953,
+            "on": -9642804.750405869,
+            "on_minus_off": 2421190.1894700844
+          },
+          "c2_well_g_per_l": {
+            "off": 0.7546793215600627,
+            "on": 0.7669031890486362,
+            "on_minus_off": 0.012223867488573514
+          },
+          "r_bins": [
+            {
+              "r_low": 0.0,
+              "r_high": 0.001,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.001,
+              "r_high": 0.003,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.003,
+              "r_high": 0.01,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.01,
+              "r_high": 0.03,
+              "columns": 38,
+              "median_relative_qL_change": 0.008547230647051266,
+              "max_relative_qL_change": 0.01514368018248123
+            },
+            {
+              "r_low": 0.03,
+              "r_high": 0.1,
+              "columns": 1546,
+              "median_relative_qL_change": 0.010146981767603026,
+              "max_relative_qL_change": 0.1807432140921231
+            },
+            {
+              "r_low": 0.1,
+              "r_high": 0.3,
+              "columns": 3141,
+              "median_relative_qL_change": 0.006542083433233385,
+              "max_relative_qL_change": 0.1716305724684891
+            },
+            {
+              "r_low": 0.3,
+              "r_high": 1.0,
+              "columns": 1910,
+              "median_relative_qL_change": 0.0035259888435245786,
+              "max_relative_qL_change": 0.14843405674909987
+            },
+            {
+              "r_low": 1.0,
+              "r_high": 3.0,
+              "columns": 990,
+              "median_relative_qL_change": 0.01417131424561077,
+              "max_relative_qL_change": 0.1570868015174922
+            },
+            {
+              "r_low": 3.0,
+              "r_high": 10.0,
+              "columns": 684,
+              "median_relative_qL_change": 0.15805259947374845,
+              "max_relative_qL_change": 0.23605029952790546
+            },
+            {
+              "r_low": 10.0,
+              "r_high": 1e+300,
+              "columns": 340,
+              "median_relative_qL_change": 0.4544060744871361,
+              "max_relative_qL_change": 38.93891828194851
+            }
+          ]
+        },
+        {
+          "time_day": 3650.0,
+          "share_qL_direction_changed": 0.002312406058503873,
+          "columns_qL_direction_changed": 20,
+          "r_share_above_0.1": 0.8242571395537056,
+          "r_median": 0.24257486755881316,
+          "cum_salt_down_kg": {
+            "off": 3337864.9455844737,
+            "on": 3426439.3084965115,
+            "on_minus_off": 88574.36291203788
+          },
+          "cum_salt_net_down_kg": {
+            "off": -24814861.00848988,
+            "on": -19863056.712341305,
+            "on_minus_off": 4951804.296148576
+          },
+          "c2_well_g_per_l": {
+            "off": 0.9875196335852923,
+            "on": 1.004900274142718,
+            "on_minus_off": 0.01738064055742572
+          },
+          "r_bins": [
+            {
+              "r_low": 0.0,
+              "r_high": 0.001,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.001,
+              "r_high": 0.003,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.003,
+              "r_high": 0.01,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.01,
+              "r_high": 0.03,
+              "columns": 54,
+              "median_relative_qL_change": 0.011402523927860998,
+              "max_relative_qL_change": 0.04229339349058475
+            },
+            {
+              "r_low": 0.03,
+              "r_high": 0.1,
+              "columns": 1466,
+              "median_relative_qL_change": 0.012394685633602884,
+              "max_relative_qL_change": 0.19338240806931287
+            },
+            {
+              "r_low": 0.1,
+              "r_high": 0.3,
+              "columns": 3153,
+              "median_relative_qL_change": 0.007194198876934993,
+              "max_relative_qL_change": 0.18205259425606485
+            },
+            {
+              "r_low": 0.3,
+              "r_high": 1.0,
+              "columns": 1948,
+              "median_relative_qL_change": 0.002863291841084117,
+              "max_relative_qL_change": 0.1528735277776534
+            },
+            {
+              "r_low": 1.0,
+              "r_high": 3.0,
+              "columns": 992,
+              "median_relative_qL_change": 0.01729235359925696,
+              "max_relative_qL_change": 0.15963120455876054
+            },
+            {
+              "r_low": 3.0,
+              "r_high": 10.0,
+              "columns": 692,
+              "median_relative_qL_change": 0.15361370982770628,
+              "max_relative_qL_change": 0.2398186818322377
+            },
+            {
+              "r_low": 10.0,
+              "r_high": 1e+300,
+              "columns": 344,
+              "median_relative_qL_change": 0.4732342157158065,
+              "max_relative_qL_change": 40.54026055284269
+            }
+          ]
+        },
+        {
+          "time_day": 7300.0,
+          "share_qL_direction_changed": 0.0025436466643542605,
+          "columns_qL_direction_changed": 22,
+          "r_share_above_0.1": 0.842409527112961,
+          "r_median": 0.26010137914646225,
+          "cum_salt_down_kg": {
+            "off": 6982124.0176847875,
+            "on": 7118001.295582826,
+            "on_minus_off": 135877.27789803874
+          },
+          "cum_salt_net_down_kg": {
+            "off": -50388093.27092843,
+            "on": -39999555.09327168,
+            "on_minus_off": 10388538.177656747
+          },
+          "c2_well_g_per_l": {
+            "off": 1.0362897875016506,
+            "on": 1.0458627601487112,
+            "on_minus_off": 0.009572972647060585
+          },
+          "r_bins": [
+            {
+              "r_low": 0.0,
+              "r_high": 0.001,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.001,
+              "r_high": 0.003,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.003,
+              "r_high": 0.01,
+              "columns": 0,
+              "median_relative_qL_change": null,
+              "max_relative_qL_change": null
+            },
+            {
+              "r_low": 0.01,
+              "r_high": 0.03,
+              "columns": 56,
+              "median_relative_qL_change": 0.013019441578444566,
+              "max_relative_qL_change": 0.027662557005440257
+            },
+            {
+              "r_low": 0.03,
+              "r_high": 0.1,
+              "columns": 1307,
+              "median_relative_qL_change": 0.01533325397945765,
+              "max_relative_qL_change": 0.21963268213583287
+            },
+            {
+              "r_low": 0.1,
+              "r_high": 0.3,
+              "columns": 3181,
+              "median_relative_qL_change": 0.007956309950168817,
+              "max_relative_qL_change": 0.20389676839939325
+            },
+            {
+              "r_low": 0.3,
+              "r_high": 1.0,
+              "columns": 2045,
+              "median_relative_qL_change": 0.00464800811430459,
+              "max_relative_qL_change": 0.16294663960473865
+            },
+            {
+              "r_low": 1.0,
+              "r_high": 3.0,
+              "columns": 1016,
+              "median_relative_qL_change": 0.0254043004363903,
+              "max_relative_qL_change": 0.1659965217420563
+            },
+            {
+              "r_low": 3.0,
+              "r_high": 10.0,
+              "columns": 688,
+              "median_relative_qL_change": 0.14201094317602622,
+              "max_relative_qL_change": 0.2471585075979162
+            },
+            {
+              "r_low": 10.0,
+              "r_high": 1e+300,
+              "columns": 356,
+              "median_relative_qL_change": 0.5178411679315061,
+              "max_relative_qL_change": 43.76368734557943
+            }
+          ]
+        }
+      ],
+      "c2_well_max_g_per_l": {
+        "off": 1.036309818921787,
+        "on": 1.0471570811988156,
+        "on_minus_off": 0.010847262277028591
+      },
+      "c2_well_first_time_at_or_above_limit_day": {
+        "off": 3960.0,
+        "on": 3550.0,
+        "on_minus_off": -410.0
+      },
+      "window_share_of_salt_down": {
+        "off": 0.5088167110376287,
+        "on": 0.5138045835205748,
+        "on_minus_off": 0.004987872482946076
+      },
+      "balance_summary": {
+        "off": {
+          "max_abs_water_residual_m3": 4.990724846720695e-07,
+          "max_water_relative_residual": 9.981449693441392e-11,
+          "max_abs_salt_residual_kg": 9.271316230297089e-06,
+          "max_salt_relative_residual": 1.2349903596045916e-12,
+          "max_salt_relative_residual_to_total_mass": 3.6184008536195074e-16,
+          "steps_with_salt_relative_residual_ge_1e-10": 0,
+          "steps_with_water_relative_residual_ge_1e-10": 0,
+          "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+          "max_salt_relative_residual_legacy": 5.2071118261665115e-08,
+          "steps_with_salt_relative_residual_legacy_ge_1e-10": 1315,
+          "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+          "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+          "max_cells_h_above_zs": 0,
+          "steps_with_h_above_zs": 0
+        },
+        "on": {
+          "max_abs_water_residual_m3": 4.99327143188566e-07,
+          "max_water_relative_residual": 9.98654286377132e-11,
+          "max_abs_salt_residual_kg": 8.688773959875107e-06,
+          "max_salt_relative_residual": 1.0880682139102083e-12,
+          "max_salt_relative_residual_to_total_mass": 3.786435553006334e-16,
+          "steps_with_salt_relative_residual_ge_1e-10": 0,
+          "steps_with_water_relative_residual_ge_1e-10": 0,
+          "salt_relative_residual_denominator": "gross salt turnover of the step (package definition)",
+          "max_salt_relative_residual_legacy": 5.41088229510933e-08,
+          "steps_with_salt_relative_residual_legacy_ge_1e-10": 1292,
+          "steps_with_salt_relative_residual_to_total_mass_ge_1e-10": 0,
+          "salt_relative_residual_legacy_denominator": "well salt of the step if positive, otherwise total salt mass",
+          "max_cells_h_above_zs": 0,
+          "steps_with_h_above_zs": 0
+        }
+      },
+      "wall_time_s": {
+        "off": 3501.2580670000025,
+        "on": 3785.9610732
+      },
+      "stored_check_off_run": {
+        "compared": "c2 in the well, every stored step (stride 1)",
+        "values": 1481,
+        "differences": 0,
+        "same_times": true,
+        "bitwise_equal": true
+      }
+    }
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t15c_density_6b",
+      "description": "T15c 6b, T9 (c) window case only, with the area-fraction window (configs/t9_window_v10.json)",
+      "density_leakage": {
+        "enabled": true,
+        "epsilon": 0.0007143,
+        "viscosity": false,
+        "xi": 0.001556,
+        "c_mean": "aquifers",
+        "aquifer_columns": true,
+        "lower_head_elevation": "mid"
+      },
+      "density_note": "epsilon in m3/kg (c in g/l = kg/m3), h and H freshwater-equivalent heads; the off runs carry the option with enabled = false (bitwise check against the stored T5/T7/T8/T9 results)",
+      "cases": [
+        {
+          "label": "T9_c_window",
+          "experiment": "t9_window_v10.json",
+          "t9_case": "c_window",
+          "stored": {
+            "json": "t9_window_v10.json"
+          }
+        }
+      ],
+      "central_half_width_m": 1012.5,
+      "central_half_width_note": "used only where the experiment file has none (T5); same value as T7-T9",
+      "c2_limit_g_per_l": 1.0,
+      "c2_limit_note": "1 g/l as in T7 (approximate drinking-water limit)",
+      "ratio_r": {
+        "definition": "r = epsilon |c1 - c2| b' / |h - H| per column, from the density-off run at the same output time (T15b ratio, here with the epsilon of this file)",
+        "bin_edges": [
+          0.0,
+          0.001,
+          0.003,
+          0.01,
+          0.03,
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0,
+          1e+300
+        ]
+      },
+      "parallel_processes": 2
+    },
+    "git_commit": "4e75233f0f5d8274c056a13b42210b7e869227e8-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-18T04:33:41.961917+00:00",
+    "wall_time_s": 3787.6916950000013
+  }
+}

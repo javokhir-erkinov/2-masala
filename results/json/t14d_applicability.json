@@ -1,0 +1,179 @@
+{
+  "description": "Series 14d: largest error where Df is met, on the plane of u_s and Phi1 T",
+  "hashes": {
+    "checked": 9,
+    "identical": true
+  },
+  "selected_f": 0.7,
+  "share_f": 0.7,
+  "nodes_per_cell": 408408,
+  "T": [
+    5.5,
+    9.945643564713917,
+    17.98469562115188,
+    32.52170404869959,
+    58.80895937917809,
+    106.34417243582638,
+    192.30204258749143,
+    347.739558607568,
+    628.8170369566946,
+    1137.0891121801485,
+    2056.196911101958,
+    3718.2184684883277,
+    5000.0
+  ],
+  "rows": [
+    {
+      "gamma": 0.1,
+      "model": "M1",
+      "part": "domain",
+      "cells": 740,
+      "cells_met": 259,
+      "cells_violated": 0,
+      "max_abs_eps": 0.04147020648592026,
+      "at": {
+        "u_s": 0.7,
+        "Phi1_T": 3.1622776601683795
+      },
+      "smallest_u_s_met": 0.7,
+      "violated_u_s": []
+    },
+    {
+      "gamma": 0.1,
+      "model": "M1",
+      "part": "above",
+      "cells": 222,
+      "cells_met": 222,
+      "cells_violated": 0,
+      "max_abs_eps": 0.039661004604200745,
+      "at": {
+        "u_s": 1.05,
+        "Phi1_T": 0.0031622776601683794
+      },
+      "smallest_u_s_met": 1.05,
+      "violated_u_s": []
+    },
+    {
+      "gamma": 0.1,
+      "model": "M2",
+      "part": "domain",
+      "cells": 740,
+      "cells_met": 259,
+      "cells_violated": 0,
+      "max_abs_eps": 0.04427621346421562,
+      "at": {
+        "u_s": 0.8,
+        "Phi1_T": 146.77992676220674
+      },
+      "smallest_u_s_met": 0.7,
+      "violated_u_s": []
+    },
+    {
+      "gamma": 0.1,
+      "model": "M2",
+      "part": "above",
+      "cells": 222,
+      "cells_met": 222,
+      "cells_violated": 0,
+      "max_abs_eps": 0.046325551888566796,
+      "at": {
+        "u_s": 1.3,
+        "Phi1_T": 1.467799267622069
+      },
+      "smallest_u_s_met": 1.05,
+      "violated_u_s": []
+    },
+    {
+      "gamma": 0.5,
+      "model": "M1",
+      "part": "domain",
+      "cells": 740,
+      "cells_met": 259,
+      "cells_violated": 0,
+      "max_abs_eps": 0.03686551100365998,
+      "at": {
+        "u_s": 0.7,
+        "Phi1_T": 14.677992676220676
+      },
+      "smallest_u_s_met": 0.7,
+      "violated_u_s": []
+    },
+    {
+      "gamma": 0.5,
+      "model": "M1",
+      "part": "above",
+      "cells": 222,
+      "cells_met": 222,
+      "cells_violated": 0,
+      "max_abs_eps": 0.030381877787341027,
+      "at": {
+        "u_s": 1.05,
+        "Phi1_T": 0.0031622776601683794
+      },
+      "smallest_u_s_met": 1.05,
+      "violated_u_s": []
+    },
+    {
+      "gamma": 0.5,
+      "model": "M2",
+      "part": "domain",
+      "cells": 740,
+      "cells_met": 259,
+      "cells_violated": 0,
+      "max_abs_eps": 0.04584937097352526,
+      "at": {
+        "u_s": 0.7,
+        "Phi1_T": 1000.0
+      },
+      "smallest_u_s_met": 0.7,
+      "violated_u_s": []
+    },
+    {
+      "gamma": 0.5,
+      "model": "M2",
+      "part": "above",
+      "cells": 222,
+      "cells_met": 222,
+      "cells_violated": 0,
+      "max_abs_eps": 0.045404156689683006,
+      "at": {
+        "u_s": 1.3,
+        "Phi1_T": 1.467799267622069
+      },
+      "smallest_u_s_met": 1.05,
+      "violated_u_s": []
+    }
+  ],
+  "metadata": {
+    "configuration": {
+      "name": "t14d_applicability",
+      "description": "Series 14d: largest error where Df is met, on the plane of u_s and Phi1 T",
+      "confirm_config": "t14d_confirm.json",
+      "share_rule": "the selected f of t14d_selection.json; 0.7 if none is selected",
+      "share_if_none_selected": 0.7,
+      "level": 0.05,
+      "gamma": [
+        0.1,
+        0.5
+      ],
+      "u_s": {
+        "start": 0.0,
+        "stop": 1.3,
+        "step": 0.05
+      },
+      "Phi1_T": {
+        "min": 0.001,
+        "max": 1000.0,
+        "points": 37
+      },
+      "maximum_over": "P, R1, R (with the three values that depend on T) and Phi of the product grid of series 14d and every second T, starting with the first, and the last one; Phi1 = (Phi1 T)/T",
+      "beyond_u_s_1": "the formula without the condition u_s <= 1, outside the domain of the criterion"
+    },
+    "git_commit": "ea03355fbd08cfea09842c7ab30a47bca9d472b2",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-19T23:39:42.090498+00:00",
+    "wall_time_s": 1817.529959899999
+  }
+}

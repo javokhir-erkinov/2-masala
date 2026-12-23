@@ -1,0 +1,89 @@
+{
+  "figure": "results/figures/fig08_window_en.png",
+  "script": "experiments/f_t9_window.py --stem t9_window_v10 --article",
+  "sources": [
+    {
+      "file": "results/json/t9_window_v10.json",
+      "sha256": "c1391a06912c3e2cc04600968369479a2673bfe553833b6a9f3084d73efff8fa"
+    },
+    {
+      "file": "results/json/t9_window_v10_maps.npz",
+      "sha256": "f2a490c80506eeeffb92ec84d33659e478668a8f0d9e4505647b45bb60b7bbb4"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "c2_initial_g_per_l": 0.5,
+    "map_times_day": [
+      365.0,
+      1825.0,
+      7300.0
+    ],
+    "figure_half_width_m": 500.0,
+    "c_window|365|c2_map_max_g_per_l": 0.515229286915294,
+    "c_window|1825|c2_map_max_g_per_l": 2.5978655384390015,
+    "c_window|7300|c2_map_max_g_per_l": 3.269031723482706,
+    "d_heterogeneous_K1_and_window|365|c2_map_max_g_per_l": 0.6480110224887184,
+    "d_heterogeneous_K1_and_window|1825|c2_map_max_g_per_l": 3.2079914942307037,
+    "d_heterogeneous_K1_and_window|7300|c2_map_max_g_per_l": 3.844962143232074,
+    "c_window|window_area_m2": 40000.0,
+    "c_window|window_share_of_salt_down": 0.5088167110376287,
+    "c_window|365|plume_x_range_m": [
+      225.0,
+      225.0
+    ],
+    "c_window|365|plume_y_range_m": [
+      -45.0,
+      45.0
+    ],
+    "c_window|365|c2_well_g_per_l": 0.5000022330614595,
+    "c_window|1825|plume_x_range_m": [
+      -45.0,
+      450.0
+    ],
+    "c_window|1825|plume_y_range_m": [
+      -135.0,
+      135.0
+    ],
+    "c_window|1825|c2_well_g_per_l": 0.7546793215600627,
+    "c_window|7300|plume_x_range_m": [
+      -90.0,
+      495.0
+    ],
+    "c_window|7300|plume_y_range_m": [
+      -180.0,
+      180.0
+    ],
+    "c_window|7300|c2_well_g_per_l": 1.0362897875016506,
+    "d_heterogeneous_K1_and_window|window_area_m2": 40000.0,
+    "d_heterogeneous_K1_and_window|window_share_of_salt_down": 0.5514917415615361,
+    "d_heterogeneous_K1_and_window|365|plume_x_range_m": [
+      180.0,
+      270.0
+    ],
+    "d_heterogeneous_K1_and_window|365|plume_y_range_m": [
+      -90.0,
+      45.0
+    ],
+    "d_heterogeneous_K1_and_window|365|c2_well_g_per_l": 0.5000365389379752,
+    "d_heterogeneous_K1_and_window|1825|plume_x_range_m": [
+      -90.0,
+      450.0
+    ],
+    "d_heterogeneous_K1_and_window|1825|plume_y_range_m": [
+      -135.0,
+      135.0
+    ],
+    "d_heterogeneous_K1_and_window|1825|c2_well_g_per_l": 0.8284625422086505,
+    "d_heterogeneous_K1_and_window|7300|plume_x_range_m": [
+      -90.0,
+      495.0
+    ],
+    "d_heterogeneous_K1_and_window|7300|plume_y_range_m": [
+      -180.0,
+      180.0
+    ],
+    "d_heterogeneous_K1_and_window|7300|c2_well_g_per_l": 1.1426612966892444
+  }
+}

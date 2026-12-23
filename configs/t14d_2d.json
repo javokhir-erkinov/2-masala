@@ -1,0 +1,47 @@
+{
+ "name": "t14d_2d",
+ "description": "Series 14d: 2D runs with salty infiltration and dense output times, classified with Df",
+ "confirm_config": "t14d_confirm.json",
+ "source_config": "t14b_indicator_2d.json",
+ "salty_config": "t14c_indicator_2d.json",
+ "variants": [
+  "thin_K1e-05",
+  "thin_b01",
+  "b0.2_fK0.01"
+ ],
+ "recharge_concentration_g_per_l": 5.0,
+ "new_variant": {
+  "name": "thin_b01_b1x2",
+  "based_on": "thin_b01",
+  "change": "z1 lowered by the initial saturated thickness h(0) - z1; heads, land surface, K1 and everything else unchanged, so R1 is halved and T1 = K1 (h - z1) doubles",
+  "thickness_factor": 2.0
+ },
+ "models": [
+  "M0",
+  "M1",
+  "M2"
+ ],
+ "output_days": {
+  "dense_step": 91.25,
+  "dense_until": 3650.0,
+  "step": 365.0,
+  "until": 7300.0
+ },
+ "conditions": {
+  "h <= zs": "every step",
+  "H > z1": "lower head above the bottom of the upper aquifer, every step",
+  "balance_limit": 1e-10,
+  "rule": "a condition that fails is reported, the parameters are not changed"
+ },
+ "levels": [
+  0.05,
+  0.01
+ ],
+ "local_quantities": "as in t14c_indicator_2d.json: gamma = c_b/c1(0); u_s from the water entering the cell in M0, last step before the output (main) and time mean (sensitivity); R1 and Phi1 of the output time",
+ "parts": {
+  "domain": "0 < u_s <= 1, the criterion",
+  "above": "u_s > 1 (evaporation), formula without the condition on u_s, counted separately, not part of the criterion"
+ },
+ "fresh_points": "t14c_indicator_2d_points.npz",
+ "base_water_variant": "base"
+}

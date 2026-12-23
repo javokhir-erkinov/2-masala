@@ -1,0 +1,42 @@
+{
+  "name": "t0_5a_crossing",
+  "description": "As t0_5a_crossing.json, with the area-fraction window (configs/t9_window_v10.json)",
+  "t7_config": "t7_evap_pumping.json",
+  "t7_variant": "Kprime_x10",
+  "t9_config": "t9_window_v10.json",
+  "t9_crossing_cases": [
+    "c_window",
+    "d_heterogeneous_K1_and_window"
+  ],
+  "t9_ensemble_cases": [
+    "b_heterogeneous_K1",
+    "d_heterogeneous_K1_and_window"
+  ],
+  "seeds": [
+    12345,
+    20261,
+    31337,
+    40961,
+    52711,
+    60013,
+    71719,
+    80021,
+    91193,
+    104729
+  ],
+  "dense_output_step_day": 30.0,
+  "dense_output_end_day": 7300.0,
+  "c2_limit_g_per_l": 1.0,
+  "observation_offset_from_well_m": [
+    225.0,
+    45.0
+  ],
+  "observation_note": "225 m east and 45 m north of the well, inside the window, 25 m from its near (western) edge; chosen in an earlier homogeneous run",
+  "crossing_method": "first output time t_k with c2(t_k) >= limit; crossing t = t_{k-1} + (limit - c2(t_{k-1})) (t_k - t_{k-1}) / (c2(t_k) - c2(t_{k-1})) between the two neighbouring 30-day outputs; the same rule on the per-step series (steps <= 5 days) is written as a check of the interpolation",
+  "parallel_processes": 8,
+  "notes": [
+    "the dense output times are added to the original output times of T7 and T9; the step plan then ends steps at every 30 days, so values at the original times may differ from T7/T9 at the step-plan level",
+    "seeds: 12345 (T9) and nine others fixed here before the runs; RSD over 10 seeds is a spread of the ensemble, not an error bound",
+    "the cell-centre result stays in results/json/t0_5a_crossing.json; observation cell unchanged (225 m east, 45 m north of the well)"
+  ]
+}

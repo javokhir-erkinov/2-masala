@@ -1,0 +1,111 @@
+{
+  "name": "t9_window",
+  "description": "T9: heterogeneous K1(x, y) and a high-K' window in the aquitard, base scenario, 20 years",
+  "base_config": "base_wide10.json",
+  "transport": {
+    "fields": {
+      "n1": 0.15,
+      "n2": 0.25,
+      "b2_m": 20.0,
+      "nprime": 0.45,
+      "alpha_L1_m": 10.0,
+      "alpha_T1_m": 1.0,
+      "alpha_L2_m": 10.0,
+      "alpha_T2_m": 1.0,
+      "Dstar1_m2_per_day": 8.64e-05,
+      "Dstar2_m2_per_day": 8.64e-05,
+      "alphaprime_z_m": 0.05,
+      "Dprime_star_m2_per_day": 8.64e-05,
+      "H_reference_m": 20.0
+    },
+    "initial": {
+      "c1_g_per_l": 5.0,
+      "c2_g_per_l": 0.5,
+      "cprime_g_per_l": 0.5
+    },
+    "recharge_concentration_g_per_l": 1.0,
+    "boundary_inflow_concentration_g_per_l": {
+      "upper": 5.0,
+      "lower": 0.5
+    },
+    "injection_concentration_g_per_l": 0.0,
+    "aquitard": {
+      "M_min": 20,
+      "M_rule": "auto"
+    },
+    "advection": "upwind",
+    "dispersion_tensor": "diagonal"
+  },
+  "time": {
+    "output_days": [
+      30.0,
+      100.0,
+      365.0,
+      1000.0,
+      1825.0,
+      3650.0,
+      7300.0
+    ],
+    "max_step_day": 5.0,
+    "step_schedule": {
+      "type": "geometric",
+      "first_step_day": 0.1,
+      "growth_ratio": 1.2
+    },
+    "max_picard_iterations": 100
+  },
+  "central_half_width_m": 1012.5,
+  "map_times_day": [
+    365.0,
+    1825.0,
+    7300.0
+  ],
+  "random_field": {
+    "type": "log-normal, randomization (spectral) method",
+    "formula": "ln K1(x) = ln K_g + sigma sqrt(2/N) sum_{m=1..N} cos(k_m . x + phi_m); k_m ~ N(0, (2/l^2) I) (Gaussian covariance sigma^2 exp(-|r|^2/l^2)), phi_m ~ U(0, 2 pi); evaluated at cell centres",
+    "geometric_mean_K1_m_per_day": 10.0,
+    "sigma_lnK": 1.0,
+    "correlation_length_m": 200.0,
+    "modes": 1000,
+    "seed": 12345
+  },
+  "window": {
+    "centre_offset_from_well_m": [
+      300.0,
+      0.0
+    ],
+    "size_m": [
+      200.0,
+      200.0
+    ],
+    "Kprime_factor": 100.0,
+    "cell_rule": "cells whose centres lie inside the square"
+  },
+  "cases": [
+    {
+      "label": "a_homogeneous",
+      "heterogeneous_K1": false,
+      "window": false
+    },
+    {
+      "label": "b_heterogeneous_K1",
+      "heterogeneous_K1": true,
+      "window": false
+    },
+    {
+      "label": "c_window",
+      "heterogeneous_K1": false,
+      "window": true
+    },
+    {
+      "label": "d_heterogeneous_K1_and_window",
+      "heterogeneous_K1": true,
+      "window": true
+    }
+  ],
+  "parallel_processes": 4,
+  "notes": [
+    "salt as T7 (c1 = 5, c2 = c' = 0.5, c_R = 1 g/l)",
+    "the K1 field and window mask are stored in the JSON"
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "description": "Series 14a: coupled 2D variants with a thin lower aquifer (b2 = 3 m, R_v = 0.12) that reach R T ~ 1.2 within 20 years",
+  "derived": {
+    "K2_m_per_day": 30.0,
+    "T2_m2_per_day": 90.0,
+    "S2": 1.5e-05,
+    "Q2_m3_per_day": 150.0,
+    "R_v": 0.12000000000000001
+  },
+  "geometry": {
+    "thin_K1e-06": {
+      "leakage_factor_B_m": 4242.640687119285,
+      "half_width_over_B": 4.083541661352312
+    },
+    "thin_K1e-05": {
+      "leakage_factor_B_m": 1341.6407864998737,
+      "half_width_over_B": 12.913292570061287
+    }
+  },
+  "conditions_hold": {
+    "thin_K1e-06": {
+      "confined_every_step": true,
+      "h_below_surface_every_step": true,
+      "balances_within_limit": true
+    },
+    "thin_K1e-05": {
+      "confined_every_step": true,
+      "h_below_surface_every_step": true,
+      "balances_within_limit": true
+    }
+  },
+  "runs": {
+    "thin_K1e-06": {
+      "M0": {
+        "steps": 1479,
+        "max_water_relative_residual": 9.991061252397533e-11,
+        "max_salt_relative_residual": 7.508775183040254e-13,
+        "max_water_cell_consistency_residual": 2.229033096995402e-12,
+        "max_salt_relative_linear_residual": 2.643926951227549e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 18.063964737030272,
+        "min_surface_margin_m": 2.0003330857736614,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.4999999999999987,
+        "M_final": 22,
+        "wall_time_s": 1658.9337314000004,
+        "M_initial": 22
+      },
+      "M1": {
+        "steps": 1479,
+        "max_water_relative_residual": 9.991061252397533e-11,
+        "max_salt_relative_residual": 9.362376126254375e-13,
+        "max_water_cell_consistency_residual": 2.229033096995402e-12,
+        "max_salt_relative_linear_residual": 2.4415926623611343e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 18.063964737030272,
+        "min_surface_margin_m": 2.0003330857736614,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.49995438102235296,
+        "M_final": 22,
+        "wall_time_s": 1677.2310371999997,
+        "M_initial": 22
+      },
+      "M2": {
+        "steps": 1479,
+        "max_water_relative_residual": 9.991061252397533e-11,
+        "max_salt_relative_residual": 6.024579217573132e-12,
+        "max_water_cell_consistency_residual": 2.229033096995402e-12,
+        "max_salt_relative_linear_residual": 2.587027379950647e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 18.063964737030272,
+        "min_surface_margin_m": 2.0003330857736614,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.5001166388126761,
+        "M_final": 22,
+        "wall_time_s": 1513.0327460000003,
+        "M_initial": 22
+      },
+      "M2a": {
+        "steps": 1479,
+        "max_water_relative_residual": 9.991061252397533e-11,
+        "max_salt_relative_residual": 4.219618455930266e-12,
+        "max_water_cell_consistency_residual": 2.229033096995402e-12,
+        "max_salt_relative_linear_residual": 2.621528203734792e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 18.063964737030272,
+        "min_surface_margin_m": 2.0003330857736614,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.5001166385678852,
+        "M_final": 22,
+        "wall_time_s": 1578.7811849,
+        "M_initial": 22
+      }
+    },
+    "thin_K1e-05": {
+      "M0": {
+        "steps": 1479,
+        "max_water_relative_residual": 9.996195634206136e-11,
+        "max_salt_relative_residual": 9.543362040701012e-13,
+        "max_water_cell_consistency_residual": 2.4418371074592284e-12,
+        "max_salt_relative_linear_residual": 2.7027822365588406e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 18.334311502984264,
+        "min_surface_margin_m": 2.0003330780085804,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.4999999999999987,
+        "M_final": 22,
+        "wall_time_s": 1383.2710622000004,
+        "M_initial": 22
+      },
+      "M1": {
+        "steps": 1479,
+        "max_water_relative_residual": 9.996195634206136e-11,
+        "max_salt_relative_residual": 9.683480469588754e-13,
+        "max_water_cell_consistency_residual": 2.4418371074592284e-12,
+        "max_salt_relative_linear_residual": 2.7298420518048717e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 18.334311502984264,
+        "min_surface_margin_m": 2.0003330780085804,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.49950484446674687,
+        "M_final": 22,
+        "wall_time_s": 1363.9015357999997,
+        "M_initial": 22
+      },
+      "M2": {
+        "steps": 1479,
+        "max_water_relative_residual": 9.996195634206136e-11,
+        "max_salt_relative_residual": 1.1921393910959436e-11,
+        "max_water_cell_consistency_residual": 2.4418371074592284e-12,
+        "max_salt_relative_linear_residual": 2.4909171948122816e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 18.334311502984264,
+        "min_surface_margin_m": 2.0003330780085804,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.5001166388389439,
+        "M_final": 22,
+        "wall_time_s": 1244.9475247,
+        "M_initial": 22
+      },
+      "M2a": {
+        "steps": 1479,
+        "max_water_relative_residual": 9.996195634206136e-11,
+        "max_salt_relative_residual": 1.3636886819092424e-11,
+        "max_water_cell_consistency_residual": 2.4418371074592284e-12,
+        "max_salt_relative_linear_residual": 2.768271899283704e-16,
+        "steps_water_relative_residual_gt_1e-10": 0,
+        "steps_salt_relative_residual_gt_1e-10": 0,
+        "min_confined_margin_m": 18.334311502984264,
+        "min_surface_margin_m": 2.0003330780085804,
+        "steps_unconfined": 0,
+        "steps_above_surface": 0,
+        "min_concentration_g_per_l": 0.500116636819476,
+        "M_final": 22,
+        "wall_time_s": 1334.5590279999997,
+        "M_initial": 22
+      }
+    }
+  },
+  "configs_used": {
+    "thin_K1e-06": {
+      "name": "t14a_thin_b2_K1e-06",
+      "grid_note": "domain widened to 34650 m (half-width 17325 m = 10.0 B, B = sqrt(T2 b'/K') = 1732 m); the central 2025 m keeps the 45 m cells of configs/base.json, outside cells grow geometrically (ratio <= 1.2); well at the centre cell",
+      "domain": {
+        "length_x_m": 34650.0,
+        "length_y_m": 34650.0,
+        "dx_m": {
+          "type": "symmetric_geometric",
+          "central_spacing_m": 45.0,
+          "central_width_m": 2025.0,
+          "max_growth_ratio": 1.2
+        },
+        "dy_m": {
+          "type": "symmetric_geometric",
+          "central_spacing_m": 45.0,
+          "central_width_m": 2025.0,
+          "max_growth_ratio": 1.2
+        }
+      },
+      "fields": {
+        "K1_m_per_day": 10.0,
+        "Sy": 0.15,
+        "z1_m": 0.0,
+        "zs_m": 22.0,
+        "Kprime_m_per_day": 1e-06,
+        "bprime_m": 0.2,
+        "T2_m2_per_day": 90.0,
+        "S2": 1.5e-05
+      },
+      "initial": {
+        "h_m": 20.0,
+        "H_m": 20.0
+      },
+      "boundaries": {
+        "upper": {
+          "west": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "east": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "south": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "north": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          }
+        },
+        "lower": {
+          "west": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "east": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "south": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "north": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          }
+        }
+      },
+      "forcing": {
+        "recharge_m_per_day": 0.0005,
+        "evaporation": {
+          "E0_m_per_day": 0.003,
+          "delta_critical_m": 3.0,
+          "nu": 1.0
+        },
+        "wells": [
+          {
+            "layer": "lower",
+            "x_m": 17325.0,
+            "y_m": 17325.0,
+            "rate_m3_per_day": 150.0
+          }
+        ]
+      },
+      "time": {
+        "output_days": [
+          365.0,
+          730.0,
+          1825.0,
+          2920.0,
+          3650.0,
+          4380.0,
+          5475.0,
+          7300.0
+        ],
+        "max_step_day": 5.0,
+        "step_schedule": {
+          "type": "geometric",
+          "first_step_day": 0.1,
+          "growth_ratio": 1.2
+        },
+        "max_picard_iterations": 100
+      },
+      "transport": {
+        "fields": {
+          "n1": 0.15,
+          "n2": 0.25,
+          "b2_m": 3.0,
+          "nprime": 0.45,
+          "alpha_L1_m": 10.0,
+          "alpha_T1_m": 1.0,
+          "alpha_L2_m": 10.0,
+          "alpha_T2_m": 1.0,
+          "Dstar1_m2_per_day": 8.64e-05,
+          "Dstar2_m2_per_day": 8.64e-05,
+          "alphaprime_z_m": 0.05,
+          "Dprime_star_m2_per_day": 8.64e-05,
+          "H_reference_m": 20.0
+        },
+        "initial": {
+          "c1_g_per_l": 5.0,
+          "c2_g_per_l": 0.5,
+          "cprime_g_per_l": 0.5
+        },
+        "recharge_concentration_g_per_l": 1.0,
+        "boundary_inflow_concentration_g_per_l": {
+          "upper": 5.0,
+          "lower": 0.5
+        },
+        "injection_concentration_g_per_l": 0.0,
+        "aquitard": {
+          "M_min": 20,
+          "M_rule": "auto"
+        },
+        "advection": "upwind",
+        "dispersion_tensor": "diagonal",
+        "t_min_report_days": 10.0
+      }
+    },
+    "thin_K1e-05": {
+      "name": "t14a_thin_b2_K1e-05",
+      "grid_note": "domain widened to 34650 m (half-width 17325 m = 10.0 B, B = sqrt(T2 b'/K') = 1732 m); the central 2025 m keeps the 45 m cells of configs/base.json, outside cells grow geometrically (ratio <= 1.2); well at the centre cell",
+      "domain": {
+        "length_x_m": 34650.0,
+        "length_y_m": 34650.0,
+        "dx_m": {
+          "type": "symmetric_geometric",
+          "central_spacing_m": 45.0,
+          "central_width_m": 2025.0,
+          "max_growth_ratio": 1.2
+        },
+        "dy_m": {
+          "type": "symmetric_geometric",
+          "central_spacing_m": 45.0,
+          "central_width_m": 2025.0,
+          "max_growth_ratio": 1.2
+        }
+      },
+      "fields": {
+        "K1_m_per_day": 10.0,
+        "Sy": 0.15,
+        "z1_m": 0.0,
+        "zs_m": 22.0,
+        "Kprime_m_per_day": 1e-05,
+        "bprime_m": 0.2,
+        "T2_m2_per_day": 90.0,
+        "S2": 1.5e-05
+      },
+      "initial": {
+        "h_m": 20.0,
+        "H_m": 20.0
+      },
+      "boundaries": {
+        "upper": {
+          "west": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "east": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "south": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "north": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          }
+        },
+        "lower": {
+          "west": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "east": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "south": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          },
+          "north": {
+            "type": "dirichlet",
+            "head_m": 20.0
+          }
+        }
+      },
+      "forcing": {
+        "recharge_m_per_day": 0.0005,
+        "evaporation": {
+          "E0_m_per_day": 0.003,
+          "delta_critical_m": 3.0,
+          "nu": 1.0
+        },
+        "wells": [
+          {
+            "layer": "lower",
+            "x_m": 17325.0,
+            "y_m": 17325.0,
+            "rate_m3_per_day": 150.0
+          }
+        ]
+      },
+      "time": {
+        "output_days": [
+          365.0,
+          730.0,
+          1825.0,
+          2920.0,
+          3650.0,
+          4380.0,
+          5475.0,
+          7300.0
+        ],
+        "max_step_day": 5.0,
+        "step_schedule": {
+          "type": "geometric",
+          "first_step_day": 0.1,
+          "growth_ratio": 1.2
+        },
+        "max_picard_iterations": 100
+      },
+      "transport": {
+        "fields": {
+          "n1": 0.15,
+          "n2": 0.25,
+          "b2_m": 3.0,
+          "nprime": 0.45,
+          "alpha_L1_m": 10.0,
+          "alpha_T1_m": 1.0,
+          "alpha_L2_m": 10.0,
+          "alpha_T2_m": 1.0,
+          "Dstar1_m2_per_day": 8.64e-05,
+          "Dstar2_m2_per_day": 8.64e-05,
+          "alphaprime_z_m": 0.05,
+          "Dprime_star_m2_per_day": 8.64e-05,
+          "H_reference_m": 20.0
+        },
+        "initial": {
+          "c1_g_per_l": 5.0,
+          "c2_g_per_l": 0.5,
+          "cprime_g_per_l": 0.5
+        },
+        "recharge_concentration_g_per_l": 1.0,
+        "boundary_inflow_concentration_g_per_l": {
+          "upper": 5.0,
+          "lower": 0.5
+        },
+        "injection_concentration_g_per_l": 0.0,
+        "aquitard": {
+          "M_min": 20,
+          "M_rule": "auto"
+        },
+        "advection": "upwind",
+        "dispersion_tensor": "diagonal",
+        "t_min_report_days": 10.0
+      }
+    }
+  },
+  "metadata": {
+    "configuration": {
+      "name": "t14a_thin_b2",
+      "description": "Series 14a: coupled 2D variants with a thin lower aquifer (b2 = 3 m, R_v = 0.12) that reach R T ~ 1.2 within 20 years",
+      "base_salt_config": "t5_reduced_models.json",
+      "bprime_m": 0.2,
+      "b2_m": 3.0,
+      "Kprime_m_per_day": [
+        1e-06,
+        1e-05
+      ],
+      "scaling": "K2 = T2/b2, specific storage S2/b2 and Q2/T2 as in the base scenario",
+      "expected_values": {
+        "K2_m_per_day": 30.0,
+        "T2_m2_per_day": 90.0,
+        "S2": 1.5e-05,
+        "Q2_m3_per_day": 150.0,
+        "R_v": 0.12
+      },
+      "models": [
+        "M0",
+        "M1",
+        "M2",
+        "M2a"
+      ],
+      "output_days": [
+        365.0,
+        730.0,
+        1825.0,
+        2920.0,
+        3650.0,
+        4380.0,
+        5475.0,
+        7300.0
+      ],
+      "balance_limit": 1e-10,
+      "conditions": {
+        "confined": "H > top of the lower aquifer, z1 - b'",
+        "dry_surface": "h <= zs"
+      }
+    },
+    "git_commit": "58c8a2a437ac45c76e9da74d364cde7c5dd3f8f4",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-19T18:07:57.748909+00:00",
+    "wall_time_s": 3012.9971019000004
+  }
+}

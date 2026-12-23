@@ -1,0 +1,13 @@
+{
+  "name": "t15b_density",
+  "description": "T15b: density-effect bound eps |c1 - c2| b' / |h - H| for every column and output time of T7-T9 (estimate only, the model is not changed)",
+  "epsilon_l_per_g": 0.0007,
+  "epsilon_note": "approximate density coefficient of NaCl solutions, rho = rho_0 (1 + eps c), eps ~ 0.7e-3 l/g (about 0.7 kg/m3 density increase per g/l); the condition eps dc b' << |h - H| is from Yu et al. 2025 (paper not read here)",
+  "threshold": 0.1,
+  "sources": {
+    "t7_evap_pumping": "t7_evap_pumping.json",
+    "t8_old_salt": "t8_old_salt.json",
+    "t9_window": "t9_window.json"
+  },
+  "delta_c_definition": "|c1 - c2| (concentration difference across the aquitard)"
+}

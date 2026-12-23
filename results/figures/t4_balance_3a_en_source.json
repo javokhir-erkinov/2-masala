@@ -1,0 +1,40 @@
+{
+  "figure": "results/figures/t4_balance_3a_en.png",
+  "script": "experiments/f_t4_balance.py",
+  "sources": [
+    {
+      "file": "results/json/t4_balance_3a.json",
+      "sha256": "f68603ace7485b9ac69d72e45cc5c87c9c4922c08cfc0b904cb0709a9cce1485"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "steps": 760,
+    "max_water_relative_residual": 9.911451684108119e-11,
+    "max_salt_relative_residual": 1.6047805060124013e-10,
+    "max_abs_water_residual_m3": 9.91145168410812e-07,
+    "max_abs_salt_residual_kg": 3.055902197957039e-08,
+    "relative_criterion": 1e-10,
+    "relative_residual_by_period": {
+      "0-5_year": {
+        "water_max": 9.911451684108119e-11,
+        "water_min": 4.047952509862052e-13,
+        "salt_max": 1.6047805060124013e-10
+      },
+      "5-7_year": {
+        "water_max": 1.794908559967657e-12,
+        "water_min": 2.431337558007378e-15,
+        "salt_max": 5.8673322171678536e-12
+      },
+      "7-20_year": {
+        "water_max": 7.943234509690347e-14,
+        "water_min": 7.864843693268933e-14,
+        "salt_max": 6.110882786422491e-12
+      }
+    },
+    "picard_stopping_rule": "not stored in the JSON; aquisalt/flow.py lines 304-306: head change < 1e-8 m, normalized residual < 1e-10, relative balance residual < 1e-10",
+    "steps_with_exact_zero_salt_residual_day": [],
+    "steps_with_exact_zero_water_residual_day": []
+  }
+}

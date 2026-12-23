@@ -1,0 +1,59 @@
+{
+  "figure": "results/figures/fig05_2d_bound_en.png",
+  "script": "experiments/fig05_2d_bound.py",
+  "sources": [
+    {
+      "file": "results/json/t14d_2d.json",
+      "sha256": "13df028e238289cafbafb33e329898134d4afa34774510d6fb0fe413c33d6b4b"
+    },
+    {
+      "file": "results/json/t14d_2d_points.npz",
+      "sha256": "dee722cc0ee623230df544afc4e5da8354c5986d2b2157bf989b0ab914b76599"
+    },
+    {
+      "file": "results/json/t14d_selection.json",
+      "sha256": "e26f8fdc18529a0b2914242b6747e4a16d2eccaf839ba7750bdfaf211a96a57f"
+    }
+  ],
+  "git_commit": null,
+  "changed_since_commit": null,
+  "key_numbers": {
+    "share_f": 0.7,
+    "M2_above": {
+      "points": 603889,
+      "below_y_axis_not_drawn": 1176,
+      "estimate_below_level": 212380,
+      "violations": 0,
+      "above_estimate": 0,
+      "max_abs_eps_percent": 7.3152540703649755,
+      "max_abs_eps_percent_estimate_below_level": 3.6566728623518245
+    },
+    "M2_domain": {
+      "points": 132852,
+      "below_y_axis_not_drawn": 0,
+      "estimate_below_level": 48932,
+      "violations": 0,
+      "above_estimate": 0,
+      "max_abs_eps_percent": 10.948726582781916,
+      "max_abs_eps_percent_estimate_below_level": 3.74997106779879
+    },
+    "M1_above": {
+      "points": 603889,
+      "below_y_axis_not_drawn": 48956,
+      "estimate_below_level": 212380,
+      "violations": 0,
+      "above_estimate": 0,
+      "max_abs_eps_percent": 9.6691639292338,
+      "max_abs_eps_percent_estimate_below_level": 2.142070555822794
+    },
+    "M1_domain": {
+      "points": 132852,
+      "below_y_axis_not_drawn": 21788,
+      "estimate_below_level": 48932,
+      "violations": 0,
+      "above_estimate": 0,
+      "max_abs_eps_percent": 5.116877400392364,
+      "max_abs_eps_percent_estimate_below_level": 1.8042560797049851
+    }
+  }
+}

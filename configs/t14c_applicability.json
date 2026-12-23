@@ -1,0 +1,13 @@
+{
+  "name": "t14c_applicability",
+  "description": "Series 14c: largest error where the narrowed criterion is met, on the plane of u_s and Phi1 T",
+  "criterion_config": "t14c_criterion.json",
+  "note": "grid of the figure; written after the product grid was seen, before this map was computed; Phi1 = (Phi1 T)/T",
+  "share_f": 0.8,
+  "share_rule": "the selected f; none was selected, so the smaller of the shares prescribed for this case (0.8 and 0.9)",
+  "level": 0.05,
+  "gamma": [0.1, 0.5],
+  "u_s": {"start": 0.0, "stop": 2.0, "step": 0.05},
+  "Phi1_T": {"min": 0.001, "max": 1000.0, "points": 37},
+  "maximum_over": "P, R1, R (with 1.2/T), Phi of the product grid and every second T, starting with the first, and the last one"
+}

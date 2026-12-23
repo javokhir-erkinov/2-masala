@@ -1,0 +1,368 @@
+{
+  "description": "Series 18: Fig. 4 (ratio of error to estimate), Fig. 3 (signed error), salt balance of the aquitard in the base scenario, statistics of the ln K1 fields; written before the runs",
+  "hashes": {
+    "checked": 9,
+    "identical": true
+  },
+  "share_f": 0.7,
+  "level": 0.05,
+  "models": [
+    "M1",
+    "M2"
+  ],
+  "nodes_per_cell": 408408,
+  "T": [
+    5.5,
+    9.945643564713917,
+    17.98469562115188,
+    32.52170404869959,
+    58.80895937917809,
+    106.34417243582638,
+    192.30204258749143,
+    347.739558607568,
+    628.8170369566946,
+    1137.0891121801485,
+    2056.196911101958,
+    3718.2184684883277,
+    5000.0
+  ],
+  "ratio_at_columns": [
+    "P",
+    "tau",
+    "R",
+    "Phi",
+    "R1",
+    "Phi1",
+    "abs_eps",
+    "estimate"
+  ],
+  "identical_to_t14d_applicability": {
+    "gamma": true,
+    "u_s": true,
+    "Phi1_T": true,
+    "met": true,
+    "undefined": true,
+    "max_abs_eps": true
+  },
+  "rows": [
+    {
+      "gamma": 0.1,
+      "part": "domain",
+      "model": "M1",
+      "cells_met": 259,
+      "cells_ratio_ge_1": 3,
+      "nodes_met_defined": 18319237,
+      "nodes_above_estimate": 4,
+      "max_ratio": 1.00084601740929,
+      "smallest_cell_maximum": 0.9568817619425457,
+      "mean_ratio_over_nodes": 0.4465595734875146,
+      "at": {
+        "u_s": 0.7,
+        "Phi1_tau": 3.1622776601683795,
+        "P": -0.035,
+        "tau": 5000.0,
+        "R": 0.0015,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 0.0006324555320336759,
+        "abs_eps": 0.04147020648592026,
+        "estimate": 0.04143515162628785
+      }
+    },
+    {
+      "gamma": 0.1,
+      "part": "domain",
+      "model": "M2",
+      "cells_met": 259,
+      "cells_ratio_ge_1": 2,
+      "nodes_met_defined": 18319237,
+      "nodes_above_estimate": 2,
+      "max_ratio": 1.00058577290083,
+      "smallest_cell_maximum": 0.9598195253054848,
+      "mean_ratio_over_nodes": 0.5177053801435281,
+      "at": {
+        "u_s": 0.7,
+        "Phi1_tau": 3.1622776601683795,
+        "P": -0.035,
+        "tau": 5000.0,
+        "R": 0.0015,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 0.0006324555320336759,
+        "abs_eps": 0.04145942321525231,
+        "estimate": 0.04143515162628785
+      }
+    },
+    {
+      "gamma": 0.1,
+      "part": "above",
+      "model": "M1",
+      "cells_met": 222,
+      "cells_ratio_ge_1": 0,
+      "nodes_met_defined": 20732519,
+      "nodes_above_estimate": 0,
+      "max_ratio": 0.9984335759878911,
+      "smallest_cell_maximum": 0.9750333844399837,
+      "mean_ratio_over_nodes": 0.42912944972963374,
+      "at": {
+        "u_s": 1.05,
+        "Phi1_tau": 0.001,
+        "P": -0.035,
+        "tau": 5000.0,
+        "R": 8.0,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 2e-07,
+        "abs_eps": 0.03964691746113447,
+        "estimate": 0.03970911877828846
+      }
+    },
+    {
+      "gamma": 0.1,
+      "part": "above",
+      "model": "M2",
+      "cells_met": 222,
+      "cells_ratio_ge_1": 28,
+      "nodes_met_defined": 20732519,
+      "nodes_above_estimate": 1063,
+      "max_ratio": 1.0452025433991303,
+      "smallest_cell_maximum": 0.975033384439911,
+      "mean_ratio_over_nodes": 0.5041178673486003,
+      "at": {
+        "u_s": 1.3,
+        "Phi1_tau": 1.467799267622069,
+        "P": 0.0,
+        "tau": 9.945643564713917,
+        "R": 0.12065584214755816,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 0.14758213061542486,
+        "abs_eps": 0.032578363214552875,
+        "estimate": 0.03116942588811919
+      }
+    },
+    {
+      "gamma": 0.5,
+      "part": "domain",
+      "model": "M1",
+      "cells_met": 259,
+      "cells_ratio_ge_1": 0,
+      "nodes_met_defined": 13821179,
+      "nodes_above_estimate": 0,
+      "max_ratio": 0.9983210426593642,
+      "smallest_cell_maximum": 0.8217273752808781,
+      "mean_ratio_over_nodes": 0.4749440959518675,
+      "at": {
+        "u_s": 0.7,
+        "Phi1_tau": 21.54434690031882,
+        "P": -0.015,
+        "tau": 5000.0,
+        "R": 0.0038922634569320594,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 0.004308869380063764,
+        "abs_eps": 0.036865487752822945,
+        "estimate": 0.036927487428912956
+      }
+    },
+    {
+      "gamma": 0.5,
+      "part": "domain",
+      "model": "M2",
+      "cells_met": 259,
+      "cells_ratio_ge_1": 0,
+      "nodes_met_defined": 13821179,
+      "nodes_above_estimate": 0,
+      "max_ratio": 0.9983210397447537,
+      "smallest_cell_maximum": 0.8983380981701671,
+      "mean_ratio_over_nodes": 0.5423390591684268,
+      "at": {
+        "u_s": 0.7,
+        "Phi1_tau": 21.54434690031882,
+        "P": -0.015,
+        "tau": 5000.0,
+        "R": 0.0038922634569320594,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 0.004308869380063764,
+        "abs_eps": 0.036865487645193706,
+        "estimate": 0.036927487428912956
+      }
+    },
+    {
+      "gamma": 0.5,
+      "part": "above",
+      "model": "M1",
+      "cells_met": 222,
+      "cells_ratio_ge_1": 0,
+      "nodes_met_defined": 15764436,
+      "nodes_above_estimate": 0,
+      "max_ratio": 0.9979362369534658,
+      "smallest_cell_maximum": 0.8823800711812038,
+      "mean_ratio_over_nodes": 0.4326277808084973,
+      "at": {
+        "u_s": 1.05,
+        "Phi1_tau": 0.001,
+        "P": -0.015,
+        "tau": 5000.0,
+        "R": 0.0038922634569320594,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 2e-07,
+        "abs_eps": 0.030339018554909947,
+        "estimate": 0.030401760584954758
+      }
+    },
+    {
+      "gamma": 0.5,
+      "part": "above",
+      "model": "M2",
+      "cells_met": 222,
+      "cells_ratio_ge_1": 28,
+      "nodes_met_defined": 15764436,
+      "nodes_above_estimate": 933,
+      "max_ratio": 1.0452025433991303,
+      "smallest_cell_maximum": 0.9696182316108871,
+      "mean_ratio_over_nodes": 0.5058769387253861,
+      "at": {
+        "u_s": 1.3,
+        "Phi1_tau": 1.467799267622069,
+        "P": 0.0,
+        "tau": 9.945643564713917,
+        "R": 0.12065584214755816,
+        "Phi": 0.0,
+        "R1": 0.0,
+        "Phi1": 0.14758213061542486,
+        "abs_eps": 0.032578363214552875,
+        "estimate": 0.03116942588811919
+      }
+    }
+  ],
+  "metadata": {
+    "configuration": {
+      "name": "t18_figures_balance",
+      "description": "Series 18: Fig. 4 (ratio of error to estimate), Fig. 3 (signed error), salt balance of the aquitard in the base scenario, statistics of the ln K1 fields; written before the runs",
+      "figure_dir": "results/figures",
+      "applicability": {
+        "source_config": "t14d_applicability.json",
+        "compare_with": [
+          "t14d_applicability.json",
+          "t14d_applicability.npz"
+        ],
+        "output": "t18_applicability",
+        "why_run_again": "t14d_applicability.npz holds met, undefined and the largest |eps| of a cell, not the estimate at the nodes, so |eps|/estimate cannot be formed from it",
+        "added": {
+          "max_ratio": "largest |eps|/estimate of a cell over the nodes where the criterion is met and eps is defined, for each model",
+          "ratio_at": "P, tau, R, Phi, R1, Phi1, |eps| and estimate of that node",
+          "mean_ratio": "mean of |eps|/estimate over the same nodes, for each model",
+          "above_estimate": "number of these nodes with |eps| >= estimate, for each model",
+          "met_share": "nodes where the criterion is met (eps defined or not) over all nodes of the cell"
+        }
+      },
+      "fig04": {
+        "output": "fig03_growth",
+        "width_mm": 170.0,
+        "height_mm": 82.0,
+        "curves": "t14c_growth.npz",
+        "beyond": "t17_growth_sign.json",
+        "beyond_key": "signed_error",
+        "beyond_tau": [
+          60.0,
+          100.0,
+          200.0
+        ],
+        "undefined_below_u2": 0.01,
+        "levels_percent": [
+          -5.0,
+          5.0
+        ],
+        "x_axis_a": {
+          "quantity": "tau",
+          "scale": "log",
+          "limits": [
+            4.5,
+            1000.0
+          ]
+        },
+        "x_axis_b": {
+          "quantity": "u2 of M0",
+          "scale": "log",
+          "limits": [
+            0.7,
+            0.007
+          ],
+          "note": "time runs from left to right"
+        },
+        "y_axis": {
+          "quantity": "signed eps of M2, per cent",
+          "scale": "linear",
+          "limits": [
+            -16.0,
+            6.0
+          ]
+        },
+        "expected_percent": {
+          "tau_5": -3.0674,
+          "tau_38.13": -5.2132
+        }
+      },
+      "aquitard_balance": {
+        "source_config": "t5_reduced_models.json",
+        "model": "M0",
+        "central_half_width_m": 1012.5,
+        "output": "t18_aquitard_balance",
+        "compare_c2_well": {
+          "file": "t14a_base_models.json",
+          "key": "well/M0/c2_end_g_per_l",
+          "tolerance": 1e-12
+        },
+        "compare_masses": {
+          "file": "t14c_base_masses.json",
+          "region": "whole",
+          "model": "M0"
+        },
+        "quantities": {
+          "top_in_kg": "(i) time integral of the sum over cells of max(J+, 0) A",
+          "top_out_kg": "(ii) time integral of the sum over cells of max(-J+, 0) A",
+          "bottom_in_kg": "(iii) time integral of the sum over cells of max(-J-, 0) A, from the lower aquifer into the aquitard",
+          "bottom_out_kg": "(iv) time integral of the sum over cells of max(J-, 0) A, from the aquitard into the lower aquifer",
+          "mass_change_kg": "(v) salt mass of the aquitard (sum over sublayers) minus its initial value",
+          "residual_kg": "(vi) (i) - (ii) + (iii) - (iv) - (v)",
+          "relative_residual": "|residual| / ((i) + (ii) + (iii) + (iv))"
+        },
+        "bottom_parts": "bottom_in and bottom_out are also split by the sign of q_L; the advective share of bottom_in is the time integral of max(-q_L, 0) c2 A with c2 at the end of the step",
+        "why_run_again": "t14a_runs stored J- only as a net sum and as the positive part where q_L > 0"
+      },
+      "k1_stats": {
+        "seeds_config": "t0_5a_crossing_v10.json",
+        "field_config": "t9_window_v10.json",
+        "output": "t18_k1_stats",
+        "central_half_width_m": 1012.5,
+        "compare": {
+          "file": "t9_window_v10.json",
+          "run": "d_heterogeneous_K1_and_window",
+          "keys": [
+            "K1_ln_mean",
+            "K1_ln_std"
+          ],
+          "seed": 12345
+        },
+        "statistics": "mean and standard deviation (divisor N) of ln K1 over the cells, each cell with weight 1, as in t9_window.py"
+      },
+      "test": {
+        "output_days": [
+          10.0,
+          30.0
+        ],
+        "t_min_report_days": 7300.0,
+        "max_relative_residual": 1e-12
+      }
+    },
+    "git_commit": "3b6cfcbb079bc69bddc91313fded6ae46d4e5280-dirty",
+    "python_version": "3.15.2",
+    "numpy_version": "2.5.5",
+    "scipy_version": "1.18.1",
+    "run_time_utc": "2026-12-20T05:44:29.769194+00:00",
+    "wall_time_s": 755.1668857000041
+  }
+}
